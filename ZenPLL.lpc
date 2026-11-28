@@ -16,8 +16,8 @@ CoreRevision=5.8
 ModuleName=ZenPLL
 SourceFormat=Verilog HDL
 ParameterFileVersion=1.0
-Date=10/03/2026
-Time=22:44:43
+Date=10/24/2026
+Time=12:32:29
 
 [Parameters]
 Verilog=1
@@ -59,13 +59,13 @@ CLKOP_TRIM_DELAY=0
 EnCLKOS=1
 OSBypass=0
 OSUseDiv=0
-CLKOS_DIV=3
-FREQ_PIN_CLKOS=200
+CLKOS_DIV=12
+FREQ_PIN_CLKOS=50
 OS_Tol=0.0
-CLKOS_AFREQ=200.000000
-CLKOS_PHASEADJ=135
+CLKOS_AFREQ=50.000000
+CLKOS_PHASEADJ=270
 CLKOS_TRIM_POL=Rising
-CLKOS_TRIM_DELAY=0
+CLKOS_TRIM_DELAY=4
 EnCLKOS2=1
 OS2Bypass=0
 OS2UseDiv=0
@@ -77,11 +77,11 @@ CLKOS2_PHASEADJ=315
 EnCLKOS3=1
 OS3Bypass=0
 OS3UseDiv=0
-CLKOS3_DIV=12
-FREQ_PIN_CLKOS3=50
+CLKOS3_DIV=3
+FREQ_PIN_CLKOS3=200
 OS3_Tol=0.0
-CLKOS3_AFREQ=50.000000
-CLKOS3_PHASEADJ=270
+CLKOS3_AFREQ=200.000000
+CLKOS3_PHASEADJ=135
 
 [Command]
-cmd_line= -w -n ZenPLL -lang verilog -synth lse -arch xo2c00 -type pll -fin 50 -fclkop 50 -fclkop_tol 0.0 -fclkos 200 -fclkos_tol 0.0 -fclkos2 200 -fclkos2_tol 0.0 -fclkos3 50 -fclkos3_tol 0.0 -trimp 0 -phasep 0 -trimp_r -trims 0 -phases 135 -trims_r -phases2 315 -phases3 270 -phase_cntl STATIC -rst -fb_mode 1 -lock
+cmd_line= -w -n ZenPLL -lang verilog -synth lse -arch xo2c00 -type pll -fin 50 -fclkop 50 -fclkop_tol 0.0 -fclkos 50 -fclkos_tol 0.0 -fclkos2 200 -fclkos2_tol 0.0 -fclkos3 200 -fclkos3_tol 0.0 -trimp 0 -phasep 0 -trimp_r -trims 4 -phases 270 -trims_r -phases2 315 -phases3 135 -phase_cntl STATIC -rst -fb_mode 1 -lock

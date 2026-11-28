@@ -9,7 +9,7 @@ IOBUF PORT "RAM_OE_N" IO_TYPE=LVCMOS33 SLEWRATE=FAST ;
 IOBUF PORT "RW_OUT" IO_TYPE=LVCMOS33 SLEWRATE=FAST ;
 IOBUF PORT "TA_N" IO_TYPE=LVCMOS33 SLEWRATE=FAST PULLMODE=DOWN CLAMP=OFF DIFFRESISTOR=OFF DIFFDRIVE="NA" ;
 LOCATE COMP "CLK" SITE "92" ;
-LOCATE COMP "RW_IN" SITE "75" ;
+LOCATE COMP "RW_IN" SITE "115" ;
 LOCATE COMP "RAM_OE_N" SITE "143" ;
 LOCATE COMP "RW_OUT" SITE "73" ;
 LOCATE COMP "RST" SITE "76" ;
@@ -40,111 +40,121 @@ IOBUF PORT "A[29]" IO_TYPE=LVCMOS33 ;
 IOBUF PORT "A[30]" IO_TYPE=LVCMOS33 ;
 IOBUF PORT "A[31]" IO_TYPE=LVCMOS33 ;
 IOBUF PORT "TS_N" IO_TYPE=LVCMOS33 ;
-USE PRIMARY NET "CLKOS" ;
 USE PRIMARY NET "CLK_c" ;
 LOCATE COMP "ROM_CS_N" SITE "35" ;
 IOBUF PORT "ROM_CS_N" IO_TYPE=LVCMOS33 SLEWRATE=FAST ;
 LOCATE COMP "TA_N" SITE "142" ;
-REGION "CSAT2" "R2C15D" 2 5 DEVSIZE;
+REGION "CSAT2" "R2C13D" 2 8 DEVSIZE;
 LOCATE COMP "TS_N" SITE "74" ;
 CLOCK_TO_OUT PORT "RAM_CS_N" 6.000000 ns CLKPORT "CLK" ;
 LOCATE COMP "RAM_CS_N" SITE "127" ;
 LOCATE COMP "ROM_BUFFER_OE_N" SITE "96" ;
 LOCATE COMP "ROM_OE_N" SITE "34" ;
-REGION "ROMCSTA" "R2C8D" 3 5 DEVSIZE;
+REGION "ROMCSTA" "R2C8D" 2 5 DEVSIZE;
 IOBUF PORT "ROM_OE_N" IO_TYPE=LVCMOS33 SLEWRATE=FAST ;
 IOBUF PORT "ROM_BUFFER_OE_N" IO_TYPE=LVCMOS33 SLEWRATE=FAST ;
 LOCATE COMP "SIZ0" SITE "119" ;
 LOCATE COMP "SIZ1" SITE "117" ;
 IOBUF PORT "SIZ0" IO_TYPE=LVCMOS33 ;
 IOBUF PORT "SIZ1" IO_TYPE=LVCMOS33 ;
-USE PRIMARY NET "CLKOS2" ;
 LOCATE COMP "CLA_N" SITE "69" ;
 IOBUF PORT "CLA_N" IO_TYPE=LVCMOS33 SLEWRATE=FAST ;
+USE PRIMARY NET "HI_FREQ_TIMING_CLK" ;
+USE PRIMARY NET "EARLY_CLK" ;
+FREQUENCY PORT "CLK" 50.000000 MHz ;
+INPUT_SETUP PORT "TS_N" 7.000000 ns CLKPORT "CLK" ;
 UGROUP "RAMCSTA" 
-	BLKNAME u_RAM_Line_CS_TA/int_CLA_N_keep_I_0_57_4_lut
-	BLKNAME u_RAM_Line_CS_TA/i2_3_lut_4_lut_2_lut_3_lut_3_lut
-	BLKNAME u_RAM_Line_CS_TA/int_CLA_N_44
-	BLKNAME u_ROM_CS_TA/loadCS_27
-	BLKNAME u_ROM_CS_TA/mux_8_i6_3_lut_3_lut
-	BLKNAME u_RAM_CS_TA/u_SR_RAMS_CS/shift_reg_i5
-	BLKNAME u_RAM_CS_TA/u_SR_RAMS_CS/load_registered_14
-	BLKNAME u_RAM_Line_CS_TA/loadTA_keep_I_0_51_3_lut_4_lut
-	BLKNAME i256_3_lut_4_lut
-	BLKNAME u_RAM_Line_CS_TA/loadTA_42
-	BLKNAME u_ROM_CS_TA/mux_8_i3_3_lut_3_lut
+	BLKNAME u_RAM_Line_CS_TA/int_CLA_N_keep_I_0_62_4_lut
+	BLKNAME u_RAM_Line_CS_TA/state_1__bdd_3_lut
+	BLKNAME u_RAM_Line_CS_TA/int_CLA_N_47
+	BLKNAME u_ROM_CS_TA/loadCS_30
+	BLKNAME u_RAM_Line_CS_TA/loadTA_keep_I_0_56_3_lut_4_lut
+	BLKNAME i271_3_lut_4_lut
+	BLKNAME u_RAM_Line_CS_TA/loadTA_45
+	BLKNAME u_RAM_Line_CS_TA/u_SR_LINE_RAMS_CS/mux_8_i3_3_lut
 	BLKNAME u_RAM_Line_CS_TA/u_SR_LINE_RAMS_CS/shift_reg_i2
 	BLKNAME u_RAM_CS_TA/u_SR_TA/shift_reg_i0
-	BLKNAME u_ROM_CS_TA/mux_8_i7_3_lut_3_lut
-	BLKNAME u_RAM_Line_CS_TA/u_SR_LINE_RAMS_CS/shift_reg_i6
-	BLKNAME u_RAM_Line_CS_TA/u_SR_LINE_RAMS_CS/load_registered_14
-	BLKNAME u_ROM_CS_TA/mux_8_i11_3_lut_3_lut
+	BLKNAME u_RAM_Line_CS_TA/u_SR_LINE_RAMS_CS/mux_8_i11_3_lut
 	BLKNAME u_RAM_Line_CS_TA/u_SR_LINE_RAMS_CS/shift_reg_i10
 	BLKNAME u_RAM_CS_TA/u_SR_RAMS_CS/shift_reg_i0
-	BLKNAME u_ROM_CS_TA/mux_8_i15_3_lut_3_lut
+	BLKNAME u_RAM_Line_CS_TA/u_SR_LINE_RAMS_CS/mux_8_i15_3_lut
 	BLKNAME u_RAM_Line_CS_TA/u_SR_LINE_RAMS_CS/shift_reg_i14
 	BLKNAME u_RAM_CS_TA/u_SR_TA/load_registered_14
 	BLKNAME u_decode/i1_4_lut
-	BLKNAME u_decode/i2_3_lut
-	BLKNAME u_ROM_CS_TA/int_ROM_CS_N_29
-	BLKNAME i2_3_lut_4_lut
-	BLKNAME u_RAM_CS_TA/int_RAM_CS_N_17
-	BLKNAME u_RAM_CS_TA/loadTA_16
+	BLKNAME u_decode/i2_3_lut_rep_18
+	BLKNAME u_ROM_CS_TA/int_ROM_CS_N_32
+	BLKNAME u_ROM_CS_TA/i343_4_lut
+	BLKNAME i284_1_lut_3_lut_4_lut
+	BLKNAME u_ROM_CS_TA/loadTA_31
+	BLKNAME i2_3_lut_rep_16_4_lut
+	BLKNAME i151_2_lut_3_lut_4_lut
+	BLKNAME u_RAM_CS_TA/int_RAM_CS_N_20
+	BLKNAME u_RAM_CS_TA/loadTA_19
 	BLKNAME m1_lut
-	BLKNAME u_RAM_Line_CS_TA/int_RAM_LINE_CS_N_43
-	BLKNAME i146_2_lut_3_lut_4_lut
-	BLKNAME u_decode/i2_3_lut_rep_13
-	BLKNAME u_RAM_CS_TA/u_SR_TA/shift_reg_i5
-	BLKNAME u_RAM_CS_TA/u_SR_TA/shift_reg_i6
+	BLKNAME u_RAM_Line_CS_TA/int_RAM_LINE_CS_N_46
+	BLKNAME u_decode/i5_4_lut
+	BLKNAME u_ROM_CS_TA/u_SR_TA/shift_reg_i8
+	BLKNAME u_ROM_CS_TA/u_SR_TA/shift_reg_i9
 	BLKNAME RAM_CS_N_I_0_2_lut
 	BLKNAME INT_RAM_LINE_CS_N_I_0_4_lut
-	BLKNAME u_RAM_CS_TA/u_SR_TA/shift_reg_i1
-	BLKNAME u_RAM_CS_TA/u_SR_TA/shift_reg_i2
-	BLKNAME i2_4_lut
-	BLKNAME u_RAM_Line_CS_TA/int_RAM_LINE_CS_N_I_0_46_2_lut
-	BLKNAME u_RAM_CS_TA/u_SR_TA/shift_reg_i7
-	BLKNAME SIZ0_I_0_2_lut_rep_17
-	BLKNAME u_decode/RAM_CS_ADDR_I_0_17_2_lut_rep_12_4_lut
-	BLKNAME u_RAM_CS_TA/u_SR_TA/shift_reg_i3
-	BLKNAME u_RAM_CS_TA/u_SR_TA/shift_reg_i4
-	BLKNAME u_RAM_Line_CS_TA/i1_2_lut_rep_19
-	BLKNAME u_RAM_Line_CS_TA/i2_2_lut_3_lut_4_lut
-	BLKNAME u_RAM_CS_TA/u_SR_RAMS_CS/shift_reg_i1
-	BLKNAME u_RAM_CS_TA/u_SR_RAMS_CS/shift_reg_i2
-	BLKNAME u_RAM_Line_CS_TA/i1_2_lut_rep_14_3_lut
-	BLKNAME i459_3_lut_4_lut
-	BLKNAME u_RAM_CS_TA/u_SR_RAMS_CS/load_half_13
-	BLKNAME u_RAM_CS_TA/u_SR_TA/load_half_13
-	BLKNAME u_decode/i6_4_lut
-	BLKNAME u_decode/i5_4_lut
-	BLKNAME u_RAM_CS_TA/u_SR_RAMS_CS/shift_reg_i6
-	BLKNAME u_RAM_CS_TA/u_SR_RAMS_CS/shift_reg_i7
-	BLKNAME u_ROM_CS_TA/int_ROM_CS_N_I_0_2_lut
-	BLKNAME u_ROM_CS_TA/i2_3_lut
 	BLKNAME u_RAM_CS_TA/u_SR_RAMS_CS/shift_reg_i3
 	BLKNAME u_RAM_CS_TA/u_SR_RAMS_CS/shift_reg_i4
-	BLKNAME u_RAM_Line_CS_TA/loadCS_keep_I_0_53_3_lut_4_lut
-	BLKNAME u_RAM_Line_CS_TA/i1_2_lut_rep_16_3_lut
-	BLKNAME u_RAM_Line_CS_TA/loadCS_41
-	BLKNAME u_RAM_Line_CS_TA/i457_3_lut
-	BLKNAME u_RAM_Line_CS_TA/i1_3_lut_4_lut_3_lut
+	BLKNAME i477_3_lut_4_lut
+	BLKNAME u_decode/i2_3_lut_rep_17
+	BLKNAME u_RAM_CS_TA/u_SR_TA/shift_reg_i3
+	BLKNAME u_RAM_CS_TA/u_SR_TA/shift_reg_i4
+	BLKNAME SIZ0_I_0_2_lut_rep_21
+	BLKNAME u_decode/RAM_CS_ADDR_I_0_15_2_lut_rep_15_4_lut
+	BLKNAME u_RAM_CS_TA/u_SR_RAMS_CS/shift_reg_i5
+	BLKNAME u_RAM_CS_TA/u_SR_RAMS_CS/shift_reg_i7
+	BLKNAME i2_4_lut
+	BLKNAME u_RAM_Line_CS_TA/int_RAM_LINE_CS_N_I_0_50_2_lut
+	BLKNAME u_RAM_CS_TA/u_SR_TA/shift_reg_i1
+	BLKNAME u_RAM_CS_TA/u_SR_TA/shift_reg_i2
+	BLKNAME u_RAM_Line_CS_TA/i1_2_lut_rep_22
+	BLKNAME u_RAM_Line_CS_TA/i2_2_lut_3_lut_4_lut
+	BLKNAME u_RAM_CS_TA/sampledRW_21
+	BLKNAME u_decode/i6_4_lut
+	BLKNAME u_decode/i475_2_lut_4_lut
+	BLKNAME u_RAM_CS_TA/u_SR_RAMS_CS/shift_reg_i1
+	BLKNAME u_RAM_CS_TA/u_SR_RAMS_CS/shift_reg_i2
+	BLKNAME u_ROM_CS_TA/int_ROM_CS_N_I_0_2_lut
+	BLKNAME u_ROM_CS_TA/i2_3_lut
+	BLKNAME u_RAM_CS_TA/u_SR_RAMS_CS/load_half_13
+	BLKNAME u_RAM_CS_TA/u_SR_TA/load_half_13
+	BLKNAME u_RAM_CS_TA/u_SR_RAMS_CS/mux_8_i7_3_lut
+	BLKNAME u_RAM_CS_TA/u_SR_RAMS_CS/shift_reg_i6
+	BLKNAME u_RAM_CS_TA/u_SR_RAMS_CS/load_registered_14
+	BLKNAME u_RAM_CS_TA/u_SR_TA/shift_reg_i7
+	BLKNAME u_RAM_CS_TA/u_SR_TA/shift_reg_i6
+	BLKNAME u_RAM_CS_TA/u_SR_TA/shift_reg_i5
+	BLKNAME u_RAM_Line_CS_TA/loadCS_keep_I_0_58_3_lut_4_lut
+	BLKNAME u_RAM_Line_CS_TA/i1_2_lut_rep_19_3_lut
+	BLKNAME u_RAM_Line_CS_TA/loadCS_44
+	BLKNAME u_RAM_Line_CS_TA/sampledRW_48
+	BLKNAME u_RAM_Line_CS_TA/i1_3_lut
+	BLKNAME u_RAM_Line_CS_TA/i2_4_lut_3_lut
 	BLKNAME u_RAM_Line_CS_TA/state_i0_i0
 	BLKNAME u_RAM_Line_CS_TA/state_i0_i1
-	BLKNAME u_RAM_Line_CS_TA/state_2__bdd_4_lut_4_lut
+	BLKNAME u_RAM_Line_CS_TA/TS_N_c_bdd_4_lut
+	BLKNAME u_RAM_Line_CS_TA/i1_2_lut_3_lut
 	BLKNAME u_RAM_Line_CS_TA/state_i0_i2
 	BLKNAME u_RAM_Line_CS_TA/u_SR_LINE_TA/load_half_13
 	BLKNAME u_RAM_Line_CS_TA/u_SR_LINE_RAMS_CS/load_half_13
 	BLKNAME u_RAM_Line_CS_TA/u_SR_LINE_TA/load_registered_14
 	BLKNAME u_RAM_Line_CS_TA/u_SR_LINE_RAMS_CS/shift_reg_i0
-	BLKNAME u_RAM_Line_CS_TA/u_SR_LINE_RAMS_CS/shift_reg_i5
-	BLKNAME u_RAM_Line_CS_TA/u_SR_LINE_RAMS_CS/shift_reg_i4
-	BLKNAME u_RAM_Line_CS_TA/u_SR_LINE_RAMS_CS/shift_reg_i13
-	BLKNAME u_RAM_Line_CS_TA/u_SR_LINE_RAMS_CS/shift_reg_i12
 	BLKNAME u_RAM_Line_CS_TA/u_SR_LINE_RAMS_CS/shift_reg_i3
 	BLKNAME u_RAM_Line_CS_TA/u_SR_LINE_RAMS_CS/shift_reg_i15
+	BLKNAME u_RAM_Line_CS_TA/u_SR_LINE_RAMS_CS/shift_reg_i5
+	BLKNAME u_RAM_Line_CS_TA/u_SR_LINE_RAMS_CS/shift_reg_i4
+	BLKNAME u_RAM_Line_CS_TA/u_SR_LINE_RAMS_CS/mux_8_i7_3_lut
+	BLKNAME u_RAM_Line_CS_TA/u_SR_LINE_RAMS_CS/shift_reg_i6
+	BLKNAME u_RAM_Line_CS_TA/u_SR_LINE_RAMS_CS/load_registered_14
+	BLKNAME u_RAM_Line_CS_TA/u_SR_LINE_RAMS_CS/shift_reg_i9
 	BLKNAME u_RAM_Line_CS_TA/u_SR_LINE_RAMS_CS/shift_reg_i11
 	BLKNAME u_RAM_Line_CS_TA/u_SR_LINE_RAMS_CS/shift_reg_i1
-	BLKNAME u_RAM_Line_CS_TA/u_SR_LINE_RAMS_CS/shift_reg_i9
+	BLKNAME u_RAM_Line_CS_TA/u_SR_LINE_RAMS_CS/shift_reg_i13
+	BLKNAME u_RAM_Line_CS_TA/u_SR_LINE_RAMS_CS/shift_reg_i12
 	BLKNAME u_RAM_Line_CS_TA/u_SR_LINE_RAMS_CS/shift_reg_i8
 	BLKNAME u_RAM_Line_CS_TA/u_SR_LINE_RAMS_CS/shift_reg_i7
 	BLKNAME u_RAM_Line_CS_TA/u_SR_LINE_TA/shift_reg_i9
@@ -165,29 +175,28 @@ UGROUP "RAMCSTA"
 	BLKNAME u_RAM_Line_CS_TA/u_SR_LINE_TA/shift_reg_i0;
 LOCATE UGROUP "RAMCSTA" REGION "CSAT2" ;
 UGROUP "ROMCSTA" 
-	BLKNAME u_ROM_CS_TA/i325_3_lut
-	BLKNAME u_ROM_CS_TA/state_26
-	BLKNAME u_ROM_CS_TA/i327_4_lut
-	BLKNAME u_ROM_CS_TA/loadTA_28
-	BLKNAME u_ROM_CS_TA/RW_OUT_I_0_1_lut_rep_18
+	BLKNAME u_ROM_CS_TA/sampledRW_33
+	BLKNAME u_ROM_CS_TA/i37_1_lut_rep_20
 	BLKNAME u_ROM_CS_TA/u_SR_ROMS_CS/shift_reg_i1
-	BLKNAME u_ROM_CS_TA/mux_104_i2_3_lut_3_lut
-	BLKNAME u_ROM_CS_TA/mux_104_i3_3_lut_3_lut
+	BLKNAME u_ROM_CS_TA/mux_102_i2_3_lut_3_lut
+	BLKNAME u_ROM_CS_TA/mux_102_i3_3_lut_3_lut
 	BLKNAME u_ROM_CS_TA/u_SR_ROMS_CS/shift_reg_i2
 	BLKNAME u_ROM_CS_TA/u_SR_ROMS_CS/shift_reg_i3
-	BLKNAME u_ROM_CS_TA/mux_104_i4_3_lut_3_lut
+	BLKNAME u_ROM_CS_TA/mux_102_i4_3_lut_3_lut
 	BLKNAME u_ROM_CS_TA/u_SR_ROMS_CS/shift_reg_i4
 	BLKNAME u_ROM_CS_TA/u_SR_ROMS_CS/load_registered_14
 	BLKNAME u_ROM_CS_TA/u_SR_TA/load_half_13
 	BLKNAME u_ROM_CS_TA/u_SR_ROMS_CS/load_half_13
+	BLKNAME u_ROM_CS_TA/i341_3_lut
+	BLKNAME u_ROM_CS_TA/state_29
 	BLKNAME u_ROM_CS_TA/u_SR_ROMS_CS/shift_reg_i5
 	BLKNAME u_ROM_CS_TA/u_SR_ROMS_CS/shift_reg_i10
 	BLKNAME u_ROM_CS_TA/u_SR_ROMS_CS/shift_reg_i7
 	BLKNAME u_ROM_CS_TA/u_SR_ROMS_CS/shift_reg_i6
 	BLKNAME u_ROM_CS_TA/u_SR_ROMS_CS/shift_reg_i9
 	BLKNAME u_ROM_CS_TA/u_SR_ROMS_CS/shift_reg_i8
-	BLKNAME u_ROM_CS_TA/u_SR_TA/shift_reg_i9
-	BLKNAME u_ROM_CS_TA/u_SR_TA/i194_1_lut
+	BLKNAME u_ROM_CS_TA/u_SR_TA/shift_reg_i7
+	BLKNAME u_ROM_CS_TA/u_SR_TA/i203_1_lut
 	BLKNAME u_ROM_CS_TA/u_SR_TA/shift_reg_i1
 	BLKNAME u_ROM_CS_TA/u_SR_TA/load_registered_14
 	BLKNAME u_ROM_CS_TA/u_SR_TA/shift_reg_i2
@@ -195,7 +204,5 @@ UGROUP "ROMCSTA"
 	BLKNAME u_ROM_CS_TA/u_SR_TA/shift_reg_i4
 	BLKNAME u_ROM_CS_TA/u_SR_TA/shift_reg_i3
 	BLKNAME u_ROM_CS_TA/u_SR_TA/shift_reg_i6
-	BLKNAME u_ROM_CS_TA/u_SR_TA/shift_reg_i5
-	BLKNAME u_ROM_CS_TA/u_SR_TA/shift_reg_i8
-	BLKNAME u_ROM_CS_TA/u_SR_TA/shift_reg_i7;
+	BLKNAME u_ROM_CS_TA/u_SR_TA/shift_reg_i5;
 LOCATE UGROUP "ROMCSTA" REGION "ROMCSTA" ;

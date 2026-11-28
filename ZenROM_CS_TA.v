@@ -16,6 +16,7 @@ module ZenROM_CS_TA (
 	assign ROM_TA_N = ROM_TA_END;
 	reg loadCS /* synthesis syn_preserve=1 syn_keep=1 */ = 1'b0;
 	reg loadTA /* synthesis syn_preserve=1 syn_keep=1 */ = 1'b0;
+	reg sampledRW = 1'b1;
 	// loadCS and TA keeps the register start loaded until TS_N and then allows it to run
 	
 	PISO_Long_ShiftReg u_SR_ROMS_CS(
@@ -23,7 +24,7 @@ module ZenROM_CS_TA (
 		.Reset(0),
 		.ClockEn(1),
 		.Load(loadCS),       // High = Load Parallel Data, Low = Shift Out
-		.ParallelIn((16'b000001111111111&(RW?16'b0000000000111111:16'b1111111111111111))), // The 16-bit word you want to serialize		
+		.ParallelIn((16'b000001111111111&(sampledRW?16'b0000000000111111:16'b1111111111111111))), // The 16-bit word you want to serialize		
 		.ShiftInValue(1'b1),
 		.SerialOut(ROM_CS_END)
 	);
@@ -48,6 +49,7 @@ module ZenROM_CS_TA (
 				loadCS <=0;	// Allow SR to RUN
 				loadTA <=0;
 				int_ROM_CS_N <=1'b0;	// Assert CS as soon as possible
+				sampledRW <= RW;
 			end
 			else begin
 				if (state) begin

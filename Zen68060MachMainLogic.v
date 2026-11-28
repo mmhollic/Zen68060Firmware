@@ -25,16 +25,16 @@ module ZenMainLogic(
 	/******************************** Get clock signals **********************************/
 	wire CLKOP;
 	wire EARLY_CLK;
-	wire CLKOS;
-	wire CLKOS2;
+	wire HI_FREQ_TIMING_CLK;
+	wire HI_FREQ_ROM_TIMING_CLK;
 
 	ZenPLL u_ZenPLL(
 		.CLKI(CLK), 
 		.RST(RST),
 		.CLKOP(CLKOP),
-		.CLKOS(CLKOS),
-		.CLKOS2(CLKOS2),
-		.CLKOS3(EARLY_CLK),
+		.CLKOS(EARLY_CLK),
+		.CLKOS2(HI_FREQ_ROM_TIMING_CLK),
+		.CLKOS3(HI_FREQ_TIMING_CLK),
 		.LOCK(LOCK)
 	);
 
@@ -69,7 +69,7 @@ module ZenMainLogic(
 	
 	ZenRAM_CS_TA u_RAM_CS_TA(
 		.CLK(EARLY_CLK),
-		.CLKOS(CLKOS),
+		.CLKOS(HI_FREQ_TIMING_CLK),
 		.ENABLE(RAM_CS_ADDR&!LINE),
 		.TS_N(TS_N),
 		.RW(RW_IN),
@@ -77,11 +77,11 @@ module ZenMainLogic(
 		.RAM_TA_N(RAM_TA_N)
 	);
 	/******************************** Generate RAM LINE CS and RAM LINE TA **********************************/
-	assign RAM_OE_N = RAM_CS_N|!RW_IN;	// Don't assert RAM OE on if it's a write
+	
 	
 	ZenRAM_Line_CS_TA u_RAM_Line_CS_TA(
 		.CLK(CLK),
-		.CLKOS(CLKOS),
+		.CLKOS(HI_FREQ_TIMING_CLK),
 		.ENABLE(RAM_CS_ADDR&LINE),
 		.TS_N(TS_N),
 		.RW(RW_IN),
@@ -96,7 +96,7 @@ module ZenMainLogic(
 	
 	ZenROM_CS_TA u_ROM_CS_TA(
 		.CLK(CLK),
-		.CLKOS(CLKOS2),
+		.CLKOS(HI_FREQ_ROM_TIMING_CLK),
 		.ENABLE(ROM_CS_ADDR),
 		.TS_N(TS_N),
 		.RW(RW_IN),

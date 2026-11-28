@@ -57,7 +57,7 @@
             <ID>35901018</ID>
             <Severity>Info</Severity>
             <Dynamic>C:/lscc/diamond/3.14/ispfpga/userware/NT/SYNTHESIS_HEADERS/machxo2.v(1730): </Dynamic>
-            <Dynamic>EHXPLLJ(CLKOP_DIV=12,CLKOS_DIV=3,CLKOS2_DIV=3,CLKOS3_DIV=12,CLKOP_CPHASE=11,CLKOS_CPHASE=3,CLKOS2_CPHASE=4,CLKOS3_CPHASE=20,CLKOS_FPHASE=1,CLKOS2_FPHASE=5,PLLRST_ENA=&quot;ENABLED&quot;)</Dynamic>
+            <Dynamic>EHXPLLJ(CLKOP_DIV=12,CLKOS_DIV=12,CLKOS2_DIV=3,CLKOS3_DIV=3,CLKOP_CPHASE=11,CLKOS_CPHASE=20,CLKOS2_CPHASE=4,CLKOS3_CPHASE=3,CLKOS2_FPHASE=5,CLKOS3_FPHASE=1,CLKOS_TRIM_DELAY=4,PLLRST_ENA=&quot;ENABLED&quot;)</Dynamic>
             <Navigation>C:/lscc/diamond/3.14/ispfpga/userware/NT/SYNTHESIS_HEADERS/machxo2.v</Navigation>
             <Navigation>1730</Navigation>
         </Message>
@@ -108,32 +108,22 @@
         <Message>
             <ID>35901330</ID>
             <Severity>Warning</Severity>
-            <Dynamic>c:/lscc/diamond/3.14/bin/nt64/zen68060firmware/zenram_cs_ta.v(23): </Dynamic>
-            <Dynamic>32</Dynamic>
-            <Dynamic>1</Dynamic>
-            <Dynamic>Reset</Dynamic>
-            <Navigation>c:/lscc/diamond/3.14/bin/nt64/zen68060firmware/zenram_cs_ta.v</Navigation>
-            <Navigation>23</Navigation>
-        </Message>
-        <Message>
-            <ID>35901330</ID>
-            <Severity>Warning</Severity>
             <Dynamic>c:/lscc/diamond/3.14/bin/nt64/zen68060firmware/zenram_cs_ta.v(24): </Dynamic>
             <Dynamic>32</Dynamic>
             <Dynamic>1</Dynamic>
-            <Dynamic>ClockEn</Dynamic>
+            <Dynamic>Reset</Dynamic>
             <Navigation>c:/lscc/diamond/3.14/bin/nt64/zen68060firmware/zenram_cs_ta.v</Navigation>
             <Navigation>24</Navigation>
         </Message>
         <Message>
             <ID>35901330</ID>
             <Severity>Warning</Severity>
-            <Dynamic>c:/lscc/diamond/3.14/bin/nt64/zen68060firmware/zenram_cs_ta.v(32): </Dynamic>
+            <Dynamic>c:/lscc/diamond/3.14/bin/nt64/zen68060firmware/zenram_cs_ta.v(25): </Dynamic>
             <Dynamic>32</Dynamic>
             <Dynamic>1</Dynamic>
-            <Dynamic>Reset</Dynamic>
+            <Dynamic>ClockEn</Dynamic>
             <Navigation>c:/lscc/diamond/3.14/bin/nt64/zen68060firmware/zenram_cs_ta.v</Navigation>
-            <Navigation>32</Navigation>
+            <Navigation>25</Navigation>
         </Message>
         <Message>
             <ID>35901330</ID>
@@ -141,9 +131,19 @@
             <Dynamic>c:/lscc/diamond/3.14/bin/nt64/zen68060firmware/zenram_cs_ta.v(33): </Dynamic>
             <Dynamic>32</Dynamic>
             <Dynamic>1</Dynamic>
-            <Dynamic>ClockEn</Dynamic>
+            <Dynamic>Reset</Dynamic>
             <Navigation>c:/lscc/diamond/3.14/bin/nt64/zen68060firmware/zenram_cs_ta.v</Navigation>
             <Navigation>33</Navigation>
+        </Message>
+        <Message>
+            <ID>35901330</ID>
+            <Severity>Warning</Severity>
+            <Dynamic>c:/lscc/diamond/3.14/bin/nt64/zen68060firmware/zenram_cs_ta.v(34): </Dynamic>
+            <Dynamic>32</Dynamic>
+            <Dynamic>1</Dynamic>
+            <Dynamic>ClockEn</Dynamic>
+            <Navigation>c:/lscc/diamond/3.14/bin/nt64/zen68060firmware/zenram_cs_ta.v</Navigation>
+            <Navigation>34</Navigation>
         </Message>
         <Message>
             <ID>35901018</ID>
@@ -164,32 +164,22 @@
         <Message>
             <ID>35901330</ID>
             <Severity>Warning</Severity>
-            <Dynamic>c:/lscc/diamond/3.14/bin/nt64/zen68060firmware/zenram_line_cs_ta.v(27): </Dynamic>
-            <Dynamic>32</Dynamic>
-            <Dynamic>1</Dynamic>
-            <Dynamic>Reset</Dynamic>
-            <Navigation>c:/lscc/diamond/3.14/bin/nt64/zen68060firmware/zenram_line_cs_ta.v</Navigation>
-            <Navigation>27</Navigation>
-        </Message>
-        <Message>
-            <ID>35901330</ID>
-            <Severity>Warning</Severity>
             <Dynamic>c:/lscc/diamond/3.14/bin/nt64/zen68060firmware/zenram_line_cs_ta.v(28): </Dynamic>
             <Dynamic>32</Dynamic>
             <Dynamic>1</Dynamic>
-            <Dynamic>ClockEn</Dynamic>
+            <Dynamic>Reset</Dynamic>
             <Navigation>c:/lscc/diamond/3.14/bin/nt64/zen68060firmware/zenram_line_cs_ta.v</Navigation>
             <Navigation>28</Navigation>
         </Message>
         <Message>
             <ID>35901330</ID>
             <Severity>Warning</Severity>
-            <Dynamic>c:/lscc/diamond/3.14/bin/nt64/zen68060firmware/zenram_line_cs_ta.v(36): </Dynamic>
+            <Dynamic>c:/lscc/diamond/3.14/bin/nt64/zen68060firmware/zenram_line_cs_ta.v(29): </Dynamic>
             <Dynamic>32</Dynamic>
             <Dynamic>1</Dynamic>
-            <Dynamic>Reset</Dynamic>
+            <Dynamic>ClockEn</Dynamic>
             <Navigation>c:/lscc/diamond/3.14/bin/nt64/zen68060firmware/zenram_line_cs_ta.v</Navigation>
-            <Navigation>36</Navigation>
+            <Navigation>29</Navigation>
         </Message>
         <Message>
             <ID>35901330</ID>
@@ -197,18 +187,28 @@
             <Dynamic>c:/lscc/diamond/3.14/bin/nt64/zen68060firmware/zenram_line_cs_ta.v(37): </Dynamic>
             <Dynamic>32</Dynamic>
             <Dynamic>1</Dynamic>
-            <Dynamic>ClockEn</Dynamic>
+            <Dynamic>Reset</Dynamic>
             <Navigation>c:/lscc/diamond/3.14/bin/nt64/zen68060firmware/zenram_line_cs_ta.v</Navigation>
             <Navigation>37</Navigation>
         </Message>
         <Message>
+            <ID>35901330</ID>
+            <Severity>Warning</Severity>
+            <Dynamic>c:/lscc/diamond/3.14/bin/nt64/zen68060firmware/zenram_line_cs_ta.v(38): </Dynamic>
+            <Dynamic>32</Dynamic>
+            <Dynamic>1</Dynamic>
+            <Dynamic>ClockEn</Dynamic>
+            <Navigation>c:/lscc/diamond/3.14/bin/nt64/zen68060firmware/zenram_line_cs_ta.v</Navigation>
+            <Navigation>38</Navigation>
+        </Message>
+        <Message>
             <ID>35901209</ID>
             <Severity>Warning</Severity>
-            <Dynamic>c:/lscc/diamond/3.14/bin/nt64/zen68060firmware/zenram_line_cs_ta.v(71): </Dynamic>
+            <Dynamic>c:/lscc/diamond/3.14/bin/nt64/zen68060firmware/zenram_line_cs_ta.v(73): </Dynamic>
             <Dynamic>32</Dynamic>
             <Dynamic>3</Dynamic>
             <Navigation>c:/lscc/diamond/3.14/bin/nt64/zen68060firmware/zenram_line_cs_ta.v</Navigation>
-            <Navigation>71</Navigation>
+            <Navigation>73</Navigation>
         </Message>
         <Message>
             <ID>35901018</ID>
@@ -221,32 +221,22 @@
         <Message>
             <ID>35901330</ID>
             <Severity>Warning</Severity>
-            <Dynamic>c:/lscc/diamond/3.14/bin/nt64/zen68060firmware/zenrom_cs_ta.v(23): </Dynamic>
-            <Dynamic>32</Dynamic>
-            <Dynamic>1</Dynamic>
-            <Dynamic>Reset</Dynamic>
-            <Navigation>c:/lscc/diamond/3.14/bin/nt64/zen68060firmware/zenrom_cs_ta.v</Navigation>
-            <Navigation>23</Navigation>
-        </Message>
-        <Message>
-            <ID>35901330</ID>
-            <Severity>Warning</Severity>
             <Dynamic>c:/lscc/diamond/3.14/bin/nt64/zen68060firmware/zenrom_cs_ta.v(24): </Dynamic>
             <Dynamic>32</Dynamic>
             <Dynamic>1</Dynamic>
-            <Dynamic>ClockEn</Dynamic>
+            <Dynamic>Reset</Dynamic>
             <Navigation>c:/lscc/diamond/3.14/bin/nt64/zen68060firmware/zenrom_cs_ta.v</Navigation>
             <Navigation>24</Navigation>
         </Message>
         <Message>
             <ID>35901330</ID>
             <Severity>Warning</Severity>
-            <Dynamic>c:/lscc/diamond/3.14/bin/nt64/zen68060firmware/zenrom_cs_ta.v(32): </Dynamic>
+            <Dynamic>c:/lscc/diamond/3.14/bin/nt64/zen68060firmware/zenrom_cs_ta.v(25): </Dynamic>
             <Dynamic>32</Dynamic>
             <Dynamic>1</Dynamic>
-            <Dynamic>Reset</Dynamic>
+            <Dynamic>ClockEn</Dynamic>
             <Navigation>c:/lscc/diamond/3.14/bin/nt64/zen68060firmware/zenrom_cs_ta.v</Navigation>
-            <Navigation>32</Navigation>
+            <Navigation>25</Navigation>
         </Message>
         <Message>
             <ID>35901330</ID>
@@ -254,9 +244,19 @@
             <Dynamic>c:/lscc/diamond/3.14/bin/nt64/zen68060firmware/zenrom_cs_ta.v(33): </Dynamic>
             <Dynamic>32</Dynamic>
             <Dynamic>1</Dynamic>
-            <Dynamic>ClockEn</Dynamic>
+            <Dynamic>Reset</Dynamic>
             <Navigation>c:/lscc/diamond/3.14/bin/nt64/zen68060firmware/zenrom_cs_ta.v</Navigation>
             <Navigation>33</Navigation>
+        </Message>
+        <Message>
+            <ID>35901330</ID>
+            <Severity>Warning</Severity>
+            <Dynamic>c:/lscc/diamond/3.14/bin/nt64/zen68060firmware/zenrom_cs_ta.v(34): </Dynamic>
+            <Dynamic>32</Dynamic>
+            <Dynamic>1</Dynamic>
+            <Dynamic>ClockEn</Dynamic>
+            <Navigation>c:/lscc/diamond/3.14/bin/nt64/zen68060firmware/zenrom_cs_ta.v</Navigation>
+            <Navigation>34</Navigation>
         </Message>
         <Message>
             <ID>35001771</ID>
@@ -368,7 +368,7 @@
         <Message>
             <ID>35001779</ID>
             <Severity>Warning</Severity>
-            <Dynamic>\u_RAM_Line_CS_TA/int_RAM_LINE_CS_N_43</Dynamic>
+            <Dynamic>\u_RAM_Line_CS_TA/int_RAM_LINE_CS_N_46</Dynamic>
         </Message>
         <Message>
             <ID>35001779</ID>
@@ -448,6 +448,11 @@
         <Message>
             <ID>35001779</ID>
             <Severity>Warning</Severity>
+            <Dynamic>\u_RAM_CS_TA/u_SR_RAMS_CS/shift_reg_i5</Dynamic>
+        </Message>
+        <Message>
+            <ID>35001779</ID>
+            <Severity>Warning</Severity>
             <Dynamic>\u_RAM_CS_TA/u_SR_RAMS_CS/shift_reg_i4</Dynamic>
         </Message>
         <Message>
@@ -478,18 +483,6 @@
         <Message>
             <ID>61091062</ID>
             <Severity>Warning</Severity>
-        </Message>
-        <Message>
-            <ID>66011008</ID>
-            <Severity>Warning</Severity>
-            <Dynamic>
-   Signal=EARLY_CLK loads=1 clock_loads=1</Dynamic>
-        </Message>
-        <Message>
-            <ID>66011008</ID>
-            <Severity>Warning</Severity>
-            <Dynamic>
-   Signal=EARLY_CLK loads=1 clock_loads=1</Dynamic>
         </Message>
     </Task>
     <Task name="TimingSimFileVlg">

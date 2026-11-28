@@ -15,6 +15,7 @@ module ZenRAM_CS_TA (
 	reg loadCS /* synthesis syn_preserve=1 syn_keep=1 */ = 1'b1;
 	reg loadTA /* synthesis syn_preserve=1 syn_keep=1 */ = 1'b1;
 	// loadCS and TA keeps the register start loaded until TS_N and then allows it to run
+	reg sampledRW = 1'b1;
 	assign RAM_TA_N = int_RAM_CS_N|RAM_TA_END;	
 	assign RAM_CS_N = int_RAM_CS_N|RAM_CS_END;
 			
@@ -23,7 +24,7 @@ module ZenRAM_CS_TA (
 		.Reset(0),
 		.ClockEn(1),
 		.Load(loadCS),       // High = Load Parallel Data, Low = Shift Out
-		.ParallelIn(8'b00111111&(RW?8'b00011111:8'b11111111)), // The 8-bit word you want to serialize
+		.ParallelIn(8'b01111111&(sampledRW?8'b00111111:8'b11111111)), // The 8-bit word you want to serialize
 		.ShiftInValue(1'b0),
 		.SerialOut(RAM_CS_END)
 	);
@@ -47,6 +48,7 @@ module ZenRAM_CS_TA (
 				loadCS <=0; // Allow SR to run
 				loadTA <=0;
 				int_RAM_CS_N <=1'b0;
+				sampledRW <= RW;
 			end
 			else begin
 				loadCS<=1;

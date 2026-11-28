@@ -1,10 +1,10 @@
 <top name = "ZenMainLogic"  library = "work"  arch = ""  entry = "Verilog">
 
 <clocks>
+    <clockitem name = "HI_FREQ_TIMING_CLK"  type = "net" />
     <clockitem name = "CLK"  type = "port" />
-    <clockitem name = "CLKOS2"  type = "net" />
+    <clockitem name = "HI_FREQ_ROM_TIMING_CLK"  type = "net" />
     <clockitem name = "EARLY_CLK"  type = "net" />
-    <clockitem name = "CLKOS"  type = "net" />
     <clockitem name = "u_ZenPLL/CLKOP"  type = "net" />
 </clocks>
 
@@ -54,36 +54,8 @@
     </pins>
 
     <!--
-        Instances in netlist: 169
+        Instances in netlist: 178
     -->
-
-    <instance  name = "u_decode/RAM_group2_I_5"  library = "work"  arch = ""  type = "comb">
-        <pins>
-        <pitem  name = "a1"  direction = "in"  />
-        <pitem  name = "a0"  direction = "in"  />
-        <pitem  name = "o"  direction = "out"  />
-        </pins>
-
-        <nets>
-        <nitem  name = "A[29]"  />
-        <nitem  name = "u_decode/RAM_group2_N_15"  />
-        <nitem  name = "u_decode/RAM_group2_N_14"  />
-        </nets>
-    </instance>
-
-    <instance  name = "u_decode/RAM_group2_I_6"  library = "work"  arch = ""  type = "comb">
-        <pins>
-        <pitem  name = "a1"  direction = "in"  />
-        <pitem  name = "a0"  direction = "in"  />
-        <pitem  name = "o"  direction = "out"  />
-        </pins>
-
-        <nets>
-        <nitem  name = "A[28]"  />
-        <nitem  name = "u_decode/A_27__N_17"  />
-        <nitem  name = "u_decode/RAM_group2_N_15"  />
-        </nets>
-    </instance>
 
     <instance  name = "u_decode/A_27__I_0_25"  library = "work"  arch = ""  type = "comb">
         <pins>
@@ -108,6 +80,75 @@
         <nitem  name = "A[26]"  />
         <nitem  name = "u_decode/RAM_group1"  />
         <nitem  name = "u_decode/RAM_group1_N_12"  />
+        </nets>
+    </instance>
+
+    <instance  name = "u_decode/RAM_group1_I_4"  library = "work"  arch = ""  type = "comb">
+        <pins>
+        <pitem  name = "a1"  direction = "in"  />
+        <pitem  name = "a0"  direction = "in"  />
+        <pitem  name = "o"  direction = "out"  />
+        </pins>
+
+        <nets>
+        <nitem  name = "A[25]"  />
+        <nitem  name = "u_decode/RAM_group1_N_13"  />
+        <nitem  name = "u_decode/RAM_group1_N_12"  />
+        </nets>
+    </instance>
+
+    <instance  name = "u_ZenPLL/PLLInst_0"  library = "work"  arch = ""  type = "comb">
+        <pins>
+        <pitem  name = "CLKI"  direction = "in"  />
+        <pitem  name = "RST"  direction = "in"  />
+        <pitem  name = "CLKOP"  direction = "out"  />
+        <pitem  name = "CLKFB"  direction = "in"  />
+        <pitem  name = "CLKOS"  direction = "out"  />
+        <pitem  name = "CLKOS2"  direction = "out"  />
+        <pitem  name = "CLKOS3"  direction = "out"  />
+        <pitem  name = "LOCK"  direction = "out"  />
+        <pitem  name = "PHASESEL1"  direction = "in"  />
+        <pitem  name = "PHASESEL0"  direction = "in"  />
+        <pitem  name = "PHASEDIR"  direction = "in"  />
+        <pitem  name = "PHASESTEP"  direction = "in"  />
+        <pitem  name = "LOADREG"  direction = "in"  />
+        <pitem  name = "STDBY"  direction = "in"  />
+        <pitem  name = "PLLWAKESYNC"  direction = "in"  />
+        <pitem  name = "RESETM"  direction = "in"  />
+        <pitem  name = "RESETC"  direction = "in"  />
+        <pitem  name = "RESETD"  direction = "in"  />
+        <pitem  name = "ENCLKOP"  direction = "in"  />
+        <pitem  name = "ENCLKOS"  direction = "in"  />
+        <pitem  name = "ENCLKOS2"  direction = "in"  />
+        <pitem  name = "ENCLKOS3"  direction = "in"  />
+        <pitem  name = "PLLCLK"  direction = "in"  />
+        <pitem  name = "PLLRST"  direction = "in"  />
+        <pitem  name = "PLLSTB"  direction = "in"  />
+        <pitem  name = "PLLWE"  direction = "in"  />
+        <pitem  name = "PLLADDR4"  direction = "in"  />
+        <pitem  name = "PLLADDR3"  direction = "in"  />
+        <pitem  name = "PLLADDR2"  direction = "in"  />
+        <pitem  name = "PLLADDR1"  direction = "in"  />
+        <pitem  name = "PLLADDR0"  direction = "in"  />
+        <pitem  name = "PLLDATI7"  direction = "in"  />
+        <pitem  name = "PLLDATI6"  direction = "in"  />
+        <pitem  name = "PLLDATI5"  direction = "in"  />
+        <pitem  name = "PLLDATI4"  direction = "in"  />
+        <pitem  name = "PLLDATI3"  direction = "in"  />
+        <pitem  name = "PLLDATI2"  direction = "in"  />
+        <pitem  name = "PLLDATI1"  direction = "in"  />
+        <pitem  name = "PLLDATI0"  direction = "in"  />
+        </pins>
+
+        <nets>
+        <nitem  name = "CLK"  />
+        <nitem  name = "RST"  />
+        <nitem  name = "u_ZenPLL/CLKOP"  />
+        <nitem  name = "EARLY_CLK"  />
+        <nitem  name = "HI_FREQ_ROM_TIMING_CLK"  />
+        <nitem  name = "HI_FREQ_TIMING_CLK"  />
+        <nitem  name = "LOCK"  />
+        <nitem  name = "u_ZenPLL/scuba_vlo"  />
         </nets>
     </instance>
 
@@ -233,72 +274,7 @@
         </nets>
     </instance>
 
-    <instance  name = "u_ZenPLL/PLLInst_0"  library = "work"  arch = ""  type = "comb">
-        <pins>
-        <pitem  name = "CLKI"  direction = "in"  />
-        <pitem  name = "RST"  direction = "in"  />
-        <pitem  name = "CLKOP"  direction = "out"  />
-        <pitem  name = "CLKFB"  direction = "in"  />
-        <pitem  name = "CLKOS"  direction = "out"  />
-        <pitem  name = "CLKOS2"  direction = "out"  />
-        <pitem  name = "CLKOS3"  direction = "out"  />
-        <pitem  name = "LOCK"  direction = "out"  />
-        <pitem  name = "PHASESEL1"  direction = "in"  />
-        <pitem  name = "PHASESEL0"  direction = "in"  />
-        <pitem  name = "PHASEDIR"  direction = "in"  />
-        <pitem  name = "PHASESTEP"  direction = "in"  />
-        <pitem  name = "LOADREG"  direction = "in"  />
-        <pitem  name = "STDBY"  direction = "in"  />
-        <pitem  name = "PLLWAKESYNC"  direction = "in"  />
-        <pitem  name = "RESETM"  direction = "in"  />
-        <pitem  name = "RESETC"  direction = "in"  />
-        <pitem  name = "RESETD"  direction = "in"  />
-        <pitem  name = "ENCLKOP"  direction = "in"  />
-        <pitem  name = "ENCLKOS"  direction = "in"  />
-        <pitem  name = "ENCLKOS2"  direction = "in"  />
-        <pitem  name = "ENCLKOS3"  direction = "in"  />
-        <pitem  name = "PLLCLK"  direction = "in"  />
-        <pitem  name = "PLLRST"  direction = "in"  />
-        <pitem  name = "PLLSTB"  direction = "in"  />
-        <pitem  name = "PLLWE"  direction = "in"  />
-        <pitem  name = "PLLADDR4"  direction = "in"  />
-        <pitem  name = "PLLADDR3"  direction = "in"  />
-        <pitem  name = "PLLADDR2"  direction = "in"  />
-        <pitem  name = "PLLADDR1"  direction = "in"  />
-        <pitem  name = "PLLADDR0"  direction = "in"  />
-        <pitem  name = "PLLDATI7"  direction = "in"  />
-        <pitem  name = "PLLDATI6"  direction = "in"  />
-        <pitem  name = "PLLDATI5"  direction = "in"  />
-        <pitem  name = "PLLDATI4"  direction = "in"  />
-        <pitem  name = "PLLDATI3"  direction = "in"  />
-        <pitem  name = "PLLDATI2"  direction = "in"  />
-        <pitem  name = "PLLDATI1"  direction = "in"  />
-        <pitem  name = "PLLDATI0"  direction = "in"  />
-        </pins>
-
-        <nets>
-        <nitem  name = "CLK"  />
-        <nitem  name = "RST"  />
-        <nitem  name = "u_ZenPLL/CLKOP"  />
-        <nitem  name = "CLKOS"  />
-        <nitem  name = "CLKOS2"  />
-        <nitem  name = "EARLY_CLK"  />
-        <nitem  name = "LOCK"  />
-        <nitem  name = "u_ZenPLL/scuba_vlo"  />
-        </nets>
-    </instance>
-
-    <instance  name = "u_ZenPLL/scuba_vlo_inst"  library = "work"  arch = ""  type = "comb">
-        <pins>
-        <pitem  name = "Z"  direction = "out"  />
-        </pins>
-
-        <nets>
-        <nitem  name = "u_ZenPLL/scuba_vlo"  />
-        </nets>
-    </instance>
-
-    <instance  name = "RAM_CS_ADDR_I_0_17"  library = "work"  arch = ""  type = "comb">
+    <instance  name = "RAM_CS_ADDR_I_0_15"  library = "work"  arch = ""  type = "comb">
         <pins>
         <pitem  name = "a0"  direction = "in"  />
         <pitem  name = "a1"  direction = "in"  />
@@ -312,17 +288,13 @@
         </nets>
     </instance>
 
-    <instance  name = "u_decode/RAM_group1_I_4"  library = "work"  arch = ""  type = "comb">
+    <instance  name = "u_ZenPLL/scuba_vlo_inst"  library = "work"  arch = ""  type = "comb">
         <pins>
-        <pitem  name = "a1"  direction = "in"  />
-        <pitem  name = "a0"  direction = "in"  />
-        <pitem  name = "o"  direction = "out"  />
+        <pitem  name = "Z"  direction = "out"  />
         </pins>
 
         <nets>
-        <nitem  name = "A[25]"  />
-        <nitem  name = "u_decode/RAM_group1_N_13"  />
-        <nitem  name = "u_decode/RAM_group1_N_12"  />
+        <nitem  name = "u_ZenPLL/scuba_vlo"  />
         </nets>
     </instance>
 
@@ -337,6 +309,34 @@
         <nitem  name = "ROM_CS_N"  />
         <nitem  name = "RW_OUT_N_4"  />
         <nitem  name = "ROM_OE_N"  />
+        </nets>
+    </instance>
+
+    <instance  name = "u_decode/RAM_group2_I_6"  library = "work"  arch = ""  type = "comb">
+        <pins>
+        <pitem  name = "a1"  direction = "in"  />
+        <pitem  name = "a0"  direction = "in"  />
+        <pitem  name = "o"  direction = "out"  />
+        </pins>
+
+        <nets>
+        <nitem  name = "A[28]"  />
+        <nitem  name = "u_decode/A_27__N_17"  />
+        <nitem  name = "u_decode/RAM_group2_N_15"  />
+        </nets>
+    </instance>
+
+    <instance  name = "u_decode/RAM_group2_I_5"  library = "work"  arch = ""  type = "comb">
+        <pins>
+        <pitem  name = "a1"  direction = "in"  />
+        <pitem  name = "a0"  direction = "in"  />
+        <pitem  name = "o"  direction = "out"  />
+        </pins>
+
+        <nets>
+        <nitem  name = "A[29]"  />
+        <nitem  name = "u_decode/RAM_group2_N_15"  />
+        <nitem  name = "u_decode/RAM_group2_N_14"  />
         </nets>
     </instance>
 
@@ -502,7 +502,7 @@
         </nets>
     </instance>
 
-    <instance  name = "u_RAM_CS_TA/int_RAM_CS_N_I_0_18"  library = "work"  arch = ""  type = "comb">
+    <instance  name = "u_RAM_CS_TA/int_RAM_CS_N_I_0_22"  library = "work"  arch = ""  type = "comb">
         <pins>
         <pitem  name = "o"  direction = "out"  />
         <pitem  name = "a0"  direction = "in"  />
@@ -520,7 +520,6 @@
         <pins>
         <pitem  name = "d1[7]"  direction = "in"  />
         <pitem  name = "d1[6]"  direction = "in"  />
-        <pitem  name = "d1[5]"  direction = "in"  />
         <pitem  name = "d0[7]"  direction = "in"  />
         <pitem  name = "d0[6]"  direction = "in"  />
         <pitem  name = "d0[5]"  direction = "in"  />
@@ -529,6 +528,7 @@
         <pitem  name = "d0[2]"  direction = "in"  />
         <pitem  name = "d0[1]"  direction = "in"  />
         <pitem  name = "d0[0]"  direction = "in"  />
+        <pitem  name = "d1[5]"  direction = "in"  />
         <pitem  name = "d1[4]"  direction = "in"  />
         <pitem  name = "d1[3]"  direction = "in"  />
         <pitem  name = "d1[2]"  direction = "in"  />
@@ -548,7 +548,7 @@
         <nets>
         <nitem  name = "u_RAM_CS_TA/gnd"  />
         <nitem  name = "u_RAM_CS_TA/pwr"  />
-        <nitem  name = "RW_OUT"  />
+        <nitem  name = "u_RAM_CS_TA/sampledRW"  />
         <nitem  name = "u_RAM_CS_TA/n5"  />
         <nitem  name = "u_RAM_CS_TA/n6"  />
         <nitem  name = "u_RAM_CS_TA/n7"  />
@@ -610,6 +610,22 @@
         </nets>
     </instance>
 
+    <instance  name = "u_RAM_CS_TA/sampledRW_I_0"  library = "work"  arch = ""  type = "comb">
+        <pins>
+        <pitem  name = "c"  direction = "in"  />
+        <pitem  name = "a0"  direction = "in"  />
+        <pitem  name = "a1"  direction = "in"  />
+        <pitem  name = "o"  direction = "out"  />
+        </pins>
+
+        <nets>
+        <nitem  name = "TS_N"  />
+        <nitem  name = "RW_OUT"  />
+        <nitem  name = "u_RAM_CS_TA/sampledRW"  />
+        <nitem  name = "u_RAM_CS_TA/sampledRW_N_33"  />
+        </nets>
+    </instance>
+
     <instance  name = "u_RAM_CS_TA/TS_N_I_0"  library = "work"  arch = ""  type = "comb">
         <pins>
         <pitem  name = "a0"  direction = "in"  />
@@ -622,11 +638,11 @@
         <nitem  name = "u_RAM_CS_TA/pwr"  />
         <nitem  name = "INT_RAM_CS_N_N_5"  />
         <nitem  name = "TS_N"  />
-        <nitem  name = "u_RAM_CS_TA/loadCS_N_32"  />
+        <nitem  name = "u_RAM_CS_TA/loadCS_N_34"  />
         </nets>
     </instance>
 
-    <instance  name = "u_RAM_CS_TA/TS_N_I_0_20"  library = "work"  arch = ""  type = "comb">
+    <instance  name = "u_RAM_CS_TA/TS_N_I_0_25"  library = "work"  arch = ""  type = "comb">
         <pins>
         <pitem  name = "a0"  direction = "in"  />
         <pitem  name = "c"  direction = "in"  />
@@ -642,7 +658,7 @@
         </nets>
     </instance>
 
-    <instance  name = "u_RAM_CS_TA/TS_N_I_0_19"  library = "work"  arch = ""  type = "comb">
+    <instance  name = "u_RAM_CS_TA/TS_N_I_0_23"  library = "work"  arch = ""  type = "comb">
         <pins>
         <pitem  name = "a0"  direction = "in"  />
         <pitem  name = "c"  direction = "in"  />
@@ -658,7 +674,23 @@
         </nets>
     </instance>
 
-    <instance  name = "u_RAM_CS_TA/loadTA_16"  library = "work"  arch = ""  type = "reg">
+    <instance  name = "u_RAM_CS_TA/sampledRW_I_0_24"  library = "work"  arch = ""  type = "comb">
+        <pins>
+        <pitem  name = "c"  direction = "in"  />
+        <pitem  name = "a0"  direction = "in"  />
+        <pitem  name = "a1"  direction = "in"  />
+        <pitem  name = "o"  direction = "out"  />
+        </pins>
+
+        <nets>
+        <nitem  name = "INT_RAM_CS_N_N_5"  />
+        <nitem  name = "u_RAM_CS_TA/sampledRW"  />
+        <nitem  name = "u_RAM_CS_TA/sampledRW_N_33"  />
+        <nitem  name = "u_RAM_CS_TA/sampledRW_N_32"  />
+        </nets>
+    </instance>
+
+    <instance  name = "u_RAM_CS_TA/loadTA_19"  library = "work"  arch = ""  type = "reg">
         <pins>
         <pitem  name = "s"  direction = "in"  />
         <pitem  name = "r"  direction = "in"  />
@@ -675,7 +707,7 @@
         </nets>
     </instance>
 
-    <instance  name = "u_RAM_CS_TA/int_RAM_CS_N_17"  library = "work"  arch = ""  type = "reg">
+    <instance  name = "u_RAM_CS_TA/int_RAM_CS_N_20"  library = "work"  arch = ""  type = "reg">
         <pins>
         <pitem  name = "s"  direction = "in"  />
         <pitem  name = "r"  direction = "in"  />
@@ -689,6 +721,23 @@
         <nitem  name = "EARLY_CLK"  />
         <nitem  name = "u_RAM_CS_TA/int_RAM_CS_N"  />
         <nitem  name = "u_RAM_CS_TA/int_RAM_CS_N_N_22"  />
+        </nets>
+    </instance>
+
+    <instance  name = "u_RAM_CS_TA/sampledRW_21"  library = "work"  arch = ""  type = "reg">
+        <pins>
+        <pitem  name = "s"  direction = "in"  />
+        <pitem  name = "r"  direction = "in"  />
+        <pitem  name = "clk"  direction = "in"  />
+        <pitem  name = "q"  direction = "out"  />
+        <pitem  name = "d"  direction = "in"  />
+        </pins>
+
+        <nets>
+        <nitem  name = "u_RAM_CS_TA/gnd"  />
+        <nitem  name = "EARLY_CLK"  />
+        <nitem  name = "u_RAM_CS_TA/sampledRW"  />
+        <nitem  name = "u_RAM_CS_TA/sampledRW_N_32"  />
         </nets>
     </instance>
 
@@ -716,7 +765,7 @@
         </nets>
     </instance>
 
-    <instance  name = "u_RAM_CS_TA/loadCS_15"  library = "work"  arch = ""  type = "reg">
+    <instance  name = "u_RAM_CS_TA/loadCS_18"  library = "work"  arch = ""  type = "reg">
         <pins>
         <pitem  name = "s"  direction = "in"  />
         <pitem  name = "r"  direction = "in"  />
@@ -729,11 +778,11 @@
         <nitem  name = "u_RAM_CS_TA/gnd"  />
         <nitem  name = "EARLY_CLK"  />
         <nitem  name = "u_RAM_CS_TA/loadCS"  />
-        <nitem  name = "u_RAM_CS_TA/loadCS_N_32"  />
+        <nitem  name = "u_RAM_CS_TA/loadCS_N_34"  />
         </nets>
     </instance>
 
-    <instance  name = "u_RAM_Line_CS_TA/int_RAM_LINE_CS_N_I_0_46"  library = "work"  arch = ""  type = "comb">
+    <instance  name = "u_RAM_Line_CS_TA/int_RAM_LINE_CS_N_I_0_50"  library = "work"  arch = ""  type = "comb">
         <pins>
         <pitem  name = "o"  direction = "out"  />
         <pitem  name = "a0"  direction = "in"  />
@@ -747,7 +796,7 @@
         </nets>
     </instance>
 
-    <instance  name = "u_RAM_Line_CS_TA/int_RAM_LINE_CS_N_I_0_45"  library = "work"  arch = ""  type = "comb">
+    <instance  name = "u_RAM_Line_CS_TA/int_RAM_LINE_CS_N_I_0_49"  library = "work"  arch = ""  type = "comb">
         <pins>
         <pitem  name = "o"  direction = "out"  />
         <pitem  name = "a0"  direction = "in"  />
@@ -817,7 +866,7 @@
         <nets>
         <nitem  name = "u_RAM_Line_CS_TA/gnd"  />
         <nitem  name = "u_RAM_Line_CS_TA/pwr"  />
-        <nitem  name = "RW_OUT"  />
+        <nitem  name = "u_RAM_Line_CS_TA/sampledRW"  />
         <nitem  name = "u_RAM_Line_CS_TA/n5"  />
         <nitem  name = "u_RAM_Line_CS_TA/n6"  />
         <nitem  name = "u_RAM_Line_CS_TA/n7"  />
@@ -908,22 +957,22 @@
         <nitem  name = "u_RAM_Line_CS_TA/n18"  />
         <nitem  name = "u_RAM_Line_CS_TA/n19"  />
         <nitem  name = "u_RAM_Line_CS_TA/n20"  />
-        <nitem  name = "u_RAM_Line_CS_TA/RAM_LINE_CS_END_N_67[15]"  />
-        <nitem  name = "u_RAM_Line_CS_TA/RAM_LINE_CS_END_N_67[14]"  />
-        <nitem  name = "u_RAM_Line_CS_TA/RAM_LINE_CS_END_N_67[13]"  />
-        <nitem  name = "u_RAM_Line_CS_TA/RAM_LINE_CS_END_N_67[12]"  />
-        <nitem  name = "u_RAM_Line_CS_TA/RAM_LINE_CS_END_N_67[11]"  />
-        <nitem  name = "u_RAM_Line_CS_TA/RAM_LINE_CS_END_N_67[10]"  />
-        <nitem  name = "u_RAM_Line_CS_TA/RAM_LINE_CS_END_N_67[9]"  />
-        <nitem  name = "u_RAM_Line_CS_TA/RAM_LINE_CS_END_N_67[8]"  />
-        <nitem  name = "u_RAM_Line_CS_TA/RAM_LINE_CS_END_N_67[7]"  />
-        <nitem  name = "u_RAM_Line_CS_TA/RAM_LINE_CS_END_N_67[6]"  />
-        <nitem  name = "u_RAM_Line_CS_TA/RAM_LINE_CS_END_N_67[5]"  />
-        <nitem  name = "u_RAM_Line_CS_TA/RAM_LINE_CS_END_N_67[4]"  />
-        <nitem  name = "u_RAM_Line_CS_TA/RAM_LINE_CS_END_N_67[3]"  />
-        <nitem  name = "u_RAM_Line_CS_TA/RAM_LINE_CS_END_N_67[2]"  />
-        <nitem  name = "u_RAM_Line_CS_TA/RAM_LINE_CS_END_N_67[1]"  />
-        <nitem  name = "u_RAM_Line_CS_TA/RAM_LINE_CS_END_N_67[0]"  />
+        <nitem  name = "u_RAM_Line_CS_TA/RAM_LINE_CS_END_N_71[15]"  />
+        <nitem  name = "u_RAM_Line_CS_TA/RAM_LINE_CS_END_N_71[14]"  />
+        <nitem  name = "u_RAM_Line_CS_TA/RAM_LINE_CS_END_N_71[13]"  />
+        <nitem  name = "u_RAM_Line_CS_TA/RAM_LINE_CS_END_N_71[12]"  />
+        <nitem  name = "u_RAM_Line_CS_TA/RAM_LINE_CS_END_N_71[11]"  />
+        <nitem  name = "u_RAM_Line_CS_TA/RAM_LINE_CS_END_N_71[10]"  />
+        <nitem  name = "u_RAM_Line_CS_TA/RAM_LINE_CS_END_N_71[9]"  />
+        <nitem  name = "u_RAM_Line_CS_TA/RAM_LINE_CS_END_N_71[8]"  />
+        <nitem  name = "u_RAM_Line_CS_TA/RAM_LINE_CS_END_N_71[7]"  />
+        <nitem  name = "u_RAM_Line_CS_TA/RAM_LINE_CS_END_N_71[6]"  />
+        <nitem  name = "u_RAM_Line_CS_TA/RAM_LINE_CS_END_N_71[5]"  />
+        <nitem  name = "u_RAM_Line_CS_TA/RAM_LINE_CS_END_N_71[4]"  />
+        <nitem  name = "u_RAM_Line_CS_TA/RAM_LINE_CS_END_N_71[3]"  />
+        <nitem  name = "u_RAM_Line_CS_TA/RAM_LINE_CS_END_N_71[2]"  />
+        <nitem  name = "u_RAM_Line_CS_TA/RAM_LINE_CS_END_N_71[1]"  />
+        <nitem  name = "u_RAM_Line_CS_TA/RAM_LINE_CS_END_N_71[0]"  />
         </nets>
     </instance>
 
@@ -935,11 +984,11 @@
 
         <nets>
         <nitem  name = "TS_N"  />
-        <nitem  name = "u_RAM_Line_CS_TA/TS_N_N_66"  />
+        <nitem  name = "u_RAM_Line_CS_TA/TS_N_N_68"  />
         </nets>
     </instance>
 
-    <instance  name = "u_RAM_Line_CS_TA/state_2__I_0_59"  library = "work"  arch = ""  type = "comb">
+    <instance  name = "u_RAM_Line_CS_TA/state_2__I_0_64"  library = "work"  arch = ""  type = "comb">
         <pins>
         <pitem  name = "a[2]"  direction = "in"  />
         <pitem  name = "a[1]"  direction = "in"  />
@@ -951,11 +1000,11 @@
         <nitem  name = "u_RAM_Line_CS_TA/state[2]"  />
         <nitem  name = "u_RAM_Line_CS_TA/state[1]"  />
         <nitem  name = "u_RAM_Line_CS_TA/state[0]"  />
-        <nitem  name = "u_RAM_Line_CS_TA/int_RAM_LINE_CS_N_N_64"  />
+        <nitem  name = "u_RAM_Line_CS_TA/int_RAM_LINE_CS_N_N_66"  />
         </nets>
     </instance>
 
-    <instance  name = "u_RAM_Line_CS_TA/state_2__I_0_50"  library = "work"  arch = ""  type = "comb">
+    <instance  name = "u_RAM_Line_CS_TA/state_2__I_0_54"  library = "work"  arch = ""  type = "comb">
         <pins>
         <pitem  name = "b[1]"  direction = "in"  />
         <pitem  name = "b[0]"  direction = "in"  />
@@ -972,7 +1021,7 @@
         <nitem  name = "u_RAM_Line_CS_TA/state[2]"  />
         <nitem  name = "u_RAM_Line_CS_TA/state[1]"  />
         <nitem  name = "u_RAM_Line_CS_TA/state[0]"  />
-        <nitem  name = "u_RAM_Line_CS_TA/int_RAM_LINE_CS_N_N_63"  />
+        <nitem  name = "u_RAM_Line_CS_TA/int_RAM_LINE_CS_N_N_65"  />
         </nets>
     </instance>
 
@@ -993,7 +1042,7 @@
         <nitem  name = "u_RAM_Line_CS_TA/state[2]"  />
         <nitem  name = "u_RAM_Line_CS_TA/state[1]"  />
         <nitem  name = "u_RAM_Line_CS_TA/state[0]"  />
-        <nitem  name = "u_RAM_Line_CS_TA/int_CLA_N_N_96"  />
+        <nitem  name = "u_RAM_Line_CS_TA/int_CLA_N_N_100"  />
         </nets>
     </instance>
 
@@ -1091,8 +1140,8 @@
 
         <nets>
         <nitem  name = "u_RAM_Line_CS_TA/pwr"  />
-        <nitem  name = "u_RAM_Line_CS_TA/int_CLA_N_N_96"  />
-        <nitem  name = "u_RAM_Line_CS_TA/int_CLA_N_N_95"  />
+        <nitem  name = "u_RAM_Line_CS_TA/int_CLA_N_N_100"  />
+        <nitem  name = "u_RAM_Line_CS_TA/int_CLA_N_N_99"  />
         <nitem  name = "CLA_N"  />
         </nets>
     </instance>
@@ -1114,7 +1163,7 @@
         <nets>
         <nitem  name = "u_RAM_Line_CS_TA/gnd"  />
         <nitem  name = "u_RAM_Line_CS_TA/pwr"  />
-        <nitem  name = "u_RAM_Line_CS_TA/int_CLA_N_N_96"  />
+        <nitem  name = "u_RAM_Line_CS_TA/int_CLA_N_N_100"  />
         <nitem  name = "u_RAM_Line_CS_TA/n75"  />
         <nitem  name = "u_RAM_Line_CS_TA/n76"  />
         <nitem  name = "u_RAM_Line_CS_TA/n77"  />
@@ -1135,8 +1184,8 @@
         <nets>
         <nitem  name = "u_RAM_Line_CS_TA/pwr"  />
         <nitem  name = "u_RAM_Line_CS_TA/int_RAM_LINE_CS_N"  />
-        <nitem  name = "u_RAM_Line_CS_TA/int_RAM_LINE_CS_N_N_63"  />
-        <nitem  name = "u_RAM_Line_CS_TA/int_RAM_LINE_CS_N_N_62"  />
+        <nitem  name = "u_RAM_Line_CS_TA/int_RAM_LINE_CS_N_N_65"  />
+        <nitem  name = "u_RAM_Line_CS_TA/int_RAM_LINE_CS_N_N_64"  />
         </nets>
     </instance>
 
@@ -1150,8 +1199,8 @@
 
         <nets>
         <nitem  name = "u_RAM_Line_CS_TA/pwr"  />
-        <nitem  name = "u_RAM_Line_CS_TA/int_RAM_LINE_CS_N_N_63"  />
-        <nitem  name = "u_RAM_Line_CS_TA/loadCS_N_90"  />
+        <nitem  name = "u_RAM_Line_CS_TA/int_RAM_LINE_CS_N_N_65"  />
+        <nitem  name = "u_RAM_Line_CS_TA/loadCS_N_94"  />
         <nitem  name = "u_RAM_Line_CS_TA/loadCS_keep"  />
         </nets>
     </instance>
@@ -1166,8 +1215,8 @@
 
         <nets>
         <nitem  name = "u_RAM_Line_CS_TA/pwr"  />
-        <nitem  name = "u_RAM_Line_CS_TA/int_RAM_LINE_CS_N_N_63"  />
-        <nitem  name = "u_RAM_Line_CS_TA/loadTA_N_86"  />
+        <nitem  name = "u_RAM_Line_CS_TA/int_RAM_LINE_CS_N_N_65"  />
+        <nitem  name = "u_RAM_Line_CS_TA/loadTA_N_90"  />
         <nitem  name = "u_RAM_Line_CS_TA/loadTA_keep"  />
         </nets>
     </instance>
@@ -1188,7 +1237,7 @@
 
         <nets>
         <nitem  name = "u_RAM_Line_CS_TA/gnd"  />
-        <nitem  name = "u_RAM_Line_CS_TA/int_RAM_LINE_CS_N_N_63"  />
+        <nitem  name = "u_RAM_Line_CS_TA/int_RAM_LINE_CS_N_N_65"  />
         <nitem  name = "u_RAM_Line_CS_TA/n80"  />
         <nitem  name = "u_RAM_Line_CS_TA/n81"  />
         <nitem  name = "u_RAM_Line_CS_TA/n82"  />
@@ -1207,14 +1256,14 @@
         </pins>
 
         <nets>
-        <nitem  name = "u_RAM_Line_CS_TA/int_RAM_LINE_CS_N_N_63"  />
-        <nitem  name = "u_RAM_Line_CS_TA/int_CLA_N_N_95"  />
-        <nitem  name = "u_RAM_Line_CS_TA/int_CLA_N_N_94"  />
+        <nitem  name = "u_RAM_Line_CS_TA/int_RAM_LINE_CS_N_N_65"  />
+        <nitem  name = "u_RAM_Line_CS_TA/int_CLA_N_N_99"  />
+        <nitem  name = "u_RAM_Line_CS_TA/int_CLA_N_N_98"  />
         <nitem  name = "CLA_N"  />
         </nets>
     </instance>
 
-    <instance  name = "u_RAM_Line_CS_TA/int_RAM_LINE_CS_N_I_0_48"  library = "work"  arch = ""  type = "comb">
+    <instance  name = "u_RAM_Line_CS_TA/int_RAM_LINE_CS_N_I_0_52"  library = "work"  arch = ""  type = "comb">
         <pins>
         <pitem  name = "a0"  direction = "in"  />
         <pitem  name = "c"  direction = "in"  />
@@ -1224,13 +1273,13 @@
 
         <nets>
         <nitem  name = "u_RAM_Line_CS_TA/int_RAM_LINE_CS_N"  />
+        <nitem  name = "u_RAM_Line_CS_TA/int_RAM_LINE_CS_N_N_66"  />
         <nitem  name = "u_RAM_Line_CS_TA/int_RAM_LINE_CS_N_N_64"  />
-        <nitem  name = "u_RAM_Line_CS_TA/int_RAM_LINE_CS_N_N_62"  />
-        <nitem  name = "u_RAM_Line_CS_TA/int_RAM_LINE_CS_N_N_61"  />
+        <nitem  name = "u_RAM_Line_CS_TA/int_RAM_LINE_CS_N_N_63"  />
         </nets>
     </instance>
 
-    <instance  name = "u_RAM_Line_CS_TA/loadCS_keep_I_0_54"  library = "work"  arch = ""  type = "comb">
+    <instance  name = "u_RAM_Line_CS_TA/loadCS_keep_I_0_59"  library = "work"  arch = ""  type = "comb">
         <pins>
         <pitem  name = "c"  direction = "in"  />
         <pitem  name = "a1"  direction = "in"  />
@@ -1239,14 +1288,14 @@
         </pins>
 
         <nets>
-        <nitem  name = "u_RAM_Line_CS_TA/int_RAM_LINE_CS_N_N_64"  />
-        <nitem  name = "u_RAM_Line_CS_TA/loadCS_N_90"  />
-        <nitem  name = "u_RAM_Line_CS_TA/loadCS_N_89"  />
+        <nitem  name = "u_RAM_Line_CS_TA/int_RAM_LINE_CS_N_N_66"  />
+        <nitem  name = "u_RAM_Line_CS_TA/loadCS_N_94"  />
+        <nitem  name = "u_RAM_Line_CS_TA/loadCS_N_93"  />
         <nitem  name = "u_RAM_Line_CS_TA/loadCS_keep"  />
         </nets>
     </instance>
 
-    <instance  name = "u_RAM_Line_CS_TA/loadTA_keep_I_0_52"  library = "work"  arch = ""  type = "comb">
+    <instance  name = "u_RAM_Line_CS_TA/loadTA_keep_I_0_57"  library = "work"  arch = ""  type = "comb">
         <pins>
         <pitem  name = "c"  direction = "in"  />
         <pitem  name = "a1"  direction = "in"  />
@@ -1255,9 +1304,9 @@
         </pins>
 
         <nets>
-        <nitem  name = "u_RAM_Line_CS_TA/int_RAM_LINE_CS_N_N_64"  />
-        <nitem  name = "u_RAM_Line_CS_TA/loadTA_N_86"  />
-        <nitem  name = "u_RAM_Line_CS_TA/loadTA_N_85"  />
+        <nitem  name = "u_RAM_Line_CS_TA/int_RAM_LINE_CS_N_N_66"  />
+        <nitem  name = "u_RAM_Line_CS_TA/loadTA_N_90"  />
+        <nitem  name = "u_RAM_Line_CS_TA/loadTA_N_89"  />
         <nitem  name = "u_RAM_Line_CS_TA/loadTA_keep"  />
         </nets>
     </instance>
@@ -1280,7 +1329,7 @@
         <nitem  name = "u_RAM_Line_CS_TA/state[2]"  />
         <nitem  name = "u_RAM_Line_CS_TA/state[1]"  />
         <nitem  name = "u_RAM_Line_CS_TA/state[0]"  />
-        <nitem  name = "u_RAM_Line_CS_TA/int_RAM_LINE_CS_N_N_64"  />
+        <nitem  name = "u_RAM_Line_CS_TA/int_RAM_LINE_CS_N_N_66"  />
         <nitem  name = "u_RAM_Line_CS_TA/n87"  />
         <nitem  name = "u_RAM_Line_CS_TA/n88"  />
         <nitem  name = "u_RAM_Line_CS_TA/n89"  />
@@ -1290,7 +1339,7 @@
         </nets>
     </instance>
 
-    <instance  name = "u_RAM_Line_CS_TA/int_CLA_N_keep_I_0_58"  library = "work"  arch = ""  type = "comb">
+    <instance  name = "u_RAM_Line_CS_TA/int_CLA_N_keep_I_0_63"  library = "work"  arch = ""  type = "comb">
         <pins>
         <pitem  name = "c"  direction = "in"  />
         <pitem  name = "a1"  direction = "in"  />
@@ -1299,9 +1348,9 @@
         </pins>
 
         <nets>
-        <nitem  name = "u_RAM_Line_CS_TA/int_RAM_LINE_CS_N_N_64"  />
-        <nitem  name = "u_RAM_Line_CS_TA/int_CLA_N_N_94"  />
-        <nitem  name = "u_RAM_Line_CS_TA/int_CLA_N_N_93"  />
+        <nitem  name = "u_RAM_Line_CS_TA/int_RAM_LINE_CS_N_N_66"  />
+        <nitem  name = "u_RAM_Line_CS_TA/int_CLA_N_N_98"  />
+        <nitem  name = "u_RAM_Line_CS_TA/int_CLA_N_N_97"  />
         <nitem  name = "CLA_N"  />
         </nets>
     </instance>
@@ -1323,17 +1372,17 @@
         <nets>
         <nitem  name = "u_RAM_Line_CS_TA/gnd"  />
         <nitem  name = "u_RAM_Line_CS_TA/pwr"  />
-        <nitem  name = "u_RAM_Line_CS_TA/TS_N_N_66"  />
+        <nitem  name = "u_RAM_Line_CS_TA/TS_N_N_68"  />
         <nitem  name = "u_RAM_Line_CS_TA/n95"  />
         <nitem  name = "u_RAM_Line_CS_TA/n96"  />
         <nitem  name = "u_RAM_Line_CS_TA/n97"  />
-        <nitem  name = "u_RAM_Line_CS_TA/state_2__N_56[2]"  />
-        <nitem  name = "u_RAM_Line_CS_TA/state_2__N_56[1]"  />
-        <nitem  name = "u_RAM_Line_CS_TA/state_2__N_56[0]"  />
+        <nitem  name = "u_RAM_Line_CS_TA/state_2__N_58[2]"  />
+        <nitem  name = "u_RAM_Line_CS_TA/state_2__N_58[1]"  />
+        <nitem  name = "u_RAM_Line_CS_TA/state_2__N_58[0]"  />
         </nets>
     </instance>
 
-    <instance  name = "u_RAM_Line_CS_TA/loadCS_I_0_55"  library = "work"  arch = ""  type = "comb">
+    <instance  name = "u_RAM_Line_CS_TA/loadCS_I_0_60"  library = "work"  arch = ""  type = "comb">
         <pins>
         <pitem  name = "a1"  direction = "in"  />
         <pitem  name = "c"  direction = "in"  />
@@ -1343,13 +1392,13 @@
 
         <nets>
         <nitem  name = "u_RAM_Line_CS_TA/gnd"  />
-        <nitem  name = "u_RAM_Line_CS_TA/TS_N_N_66"  />
-        <nitem  name = "u_RAM_Line_CS_TA/loadCS_N_89"  />
-        <nitem  name = "u_RAM_Line_CS_TA/loadCS_N_88"  />
+        <nitem  name = "u_RAM_Line_CS_TA/TS_N_N_68"  />
+        <nitem  name = "u_RAM_Line_CS_TA/loadCS_N_93"  />
+        <nitem  name = "u_RAM_Line_CS_TA/loadCS_N_92"  />
         </nets>
     </instance>
 
-    <instance  name = "u_RAM_Line_CS_TA/loadTA_I_0_56"  library = "work"  arch = ""  type = "comb">
+    <instance  name = "u_RAM_Line_CS_TA/loadTA_I_0_61"  library = "work"  arch = ""  type = "comb">
         <pins>
         <pitem  name = "a1"  direction = "in"  />
         <pitem  name = "c"  direction = "in"  />
@@ -1359,9 +1408,9 @@
 
         <nets>
         <nitem  name = "u_RAM_Line_CS_TA/gnd"  />
-        <nitem  name = "u_RAM_Line_CS_TA/TS_N_N_66"  />
-        <nitem  name = "u_RAM_Line_CS_TA/loadTA_N_85"  />
-        <nitem  name = "u_RAM_Line_CS_TA/loadTA_N_84"  />
+        <nitem  name = "u_RAM_Line_CS_TA/TS_N_N_68"  />
+        <nitem  name = "u_RAM_Line_CS_TA/loadTA_N_89"  />
+        <nitem  name = "u_RAM_Line_CS_TA/loadTA_N_88"  />
         </nets>
     </instance>
 
@@ -1375,9 +1424,9 @@
 
         <nets>
         <nitem  name = "u_RAM_Line_CS_TA/gnd"  />
-        <nitem  name = "u_RAM_Line_CS_TA/TS_N_N_66"  />
-        <nitem  name = "u_RAM_Line_CS_TA/int_RAM_LINE_CS_N_N_61"  />
-        <nitem  name = "u_RAM_Line_CS_TA/int_RAM_LINE_CS_N_N_60"  />
+        <nitem  name = "u_RAM_Line_CS_TA/TS_N_N_68"  />
+        <nitem  name = "u_RAM_Line_CS_TA/int_RAM_LINE_CS_N_N_63"  />
+        <nitem  name = "u_RAM_Line_CS_TA/int_RAM_LINE_CS_N_N_62"  />
         </nets>
     </instance>
 
@@ -1391,13 +1440,29 @@
 
         <nets>
         <nitem  name = "u_RAM_Line_CS_TA/gnd"  />
-        <nitem  name = "u_RAM_Line_CS_TA/TS_N_N_66"  />
-        <nitem  name = "u_RAM_Line_CS_TA/int_CLA_N_N_93"  />
-        <nitem  name = "u_RAM_Line_CS_TA/int_CLA_N_N_92"  />
+        <nitem  name = "u_RAM_Line_CS_TA/TS_N_N_68"  />
+        <nitem  name = "u_RAM_Line_CS_TA/int_CLA_N_N_97"  />
+        <nitem  name = "u_RAM_Line_CS_TA/int_CLA_N_N_96"  />
         </nets>
     </instance>
 
-    <instance  name = "u_RAM_Line_CS_TA/state_2__I_0_49"  library = "work"  arch = ""  type = "comb">
+    <instance  name = "u_RAM_Line_CS_TA/sampledRW_I_0"  library = "work"  arch = ""  type = "comb">
+        <pins>
+        <pitem  name = "a1"  direction = "in"  />
+        <pitem  name = "a0"  direction = "in"  />
+        <pitem  name = "c"  direction = "in"  />
+        <pitem  name = "o"  direction = "out"  />
+        </pins>
+
+        <nets>
+        <nitem  name = "RW_OUT"  />
+        <nitem  name = "u_RAM_Line_CS_TA/sampledRW"  />
+        <nitem  name = "u_RAM_Line_CS_TA/TS_N_N_68"  />
+        <nitem  name = "u_RAM_Line_CS_TA/sampledRW_N_70"  />
+        </nets>
+    </instance>
+
+    <instance  name = "u_RAM_Line_CS_TA/state_2__I_0_53"  library = "work"  arch = ""  type = "comb">
         <pins>
         <pitem  name = "cond"  direction = "in"  />
         <pitem  name = "d0[2]"  direction = "in"  />
@@ -1416,16 +1481,16 @@
         <nitem  name = "u_RAM_Line_CS_TA/state[2]"  />
         <nitem  name = "u_RAM_Line_CS_TA/state[1]"  />
         <nitem  name = "u_RAM_Line_CS_TA/state[0]"  />
-        <nitem  name = "u_RAM_Line_CS_TA/state_2__N_56[2]"  />
-        <nitem  name = "u_RAM_Line_CS_TA/state_2__N_56[1]"  />
-        <nitem  name = "u_RAM_Line_CS_TA/state_2__N_56[0]"  />
-        <nitem  name = "u_RAM_Line_CS_TA/state_2__N_53[2]"  />
-        <nitem  name = "u_RAM_Line_CS_TA/state_2__N_53[1]"  />
-        <nitem  name = "u_RAM_Line_CS_TA/state_2__N_53[0]"  />
+        <nitem  name = "u_RAM_Line_CS_TA/state_2__N_58[2]"  />
+        <nitem  name = "u_RAM_Line_CS_TA/state_2__N_58[1]"  />
+        <nitem  name = "u_RAM_Line_CS_TA/state_2__N_58[0]"  />
+        <nitem  name = "u_RAM_Line_CS_TA/state_2__N_55[2]"  />
+        <nitem  name = "u_RAM_Line_CS_TA/state_2__N_55[1]"  />
+        <nitem  name = "u_RAM_Line_CS_TA/state_2__N_55[0]"  />
         </nets>
     </instance>
 
-    <instance  name = "u_RAM_Line_CS_TA/loadCS_keep_I_0_53"  library = "work"  arch = ""  type = "comb">
+    <instance  name = "u_RAM_Line_CS_TA/loadCS_keep_I_0_58"  library = "work"  arch = ""  type = "comb">
         <pins>
         <pitem  name = "c"  direction = "in"  />
         <pitem  name = "a1"  direction = "in"  />
@@ -1435,13 +1500,13 @@
 
         <nets>
         <nitem  name = "CLA_N_N_2"  />
-        <nitem  name = "u_RAM_Line_CS_TA/loadCS_N_88"  />
-        <nitem  name = "u_RAM_Line_CS_TA/loadCS_N_87"  />
+        <nitem  name = "u_RAM_Line_CS_TA/loadCS_N_92"  />
+        <nitem  name = "u_RAM_Line_CS_TA/loadCS_N_91"  />
         <nitem  name = "u_RAM_Line_CS_TA/loadCS_keep"  />
         </nets>
     </instance>
 
-    <instance  name = "u_RAM_Line_CS_TA/loadTA_keep_I_0_51"  library = "work"  arch = ""  type = "comb">
+    <instance  name = "u_RAM_Line_CS_TA/loadTA_keep_I_0_56"  library = "work"  arch = ""  type = "comb">
         <pins>
         <pitem  name = "c"  direction = "in"  />
         <pitem  name = "a1"  direction = "in"  />
@@ -1451,13 +1516,13 @@
 
         <nets>
         <nitem  name = "CLA_N_N_2"  />
-        <nitem  name = "u_RAM_Line_CS_TA/loadTA_N_84"  />
-        <nitem  name = "u_RAM_Line_CS_TA/loadTA_N_83"  />
+        <nitem  name = "u_RAM_Line_CS_TA/loadTA_N_88"  />
+        <nitem  name = "u_RAM_Line_CS_TA/loadTA_N_87"  />
         <nitem  name = "u_RAM_Line_CS_TA/loadTA_keep"  />
         </nets>
     </instance>
 
-    <instance  name = "u_RAM_Line_CS_TA/int_RAM_LINE_CS_N_I_0_47"  library = "work"  arch = ""  type = "comb">
+    <instance  name = "u_RAM_Line_CS_TA/int_RAM_LINE_CS_N_I_0_51"  library = "work"  arch = ""  type = "comb">
         <pins>
         <pitem  name = "c"  direction = "in"  />
         <pitem  name = "a0"  direction = "in"  />
@@ -1468,12 +1533,12 @@
         <nets>
         <nitem  name = "CLA_N_N_2"  />
         <nitem  name = "u_RAM_Line_CS_TA/int_RAM_LINE_CS_N"  />
-        <nitem  name = "u_RAM_Line_CS_TA/int_RAM_LINE_CS_N_N_60"  />
-        <nitem  name = "u_RAM_Line_CS_TA/int_RAM_LINE_CS_N_N_59"  />
+        <nitem  name = "u_RAM_Line_CS_TA/int_RAM_LINE_CS_N_N_62"  />
+        <nitem  name = "u_RAM_Line_CS_TA/int_RAM_LINE_CS_N_N_61"  />
         </nets>
     </instance>
 
-    <instance  name = "u_RAM_Line_CS_TA/int_CLA_N_keep_I_0_57"  library = "work"  arch = ""  type = "comb">
+    <instance  name = "u_RAM_Line_CS_TA/int_CLA_N_keep_I_0_62"  library = "work"  arch = ""  type = "comb">
         <pins>
         <pitem  name = "c"  direction = "in"  />
         <pitem  name = "a1"  direction = "in"  />
@@ -1483,13 +1548,29 @@
 
         <nets>
         <nitem  name = "CLA_N_N_2"  />
-        <nitem  name = "u_RAM_Line_CS_TA/int_CLA_N_N_92"  />
-        <nitem  name = "u_RAM_Line_CS_TA/int_CLA_N_N_91"  />
+        <nitem  name = "u_RAM_Line_CS_TA/int_CLA_N_N_96"  />
+        <nitem  name = "u_RAM_Line_CS_TA/int_CLA_N_N_95"  />
         <nitem  name = "CLA_N"  />
         </nets>
     </instance>
 
-    <instance  name = "u_RAM_Line_CS_TA/loadCS_41"  library = "work"  arch = ""  type = "reg">
+    <instance  name = "u_RAM_Line_CS_TA/sampledRW_I_0_55"  library = "work"  arch = ""  type = "comb">
+        <pins>
+        <pitem  name = "c"  direction = "in"  />
+        <pitem  name = "a0"  direction = "in"  />
+        <pitem  name = "a1"  direction = "in"  />
+        <pitem  name = "o"  direction = "out"  />
+        </pins>
+
+        <nets>
+        <nitem  name = "CLA_N_N_2"  />
+        <nitem  name = "u_RAM_Line_CS_TA/sampledRW"  />
+        <nitem  name = "u_RAM_Line_CS_TA/sampledRW_N_70"  />
+        <nitem  name = "u_RAM_Line_CS_TA/sampledRW_N_69"  />
+        </nets>
+    </instance>
+
+    <instance  name = "u_RAM_Line_CS_TA/loadCS_44"  library = "work"  arch = ""  type = "reg">
         <pins>
         <pitem  name = "r"  direction = "in"  />
         <pitem  name = "s"  direction = "in"  />
@@ -1502,11 +1583,11 @@
         <nitem  name = "u_RAM_Line_CS_TA/gnd"  />
         <nitem  name = "CLK"  />
         <nitem  name = "u_RAM_Line_CS_TA/loadCS"  />
-        <nitem  name = "u_RAM_Line_CS_TA/loadCS_N_87"  />
+        <nitem  name = "u_RAM_Line_CS_TA/loadCS_N_91"  />
         </nets>
     </instance>
 
-    <instance  name = "u_RAM_Line_CS_TA/loadTA_42"  library = "work"  arch = ""  type = "reg">
+    <instance  name = "u_RAM_Line_CS_TA/loadTA_45"  library = "work"  arch = ""  type = "reg">
         <pins>
         <pitem  name = "r"  direction = "in"  />
         <pitem  name = "s"  direction = "in"  />
@@ -1519,11 +1600,11 @@
         <nitem  name = "u_RAM_Line_CS_TA/gnd"  />
         <nitem  name = "CLK"  />
         <nitem  name = "u_RAM_Line_CS_TA/loadTA"  />
-        <nitem  name = "u_RAM_Line_CS_TA/loadTA_N_83"  />
+        <nitem  name = "u_RAM_Line_CS_TA/loadTA_N_87"  />
         </nets>
     </instance>
 
-    <instance  name = "u_RAM_Line_CS_TA/int_RAM_LINE_CS_N_43"  library = "work"  arch = ""  type = "reg">
+    <instance  name = "u_RAM_Line_CS_TA/int_RAM_LINE_CS_N_46"  library = "work"  arch = ""  type = "reg">
         <pins>
         <pitem  name = "s"  direction = "in"  />
         <pitem  name = "r"  direction = "in"  />
@@ -1536,11 +1617,11 @@
         <nitem  name = "u_RAM_Line_CS_TA/gnd"  />
         <nitem  name = "CLK"  />
         <nitem  name = "u_RAM_Line_CS_TA/int_RAM_LINE_CS_N"  />
-        <nitem  name = "u_RAM_Line_CS_TA/int_RAM_LINE_CS_N_N_59"  />
+        <nitem  name = "u_RAM_Line_CS_TA/int_RAM_LINE_CS_N_N_61"  />
         </nets>
     </instance>
 
-    <instance  name = "u_RAM_Line_CS_TA/int_CLA_N_44"  library = "work"  arch = ""  type = "reg">
+    <instance  name = "u_RAM_Line_CS_TA/int_CLA_N_47"  library = "work"  arch = ""  type = "reg">
         <pins>
         <pitem  name = "s"  direction = "in"  />
         <pitem  name = "r"  direction = "in"  />
@@ -1552,8 +1633,25 @@
         <nets>
         <nitem  name = "u_RAM_Line_CS_TA/gnd"  />
         <nitem  name = "CLK"  />
-        <nitem  name = "u_RAM_Line_CS_TA/int_CLA_N_N_91"  />
+        <nitem  name = "u_RAM_Line_CS_TA/int_CLA_N_N_95"  />
         <nitem  name = "u_RAM_Line_CS_TA/int_CLA_N"  />
+        </nets>
+    </instance>
+
+    <instance  name = "u_RAM_Line_CS_TA/sampledRW_48"  library = "work"  arch = ""  type = "reg">
+        <pins>
+        <pitem  name = "s"  direction = "in"  />
+        <pitem  name = "r"  direction = "in"  />
+        <pitem  name = "clk"  direction = "in"  />
+        <pitem  name = "q"  direction = "out"  />
+        <pitem  name = "d"  direction = "in"  />
+        </pins>
+
+        <nets>
+        <nitem  name = "u_RAM_Line_CS_TA/gnd"  />
+        <nitem  name = "CLK"  />
+        <nitem  name = "u_RAM_Line_CS_TA/sampledRW"  />
+        <nitem  name = "u_RAM_Line_CS_TA/sampledRW_N_69"  />
         </nets>
     </instance>
 
@@ -1616,9 +1714,9 @@
         <nitem  name = "u_RAM_Line_CS_TA/state[2]"  />
         <nitem  name = "u_RAM_Line_CS_TA/state[1]"  />
         <nitem  name = "u_RAM_Line_CS_TA/state[0]"  />
-        <nitem  name = "u_RAM_Line_CS_TA/state_2__N_53[2]"  />
-        <nitem  name = "u_RAM_Line_CS_TA/state_2__N_53[1]"  />
-        <nitem  name = "u_RAM_Line_CS_TA/state_2__N_53[0]"  />
+        <nitem  name = "u_RAM_Line_CS_TA/state_2__N_55[2]"  />
+        <nitem  name = "u_RAM_Line_CS_TA/state_2__N_55[1]"  />
+        <nitem  name = "u_RAM_Line_CS_TA/state_2__N_55[0]"  />
         </nets>
     </instance>
 
@@ -1631,8 +1729,8 @@
 
         <nets>
         <nitem  name = "u_ROM_CS_TA/state"  />
-        <nitem  name = "u_ROM_CS_TA/state_N_157"  />
-        <nitem  name = "u_ROM_CS_TA/state_N_156"  />
+        <nitem  name = "u_ROM_CS_TA/state_N_161"  />
+        <nitem  name = "u_ROM_CS_TA/state_N_160"  />
         </nets>
     </instance>
 
@@ -1706,7 +1804,7 @@
         <nets>
         <nitem  name = "u_ROM_CS_TA/gnd"  />
         <nitem  name = "u_ROM_CS_TA/pwr"  />
-        <nitem  name = "RW_OUT"  />
+        <nitem  name = "u_ROM_CS_TA/sampledRW"  />
         <nitem  name = "u_ROM_CS_TA/n4"  />
         <nitem  name = "u_ROM_CS_TA/n5"  />
         <nitem  name = "u_ROM_CS_TA/n6"  />
@@ -1797,22 +1895,22 @@
         <nitem  name = "u_ROM_CS_TA/n17"  />
         <nitem  name = "u_ROM_CS_TA/n18"  />
         <nitem  name = "u_ROM_CS_TA/n19"  />
-        <nitem  name = "u_ROM_CS_TA/ROM_CS_END_N_138[15]"  />
-        <nitem  name = "u_ROM_CS_TA/ROM_CS_END_N_138[14]"  />
-        <nitem  name = "u_ROM_CS_TA/ROM_CS_END_N_138[13]"  />
-        <nitem  name = "u_ROM_CS_TA/ROM_CS_END_N_138[12]"  />
-        <nitem  name = "u_ROM_CS_TA/ROM_CS_END_N_138[11]"  />
-        <nitem  name = "u_ROM_CS_TA/ROM_CS_END_N_138[10]"  />
-        <nitem  name = "u_ROM_CS_TA/ROM_CS_END_N_138[9]"  />
-        <nitem  name = "u_ROM_CS_TA/ROM_CS_END_N_138[8]"  />
-        <nitem  name = "u_ROM_CS_TA/ROM_CS_END_N_138[7]"  />
-        <nitem  name = "u_ROM_CS_TA/ROM_CS_END_N_138[6]"  />
-        <nitem  name = "u_ROM_CS_TA/ROM_CS_END_N_138[5]"  />
-        <nitem  name = "u_ROM_CS_TA/ROM_CS_END_N_138[4]"  />
-        <nitem  name = "u_ROM_CS_TA/ROM_CS_END_N_138[3]"  />
-        <nitem  name = "u_ROM_CS_TA/ROM_CS_END_N_138[2]"  />
-        <nitem  name = "u_ROM_CS_TA/ROM_CS_END_N_138[1]"  />
-        <nitem  name = "u_ROM_CS_TA/ROM_CS_END_N_138[0]"  />
+        <nitem  name = "u_ROM_CS_TA/ROM_CS_END_N_142[15]"  />
+        <nitem  name = "u_ROM_CS_TA/ROM_CS_END_N_142[14]"  />
+        <nitem  name = "u_ROM_CS_TA/ROM_CS_END_N_142[13]"  />
+        <nitem  name = "u_ROM_CS_TA/ROM_CS_END_N_142[12]"  />
+        <nitem  name = "u_ROM_CS_TA/ROM_CS_END_N_142[11]"  />
+        <nitem  name = "u_ROM_CS_TA/ROM_CS_END_N_142[10]"  />
+        <nitem  name = "u_ROM_CS_TA/ROM_CS_END_N_142[9]"  />
+        <nitem  name = "u_ROM_CS_TA/ROM_CS_END_N_142[8]"  />
+        <nitem  name = "u_ROM_CS_TA/ROM_CS_END_N_142[7]"  />
+        <nitem  name = "u_ROM_CS_TA/ROM_CS_END_N_142[6]"  />
+        <nitem  name = "u_ROM_CS_TA/ROM_CS_END_N_142[5]"  />
+        <nitem  name = "u_ROM_CS_TA/ROM_CS_END_N_142[4]"  />
+        <nitem  name = "u_ROM_CS_TA/ROM_CS_END_N_142[3]"  />
+        <nitem  name = "u_ROM_CS_TA/ROM_CS_END_N_142[2]"  />
+        <nitem  name = "u_ROM_CS_TA/ROM_CS_END_N_142[1]"  />
+        <nitem  name = "u_ROM_CS_TA/ROM_CS_END_N_142[0]"  />
         </nets>
     </instance>
 
@@ -1824,7 +1922,7 @@
 
         <nets>
         <nitem  name = "TS_N"  />
-        <nitem  name = "u_ROM_CS_TA/TS_N_N_137"  />
+        <nitem  name = "u_ROM_CS_TA/TS_N_N_141"  />
         </nets>
     </instance>
 
@@ -1840,7 +1938,7 @@
         <nitem  name = "u_ROM_CS_TA/gnd"  />
         <nitem  name = "RW_OUT"  />
         <nitem  name = "u_ROM_CS_TA/ROM_CS_END"  />
-        <nitem  name = "u_ROM_CS_TA/loadTA_N_161"  />
+        <nitem  name = "u_ROM_CS_TA/loadTA_N_165"  />
         </nets>
     </instance>
 
@@ -1856,11 +1954,11 @@
         <nitem  name = "u_ROM_CS_TA/gnd"  />
         <nitem  name = "u_ROM_CS_TA/ROM_CS_END"  />
         <nitem  name = "u_ROM_CS_TA/state"  />
-        <nitem  name = "u_ROM_CS_TA/state_N_157"  />
+        <nitem  name = "u_ROM_CS_TA/state_N_161"  />
         </nets>
     </instance>
 
-    <instance  name = "u_ROM_CS_TA/ROM_CS_END_I_0_32"  library = "work"  arch = ""  type = "comb">
+    <instance  name = "u_ROM_CS_TA/ROM_CS_END_I_0_37"  library = "work"  arch = ""  type = "comb">
         <pins>
         <pitem  name = "a0"  direction = "in"  />
         <pitem  name = "a1"  direction = "in"  />
@@ -1872,7 +1970,7 @@
         <nitem  name = "u_ROM_CS_TA/pwr"  />
         <nitem  name = "u_ROM_CS_TA/ROM_CS_END"  />
         <nitem  name = "u_ROM_CS_TA/state"  />
-        <nitem  name = "u_ROM_CS_TA/int_ROM_CS_N_N_135"  />
+        <nitem  name = "u_ROM_CS_TA/int_ROM_CS_N_N_139"  />
         </nets>
     </instance>
 
@@ -1888,7 +1986,7 @@
         <nitem  name = "u_ROM_CS_TA/pwr"  />
         <nitem  name = "u_ROM_CS_TA/ROM_CS_END"  />
         <nitem  name = "u_ROM_CS_TA/state"  />
-        <nitem  name = "u_ROM_CS_TA/loadCS_N_164"  />
+        <nitem  name = "u_ROM_CS_TA/loadCS_N_170"  />
         </nets>
     </instance>
 
@@ -1903,8 +2001,8 @@
         <nets>
         <nitem  name = "u_ROM_CS_TA/pwr"  />
         <nitem  name = "u_ROM_CS_TA/state"  />
-        <nitem  name = "u_ROM_CS_TA/loadTA_N_161"  />
-        <nitem  name = "u_ROM_CS_TA/loadTA_N_160"  />
+        <nitem  name = "u_ROM_CS_TA/loadTA_N_165"  />
+        <nitem  name = "u_ROM_CS_TA/loadTA_N_164"  />
         </nets>
     </instance>
 
@@ -1918,9 +2016,9 @@
 
         <nets>
         <nitem  name = "u_ROM_CS_TA/pwr"  />
-        <nitem  name = "u_ROM_CS_TA/TS_N_N_137"  />
-        <nitem  name = "u_ROM_CS_TA/state_N_156"  />
-        <nitem  name = "u_ROM_CS_TA/state_N_155"  />
+        <nitem  name = "u_ROM_CS_TA/TS_N_N_141"  />
+        <nitem  name = "u_ROM_CS_TA/state_N_160"  />
+        <nitem  name = "u_ROM_CS_TA/state_N_159"  />
         </nets>
     </instance>
 
@@ -1934,9 +2032,9 @@
 
         <nets>
         <nitem  name = "u_ROM_CS_TA/gnd"  />
-        <nitem  name = "u_ROM_CS_TA/TS_N_N_137"  />
-        <nitem  name = "u_ROM_CS_TA/loadCS_N_164"  />
-        <nitem  name = "u_ROM_CS_TA/loadCS_N_163"  />
+        <nitem  name = "u_ROM_CS_TA/TS_N_N_141"  />
+        <nitem  name = "u_ROM_CS_TA/loadCS_N_170"  />
+        <nitem  name = "u_ROM_CS_TA/loadCS_N_169"  />
         </nets>
     </instance>
 
@@ -1950,9 +2048,9 @@
 
         <nets>
         <nitem  name = "u_ROM_CS_TA/gnd"  />
-        <nitem  name = "u_ROM_CS_TA/TS_N_N_137"  />
-        <nitem  name = "u_ROM_CS_TA/loadTA_N_160"  />
-        <nitem  name = "u_ROM_CS_TA/loadTA_N_159"  />
+        <nitem  name = "u_ROM_CS_TA/TS_N_N_141"  />
+        <nitem  name = "u_ROM_CS_TA/loadTA_N_164"  />
+        <nitem  name = "u_ROM_CS_TA/loadTA_N_163"  />
         </nets>
     </instance>
 
@@ -1966,13 +2064,29 @@
 
         <nets>
         <nitem  name = "u_ROM_CS_TA/gnd"  />
-        <nitem  name = "u_ROM_CS_TA/TS_N_N_137"  />
-        <nitem  name = "u_ROM_CS_TA/int_ROM_CS_N_N_135"  />
-        <nitem  name = "u_ROM_CS_TA/int_ROM_CS_N_N_134"  />
+        <nitem  name = "u_ROM_CS_TA/TS_N_N_141"  />
+        <nitem  name = "u_ROM_CS_TA/int_ROM_CS_N_N_139"  />
+        <nitem  name = "u_ROM_CS_TA/int_ROM_CS_N_N_138"  />
         </nets>
     </instance>
 
-    <instance  name = "u_ROM_CS_TA/state_I_0_31"  library = "work"  arch = ""  type = "comb">
+    <instance  name = "u_ROM_CS_TA/sampledRW_I_0"  library = "work"  arch = ""  type = "comb">
+        <pins>
+        <pitem  name = "a1"  direction = "in"  />
+        <pitem  name = "a0"  direction = "in"  />
+        <pitem  name = "c"  direction = "in"  />
+        <pitem  name = "o"  direction = "out"  />
+        </pins>
+
+        <nets>
+        <nitem  name = "RW_OUT"  />
+        <nitem  name = "u_ROM_CS_TA/sampledRW"  />
+        <nitem  name = "u_ROM_CS_TA/TS_N_N_141"  />
+        <nitem  name = "u_ROM_CS_TA/sampledRW_N_167"  />
+        </nets>
+    </instance>
+
+    <instance  name = "u_ROM_CS_TA/state_I_0_35"  library = "work"  arch = ""  type = "comb">
         <pins>
         <pitem  name = "a0"  direction = "in"  />
         <pitem  name = "c"  direction = "in"  />
@@ -1983,12 +2097,12 @@
         <nets>
         <nitem  name = "u_ROM_CS_TA/gnd"  />
         <nitem  name = "ROM_CS_ADDR"  />
-        <nitem  name = "u_ROM_CS_TA/state_N_155"  />
-        <nitem  name = "u_ROM_CS_TA/state_N_154"  />
+        <nitem  name = "u_ROM_CS_TA/state_N_159"  />
+        <nitem  name = "u_ROM_CS_TA/state_N_158"  />
         </nets>
     </instance>
 
-    <instance  name = "u_ROM_CS_TA/loadCS_I_0_33"  library = "work"  arch = ""  type = "comb">
+    <instance  name = "u_ROM_CS_TA/loadCS_I_0_38"  library = "work"  arch = ""  type = "comb">
         <pins>
         <pitem  name = "a0"  direction = "in"  />
         <pitem  name = "c"  direction = "in"  />
@@ -1999,12 +2113,12 @@
         <nets>
         <nitem  name = "u_ROM_CS_TA/pwr"  />
         <nitem  name = "ROM_CS_ADDR"  />
-        <nitem  name = "u_ROM_CS_TA/loadCS_N_163"  />
-        <nitem  name = "u_ROM_CS_TA/loadCS_N_162"  />
+        <nitem  name = "u_ROM_CS_TA/loadCS_N_169"  />
+        <nitem  name = "u_ROM_CS_TA/loadCS_N_168"  />
         </nets>
     </instance>
 
-    <instance  name = "u_ROM_CS_TA/loadTA_I_0_34"  library = "work"  arch = ""  type = "comb">
+    <instance  name = "u_ROM_CS_TA/loadTA_I_0_39"  library = "work"  arch = ""  type = "comb">
         <pins>
         <pitem  name = "a0"  direction = "in"  />
         <pitem  name = "c"  direction = "in"  />
@@ -2015,8 +2129,8 @@
         <nets>
         <nitem  name = "u_ROM_CS_TA/pwr"  />
         <nitem  name = "ROM_CS_ADDR"  />
-        <nitem  name = "u_ROM_CS_TA/loadTA_N_159"  />
-        <nitem  name = "u_ROM_CS_TA/loadTA_N_158"  />
+        <nitem  name = "u_ROM_CS_TA/loadTA_N_163"  />
+        <nitem  name = "u_ROM_CS_TA/loadTA_N_162"  />
         </nets>
     </instance>
 
@@ -2031,12 +2145,28 @@
         <nets>
         <nitem  name = "u_ROM_CS_TA/pwr"  />
         <nitem  name = "ROM_CS_ADDR"  />
-        <nitem  name = "u_ROM_CS_TA/int_ROM_CS_N_N_134"  />
-        <nitem  name = "u_ROM_CS_TA/int_ROM_CS_N_N_133"  />
+        <nitem  name = "u_ROM_CS_TA/int_ROM_CS_N_N_138"  />
+        <nitem  name = "u_ROM_CS_TA/int_ROM_CS_N_N_137"  />
         </nets>
     </instance>
 
-    <instance  name = "u_ROM_CS_TA/loadCS_27"  library = "work"  arch = ""  type = "reg">
+    <instance  name = "u_ROM_CS_TA/sampledRW_I_0_36"  library = "work"  arch = ""  type = "comb">
+        <pins>
+        <pitem  name = "c"  direction = "in"  />
+        <pitem  name = "a0"  direction = "in"  />
+        <pitem  name = "a1"  direction = "in"  />
+        <pitem  name = "o"  direction = "out"  />
+        </pins>
+
+        <nets>
+        <nitem  name = "ROM_CS_ADDR"  />
+        <nitem  name = "u_ROM_CS_TA/sampledRW"  />
+        <nitem  name = "u_ROM_CS_TA/sampledRW_N_167"  />
+        <nitem  name = "u_ROM_CS_TA/sampledRW_N_166"  />
+        </nets>
+    </instance>
+
+    <instance  name = "u_ROM_CS_TA/loadCS_30"  library = "work"  arch = ""  type = "reg">
         <pins>
         <pitem  name = "s"  direction = "in"  />
         <pitem  name = "r"  direction = "in"  />
@@ -2048,12 +2178,12 @@
         <nets>
         <nitem  name = "u_ROM_CS_TA/gnd"  />
         <nitem  name = "CLK"  />
-        <nitem  name = "u_ROM_CS_TA/loadCS_N_162"  />
+        <nitem  name = "u_ROM_CS_TA/loadCS_N_168"  />
         <nitem  name = "u_ROM_CS_TA/loadCS"  />
         </nets>
     </instance>
 
-    <instance  name = "u_ROM_CS_TA/loadTA_28"  library = "work"  arch = ""  type = "reg">
+    <instance  name = "u_ROM_CS_TA/loadTA_31"  library = "work"  arch = ""  type = "reg">
         <pins>
         <pitem  name = "s"  direction = "in"  />
         <pitem  name = "r"  direction = "in"  />
@@ -2066,11 +2196,11 @@
         <nitem  name = "u_ROM_CS_TA/gnd"  />
         <nitem  name = "CLK"  />
         <nitem  name = "u_ROM_CS_TA/loadTA"  />
-        <nitem  name = "u_ROM_CS_TA/loadTA_N_158"  />
+        <nitem  name = "u_ROM_CS_TA/loadTA_N_162"  />
         </nets>
     </instance>
 
-    <instance  name = "u_ROM_CS_TA/int_ROM_CS_N_29"  library = "work"  arch = ""  type = "reg">
+    <instance  name = "u_ROM_CS_TA/int_ROM_CS_N_32"  library = "work"  arch = ""  type = "reg">
         <pins>
         <pitem  name = "s"  direction = "in"  />
         <pitem  name = "r"  direction = "in"  />
@@ -2083,7 +2213,24 @@
         <nitem  name = "u_ROM_CS_TA/gnd"  />
         <nitem  name = "CLK"  />
         <nitem  name = "u_ROM_CS_TA/int_ROM_CS_N"  />
-        <nitem  name = "u_ROM_CS_TA/int_ROM_CS_N_N_133"  />
+        <nitem  name = "u_ROM_CS_TA/int_ROM_CS_N_N_137"  />
+        </nets>
+    </instance>
+
+    <instance  name = "u_ROM_CS_TA/sampledRW_33"  library = "work"  arch = ""  type = "reg">
+        <pins>
+        <pitem  name = "s"  direction = "in"  />
+        <pitem  name = "r"  direction = "in"  />
+        <pitem  name = "clk"  direction = "in"  />
+        <pitem  name = "q"  direction = "out"  />
+        <pitem  name = "d"  direction = "in"  />
+        </pins>
+
+        <nets>
+        <nitem  name = "u_ROM_CS_TA/gnd"  />
+        <nitem  name = "CLK"  />
+        <nitem  name = "u_ROM_CS_TA/sampledRW"  />
+        <nitem  name = "u_ROM_CS_TA/sampledRW_N_166"  />
         </nets>
     </instance>
 
@@ -2111,7 +2258,7 @@
         </nets>
     </instance>
 
-    <instance  name = "u_ROM_CS_TA/state_26"  library = "work"  arch = ""  type = "reg">
+    <instance  name = "u_ROM_CS_TA/state_29"  library = "work"  arch = ""  type = "reg">
         <pins>
         <pitem  name = "s"  direction = "in"  />
         <pitem  name = "r"  direction = "in"  />
@@ -2124,7 +2271,7 @@
         <nitem  name = "u_ROM_CS_TA/gnd"  />
         <nitem  name = "CLK"  />
         <nitem  name = "u_ROM_CS_TA/state"  />
-        <nitem  name = "u_ROM_CS_TA/state_N_154"  />
+        <nitem  name = "u_ROM_CS_TA/state_N_158"  />
         </nets>
     </instance>
 
@@ -2135,8 +2282,8 @@
         </pins>
 
         <nets>
-        <nitem  name = "CLKOS"  />
-        <nitem  name = "u_RAM_CS_TA/u_SR_RAMS_CS/Clock_N_51"  />
+        <nitem  name = "HI_FREQ_TIMING_CLK"  />
+        <nitem  name = "u_RAM_CS_TA/u_SR_RAMS_CS/Clock_N_53"  />
         </nets>
     </instance>
 
@@ -2152,7 +2299,7 @@
         <nitem  name = "u_RAM_CS_TA/u_SR_RAMS_CS/pwr"  />
         <nitem  name = "u_RAM_CS_TA/gnd"  />
         <nitem  name = "u_RAM_CS_TA/loadCS_keep"  />
-        <nitem  name = "u_RAM_CS_TA/u_SR_RAMS_CS/load_half_N_49"  />
+        <nitem  name = "u_RAM_CS_TA/u_SR_RAMS_CS/load_half_N_51"  />
         </nets>
     </instance>
 
@@ -2167,9 +2314,9 @@
 
         <nets>
         <nitem  name = "u_RAM_CS_TA/u_SR_RAMS_CS/gnd"  />
-        <nitem  name = "CLKOS"  />
+        <nitem  name = "HI_FREQ_TIMING_CLK"  />
         <nitem  name = "u_RAM_CS_TA/u_SR_RAMS_CS/load_registered"  />
-        <nitem  name = "u_RAM_CS_TA/u_SR_RAMS_CS/load_registered_N_52"  />
+        <nitem  name = "u_RAM_CS_TA/u_SR_RAMS_CS/load_registered_N_54"  />
         </nets>
     </instance>
 
@@ -2185,7 +2332,7 @@
         <nitem  name = "u_RAM_CS_TA/u_SR_RAMS_CS/pwr"  />
         <nitem  name = "u_RAM_CS_TA/gnd"  />
         <nitem  name = "u_RAM_CS_TA/u_SR_RAMS_CS/load_half"  />
-        <nitem  name = "u_RAM_CS_TA/u_SR_RAMS_CS/load_registered_N_52"  />
+        <nitem  name = "u_RAM_CS_TA/u_SR_RAMS_CS/load_registered_N_54"  />
         </nets>
     </instance>
 
@@ -2228,7 +2375,7 @@
 
         <nets>
         <nitem  name = "u_RAM_CS_TA/u_SR_RAMS_CS/gnd"  />
-        <nitem  name = "CLKOS"  />
+        <nitem  name = "HI_FREQ_TIMING_CLK"  />
         <nitem  name = "u_RAM_CS_TA/RAM_CS_END"  />
         <nitem  name = "u_RAM_CS_TA/u_SR_RAMS_CS/shift_reg[6]"  />
         <nitem  name = "u_RAM_CS_TA/u_SR_RAMS_CS/shift_reg[5]"  />
@@ -2237,14 +2384,14 @@
         <nitem  name = "u_RAM_CS_TA/u_SR_RAMS_CS/shift_reg[2]"  />
         <nitem  name = "u_RAM_CS_TA/u_SR_RAMS_CS/shift_reg[1]"  />
         <nitem  name = "u_RAM_CS_TA/u_SR_RAMS_CS/shift_reg[0]"  />
-        <nitem  name = "u_RAM_CS_TA/u_SR_RAMS_CS/shift_reg_7__N_33[7]"  />
-        <nitem  name = "u_RAM_CS_TA/u_SR_RAMS_CS/shift_reg_7__N_33[6]"  />
-        <nitem  name = "u_RAM_CS_TA/u_SR_RAMS_CS/shift_reg_7__N_33[5]"  />
-        <nitem  name = "u_RAM_CS_TA/u_SR_RAMS_CS/shift_reg_7__N_33[4]"  />
-        <nitem  name = "u_RAM_CS_TA/u_SR_RAMS_CS/shift_reg_7__N_33[3]"  />
-        <nitem  name = "u_RAM_CS_TA/u_SR_RAMS_CS/shift_reg_7__N_33[2]"  />
-        <nitem  name = "u_RAM_CS_TA/u_SR_RAMS_CS/shift_reg_7__N_33[1]"  />
-        <nitem  name = "u_RAM_CS_TA/u_SR_RAMS_CS/shift_reg_7__N_33[0]"  />
+        <nitem  name = "u_RAM_CS_TA/u_SR_RAMS_CS/shift_reg_7__N_35[7]"  />
+        <nitem  name = "u_RAM_CS_TA/u_SR_RAMS_CS/shift_reg_7__N_35[6]"  />
+        <nitem  name = "u_RAM_CS_TA/u_SR_RAMS_CS/shift_reg_7__N_35[5]"  />
+        <nitem  name = "u_RAM_CS_TA/u_SR_RAMS_CS/shift_reg_7__N_35[4]"  />
+        <nitem  name = "u_RAM_CS_TA/u_SR_RAMS_CS/shift_reg_7__N_35[3]"  />
+        <nitem  name = "u_RAM_CS_TA/u_SR_RAMS_CS/shift_reg_7__N_35[2]"  />
+        <nitem  name = "u_RAM_CS_TA/u_SR_RAMS_CS/shift_reg_7__N_35[1]"  />
+        <nitem  name = "u_RAM_CS_TA/u_SR_RAMS_CS/shift_reg_7__N_35[0]"  />
         </nets>
     </instance>
 
@@ -2353,14 +2500,14 @@
         <nitem  name = "u_RAM_CS_TA/u_SR_RAMS_CS/n13"  />
         <nitem  name = "u_RAM_CS_TA/u_SR_RAMS_CS/n14"  />
         <nitem  name = "u_RAM_CS_TA/u_SR_RAMS_CS/n15"  />
-        <nitem  name = "u_RAM_CS_TA/u_SR_RAMS_CS/shift_reg_7__N_41[7]"  />
-        <nitem  name = "u_RAM_CS_TA/u_SR_RAMS_CS/shift_reg_7__N_41[6]"  />
-        <nitem  name = "u_RAM_CS_TA/u_SR_RAMS_CS/shift_reg_7__N_41[5]"  />
-        <nitem  name = "u_RAM_CS_TA/u_SR_RAMS_CS/shift_reg_7__N_41[4]"  />
-        <nitem  name = "u_RAM_CS_TA/u_SR_RAMS_CS/shift_reg_7__N_41[3]"  />
-        <nitem  name = "u_RAM_CS_TA/u_SR_RAMS_CS/shift_reg_7__N_41[2]"  />
-        <nitem  name = "u_RAM_CS_TA/u_SR_RAMS_CS/shift_reg_7__N_41[1]"  />
-        <nitem  name = "u_RAM_CS_TA/u_SR_RAMS_CS/shift_reg_7__N_41[0]"  />
+        <nitem  name = "u_RAM_CS_TA/u_SR_RAMS_CS/shift_reg_7__N_43[7]"  />
+        <nitem  name = "u_RAM_CS_TA/u_SR_RAMS_CS/shift_reg_7__N_43[6]"  />
+        <nitem  name = "u_RAM_CS_TA/u_SR_RAMS_CS/shift_reg_7__N_43[5]"  />
+        <nitem  name = "u_RAM_CS_TA/u_SR_RAMS_CS/shift_reg_7__N_43[4]"  />
+        <nitem  name = "u_RAM_CS_TA/u_SR_RAMS_CS/shift_reg_7__N_43[3]"  />
+        <nitem  name = "u_RAM_CS_TA/u_SR_RAMS_CS/shift_reg_7__N_43[2]"  />
+        <nitem  name = "u_RAM_CS_TA/u_SR_RAMS_CS/shift_reg_7__N_43[1]"  />
+        <nitem  name = "u_RAM_CS_TA/u_SR_RAMS_CS/shift_reg_7__N_43[0]"  />
         </nets>
     </instance>
 
@@ -2396,22 +2543,22 @@
         <nets>
         <nitem  name = "u_RAM_CS_TA/u_SR_RAMS_CS/gnd"  />
         <nitem  name = "u_RAM_CS_TA/gnd"  />
-        <nitem  name = "u_RAM_CS_TA/u_SR_RAMS_CS/shift_reg_7__N_41[7]"  />
-        <nitem  name = "u_RAM_CS_TA/u_SR_RAMS_CS/shift_reg_7__N_41[6]"  />
-        <nitem  name = "u_RAM_CS_TA/u_SR_RAMS_CS/shift_reg_7__N_41[5]"  />
-        <nitem  name = "u_RAM_CS_TA/u_SR_RAMS_CS/shift_reg_7__N_41[4]"  />
-        <nitem  name = "u_RAM_CS_TA/u_SR_RAMS_CS/shift_reg_7__N_41[3]"  />
-        <nitem  name = "u_RAM_CS_TA/u_SR_RAMS_CS/shift_reg_7__N_41[2]"  />
-        <nitem  name = "u_RAM_CS_TA/u_SR_RAMS_CS/shift_reg_7__N_41[1]"  />
-        <nitem  name = "u_RAM_CS_TA/u_SR_RAMS_CS/shift_reg_7__N_41[0]"  />
-        <nitem  name = "u_RAM_CS_TA/u_SR_RAMS_CS/shift_reg_7__N_33[7]"  />
-        <nitem  name = "u_RAM_CS_TA/u_SR_RAMS_CS/shift_reg_7__N_33[6]"  />
-        <nitem  name = "u_RAM_CS_TA/u_SR_RAMS_CS/shift_reg_7__N_33[5]"  />
-        <nitem  name = "u_RAM_CS_TA/u_SR_RAMS_CS/shift_reg_7__N_33[4]"  />
-        <nitem  name = "u_RAM_CS_TA/u_SR_RAMS_CS/shift_reg_7__N_33[3]"  />
-        <nitem  name = "u_RAM_CS_TA/u_SR_RAMS_CS/shift_reg_7__N_33[2]"  />
-        <nitem  name = "u_RAM_CS_TA/u_SR_RAMS_CS/shift_reg_7__N_33[1]"  />
-        <nitem  name = "u_RAM_CS_TA/u_SR_RAMS_CS/shift_reg_7__N_33[0]"  />
+        <nitem  name = "u_RAM_CS_TA/u_SR_RAMS_CS/shift_reg_7__N_43[7]"  />
+        <nitem  name = "u_RAM_CS_TA/u_SR_RAMS_CS/shift_reg_7__N_43[6]"  />
+        <nitem  name = "u_RAM_CS_TA/u_SR_RAMS_CS/shift_reg_7__N_43[5]"  />
+        <nitem  name = "u_RAM_CS_TA/u_SR_RAMS_CS/shift_reg_7__N_43[4]"  />
+        <nitem  name = "u_RAM_CS_TA/u_SR_RAMS_CS/shift_reg_7__N_43[3]"  />
+        <nitem  name = "u_RAM_CS_TA/u_SR_RAMS_CS/shift_reg_7__N_43[2]"  />
+        <nitem  name = "u_RAM_CS_TA/u_SR_RAMS_CS/shift_reg_7__N_43[1]"  />
+        <nitem  name = "u_RAM_CS_TA/u_SR_RAMS_CS/shift_reg_7__N_43[0]"  />
+        <nitem  name = "u_RAM_CS_TA/u_SR_RAMS_CS/shift_reg_7__N_35[7]"  />
+        <nitem  name = "u_RAM_CS_TA/u_SR_RAMS_CS/shift_reg_7__N_35[6]"  />
+        <nitem  name = "u_RAM_CS_TA/u_SR_RAMS_CS/shift_reg_7__N_35[5]"  />
+        <nitem  name = "u_RAM_CS_TA/u_SR_RAMS_CS/shift_reg_7__N_35[4]"  />
+        <nitem  name = "u_RAM_CS_TA/u_SR_RAMS_CS/shift_reg_7__N_35[3]"  />
+        <nitem  name = "u_RAM_CS_TA/u_SR_RAMS_CS/shift_reg_7__N_35[2]"  />
+        <nitem  name = "u_RAM_CS_TA/u_SR_RAMS_CS/shift_reg_7__N_35[1]"  />
+        <nitem  name = "u_RAM_CS_TA/u_SR_RAMS_CS/shift_reg_7__N_35[0]"  />
         </nets>
     </instance>
 
@@ -2427,8 +2574,8 @@
         <nets>
         <nitem  name = "u_RAM_CS_TA/u_SR_RAMS_CS/gnd"  />
         <nitem  name = "u_RAM_CS_TA/u_SR_RAMS_CS/load_half"  />
-        <nitem  name = "u_RAM_CS_TA/u_SR_RAMS_CS/Clock_N_51"  />
-        <nitem  name = "u_RAM_CS_TA/u_SR_RAMS_CS/load_half_N_49"  />
+        <nitem  name = "u_RAM_CS_TA/u_SR_RAMS_CS/Clock_N_53"  />
+        <nitem  name = "u_RAM_CS_TA/u_SR_RAMS_CS/load_half_N_51"  />
         </nets>
     </instance>
 
@@ -2439,8 +2586,8 @@
         </pins>
 
         <nets>
-        <nitem  name = "CLKOS"  />
-        <nitem  name = "u_RAM_CS_TA/u_SR_TA/Clock_N_51"  />
+        <nitem  name = "HI_FREQ_TIMING_CLK"  />
+        <nitem  name = "u_RAM_CS_TA/u_SR_TA/Clock_N_53"  />
         </nets>
     </instance>
 
@@ -2456,7 +2603,7 @@
         <nitem  name = "u_RAM_CS_TA/u_SR_TA/pwr"  />
         <nitem  name = "u_RAM_CS_TA/gnd"  />
         <nitem  name = "u_RAM_CS_TA/loadTA_keep"  />
-        <nitem  name = "u_RAM_CS_TA/u_SR_TA/load_half_N_49"  />
+        <nitem  name = "u_RAM_CS_TA/u_SR_TA/load_half_N_51"  />
         </nets>
     </instance>
 
@@ -2471,9 +2618,9 @@
 
         <nets>
         <nitem  name = "u_RAM_CS_TA/u_SR_TA/gnd"  />
-        <nitem  name = "CLKOS"  />
+        <nitem  name = "HI_FREQ_TIMING_CLK"  />
         <nitem  name = "u_RAM_CS_TA/u_SR_TA/load_registered"  />
-        <nitem  name = "u_RAM_CS_TA/u_SR_TA/load_registered_N_52"  />
+        <nitem  name = "u_RAM_CS_TA/u_SR_TA/load_registered_N_54"  />
         </nets>
     </instance>
 
@@ -2489,7 +2636,7 @@
         <nitem  name = "u_RAM_CS_TA/u_SR_TA/pwr"  />
         <nitem  name = "u_RAM_CS_TA/gnd"  />
         <nitem  name = "u_RAM_CS_TA/u_SR_TA/load_half"  />
-        <nitem  name = "u_RAM_CS_TA/u_SR_TA/load_registered_N_52"  />
+        <nitem  name = "u_RAM_CS_TA/u_SR_TA/load_registered_N_54"  />
         </nets>
     </instance>
 
@@ -2532,7 +2679,7 @@
 
         <nets>
         <nitem  name = "u_RAM_CS_TA/u_SR_TA/gnd"  />
-        <nitem  name = "CLKOS"  />
+        <nitem  name = "HI_FREQ_TIMING_CLK"  />
         <nitem  name = "u_RAM_CS_TA/RAM_TA_END"  />
         <nitem  name = "u_RAM_CS_TA/u_SR_TA/shift_reg[6]"  />
         <nitem  name = "u_RAM_CS_TA/u_SR_TA/shift_reg[5]"  />
@@ -2541,14 +2688,14 @@
         <nitem  name = "u_RAM_CS_TA/u_SR_TA/shift_reg[2]"  />
         <nitem  name = "u_RAM_CS_TA/u_SR_TA/shift_reg[1]"  />
         <nitem  name = "u_RAM_CS_TA/u_SR_TA/shift_reg[0]"  />
-        <nitem  name = "u_RAM_CS_TA/u_SR_TA/shift_reg_7__N_33[7]"  />
-        <nitem  name = "u_RAM_CS_TA/u_SR_TA/shift_reg_7__N_33[6]"  />
-        <nitem  name = "u_RAM_CS_TA/u_SR_TA/shift_reg_7__N_33[5]"  />
-        <nitem  name = "u_RAM_CS_TA/u_SR_TA/shift_reg_7__N_33[4]"  />
-        <nitem  name = "u_RAM_CS_TA/u_SR_TA/shift_reg_7__N_33[3]"  />
-        <nitem  name = "u_RAM_CS_TA/u_SR_TA/shift_reg_7__N_33[2]"  />
-        <nitem  name = "u_RAM_CS_TA/u_SR_TA/shift_reg_7__N_33[1]"  />
-        <nitem  name = "u_RAM_CS_TA/u_SR_TA/shift_reg_7__N_33[0]"  />
+        <nitem  name = "u_RAM_CS_TA/u_SR_TA/shift_reg_7__N_35[7]"  />
+        <nitem  name = "u_RAM_CS_TA/u_SR_TA/shift_reg_7__N_35[6]"  />
+        <nitem  name = "u_RAM_CS_TA/u_SR_TA/shift_reg_7__N_35[5]"  />
+        <nitem  name = "u_RAM_CS_TA/u_SR_TA/shift_reg_7__N_35[4]"  />
+        <nitem  name = "u_RAM_CS_TA/u_SR_TA/shift_reg_7__N_35[3]"  />
+        <nitem  name = "u_RAM_CS_TA/u_SR_TA/shift_reg_7__N_35[2]"  />
+        <nitem  name = "u_RAM_CS_TA/u_SR_TA/shift_reg_7__N_35[1]"  />
+        <nitem  name = "u_RAM_CS_TA/u_SR_TA/shift_reg_7__N_35[0]"  />
         </nets>
     </instance>
 
@@ -2650,14 +2797,14 @@
         <nitem  name = "u_RAM_CS_TA/u_SR_TA/n13"  />
         <nitem  name = "u_RAM_CS_TA/u_SR_TA/n14"  />
         <nitem  name = "u_RAM_CS_TA/u_SR_TA/n15"  />
-        <nitem  name = "u_RAM_CS_TA/u_SR_TA/shift_reg_7__N_41[7]"  />
-        <nitem  name = "u_RAM_CS_TA/u_SR_TA/shift_reg_7__N_41[6]"  />
-        <nitem  name = "u_RAM_CS_TA/u_SR_TA/shift_reg_7__N_41[5]"  />
-        <nitem  name = "u_RAM_CS_TA/u_SR_TA/shift_reg_7__N_41[4]"  />
-        <nitem  name = "u_RAM_CS_TA/u_SR_TA/shift_reg_7__N_41[3]"  />
-        <nitem  name = "u_RAM_CS_TA/u_SR_TA/shift_reg_7__N_41[2]"  />
-        <nitem  name = "u_RAM_CS_TA/u_SR_TA/shift_reg_7__N_41[1]"  />
-        <nitem  name = "u_RAM_CS_TA/u_SR_TA/shift_reg_7__N_41[0]"  />
+        <nitem  name = "u_RAM_CS_TA/u_SR_TA/shift_reg_7__N_43[7]"  />
+        <nitem  name = "u_RAM_CS_TA/u_SR_TA/shift_reg_7__N_43[6]"  />
+        <nitem  name = "u_RAM_CS_TA/u_SR_TA/shift_reg_7__N_43[5]"  />
+        <nitem  name = "u_RAM_CS_TA/u_SR_TA/shift_reg_7__N_43[4]"  />
+        <nitem  name = "u_RAM_CS_TA/u_SR_TA/shift_reg_7__N_43[3]"  />
+        <nitem  name = "u_RAM_CS_TA/u_SR_TA/shift_reg_7__N_43[2]"  />
+        <nitem  name = "u_RAM_CS_TA/u_SR_TA/shift_reg_7__N_43[1]"  />
+        <nitem  name = "u_RAM_CS_TA/u_SR_TA/shift_reg_7__N_43[0]"  />
         </nets>
     </instance>
 
@@ -2693,22 +2840,22 @@
         <nets>
         <nitem  name = "u_RAM_CS_TA/u_SR_TA/gnd"  />
         <nitem  name = "u_RAM_CS_TA/gnd"  />
-        <nitem  name = "u_RAM_CS_TA/u_SR_TA/shift_reg_7__N_41[7]"  />
-        <nitem  name = "u_RAM_CS_TA/u_SR_TA/shift_reg_7__N_41[6]"  />
-        <nitem  name = "u_RAM_CS_TA/u_SR_TA/shift_reg_7__N_41[5]"  />
-        <nitem  name = "u_RAM_CS_TA/u_SR_TA/shift_reg_7__N_41[4]"  />
-        <nitem  name = "u_RAM_CS_TA/u_SR_TA/shift_reg_7__N_41[3]"  />
-        <nitem  name = "u_RAM_CS_TA/u_SR_TA/shift_reg_7__N_41[2]"  />
-        <nitem  name = "u_RAM_CS_TA/u_SR_TA/shift_reg_7__N_41[1]"  />
-        <nitem  name = "u_RAM_CS_TA/u_SR_TA/shift_reg_7__N_41[0]"  />
-        <nitem  name = "u_RAM_CS_TA/u_SR_TA/shift_reg_7__N_33[7]"  />
-        <nitem  name = "u_RAM_CS_TA/u_SR_TA/shift_reg_7__N_33[6]"  />
-        <nitem  name = "u_RAM_CS_TA/u_SR_TA/shift_reg_7__N_33[5]"  />
-        <nitem  name = "u_RAM_CS_TA/u_SR_TA/shift_reg_7__N_33[4]"  />
-        <nitem  name = "u_RAM_CS_TA/u_SR_TA/shift_reg_7__N_33[3]"  />
-        <nitem  name = "u_RAM_CS_TA/u_SR_TA/shift_reg_7__N_33[2]"  />
-        <nitem  name = "u_RAM_CS_TA/u_SR_TA/shift_reg_7__N_33[1]"  />
-        <nitem  name = "u_RAM_CS_TA/u_SR_TA/shift_reg_7__N_33[0]"  />
+        <nitem  name = "u_RAM_CS_TA/u_SR_TA/shift_reg_7__N_43[7]"  />
+        <nitem  name = "u_RAM_CS_TA/u_SR_TA/shift_reg_7__N_43[6]"  />
+        <nitem  name = "u_RAM_CS_TA/u_SR_TA/shift_reg_7__N_43[5]"  />
+        <nitem  name = "u_RAM_CS_TA/u_SR_TA/shift_reg_7__N_43[4]"  />
+        <nitem  name = "u_RAM_CS_TA/u_SR_TA/shift_reg_7__N_43[3]"  />
+        <nitem  name = "u_RAM_CS_TA/u_SR_TA/shift_reg_7__N_43[2]"  />
+        <nitem  name = "u_RAM_CS_TA/u_SR_TA/shift_reg_7__N_43[1]"  />
+        <nitem  name = "u_RAM_CS_TA/u_SR_TA/shift_reg_7__N_43[0]"  />
+        <nitem  name = "u_RAM_CS_TA/u_SR_TA/shift_reg_7__N_35[7]"  />
+        <nitem  name = "u_RAM_CS_TA/u_SR_TA/shift_reg_7__N_35[6]"  />
+        <nitem  name = "u_RAM_CS_TA/u_SR_TA/shift_reg_7__N_35[5]"  />
+        <nitem  name = "u_RAM_CS_TA/u_SR_TA/shift_reg_7__N_35[4]"  />
+        <nitem  name = "u_RAM_CS_TA/u_SR_TA/shift_reg_7__N_35[3]"  />
+        <nitem  name = "u_RAM_CS_TA/u_SR_TA/shift_reg_7__N_35[2]"  />
+        <nitem  name = "u_RAM_CS_TA/u_SR_TA/shift_reg_7__N_35[1]"  />
+        <nitem  name = "u_RAM_CS_TA/u_SR_TA/shift_reg_7__N_35[0]"  />
         </nets>
     </instance>
 
@@ -2724,8 +2871,8 @@
         <nets>
         <nitem  name = "u_RAM_CS_TA/u_SR_TA/gnd"  />
         <nitem  name = "u_RAM_CS_TA/u_SR_TA/load_half"  />
-        <nitem  name = "u_RAM_CS_TA/u_SR_TA/Clock_N_51"  />
-        <nitem  name = "u_RAM_CS_TA/u_SR_TA/load_half_N_49"  />
+        <nitem  name = "u_RAM_CS_TA/u_SR_TA/Clock_N_53"  />
+        <nitem  name = "u_RAM_CS_TA/u_SR_TA/load_half_N_51"  />
         </nets>
     </instance>
 
@@ -2736,8 +2883,8 @@
         </pins>
 
         <nets>
-        <nitem  name = "CLKOS"  />
-        <nitem  name = "u_RAM_Line_CS_TA/u_SR_LINE_RAMS_CS/Clock_N_131"  />
+        <nitem  name = "HI_FREQ_TIMING_CLK"  />
+        <nitem  name = "u_RAM_Line_CS_TA/u_SR_LINE_RAMS_CS/Clock_N_135"  />
         </nets>
     </instance>
 
@@ -2753,7 +2900,7 @@
         <nitem  name = "u_RAM_Line_CS_TA/u_SR_LINE_RAMS_CS/pwr"  />
         <nitem  name = "u_RAM_Line_CS_TA/gnd"  />
         <nitem  name = "u_RAM_Line_CS_TA/loadCS_keep"  />
-        <nitem  name = "u_RAM_Line_CS_TA/u_SR_LINE_RAMS_CS/load_half_N_129"  />
+        <nitem  name = "u_RAM_Line_CS_TA/u_SR_LINE_RAMS_CS/load_half_N_133"  />
         </nets>
     </instance>
 
@@ -2768,9 +2915,9 @@
 
         <nets>
         <nitem  name = "u_RAM_Line_CS_TA/u_SR_LINE_RAMS_CS/gnd"  />
-        <nitem  name = "CLKOS"  />
+        <nitem  name = "HI_FREQ_TIMING_CLK"  />
         <nitem  name = "u_RAM_Line_CS_TA/u_SR_LINE_RAMS_CS/load_registered"  />
-        <nitem  name = "u_RAM_Line_CS_TA/u_SR_LINE_RAMS_CS/load_registered_N_132"  />
+        <nitem  name = "u_RAM_Line_CS_TA/u_SR_LINE_RAMS_CS/load_registered_N_136"  />
         </nets>
     </instance>
 
@@ -2786,7 +2933,7 @@
         <nitem  name = "u_RAM_Line_CS_TA/u_SR_LINE_RAMS_CS/pwr"  />
         <nitem  name = "u_RAM_Line_CS_TA/gnd"  />
         <nitem  name = "u_RAM_Line_CS_TA/u_SR_LINE_RAMS_CS/load_half"  />
-        <nitem  name = "u_RAM_Line_CS_TA/u_SR_LINE_RAMS_CS/load_registered_N_132"  />
+        <nitem  name = "u_RAM_Line_CS_TA/u_SR_LINE_RAMS_CS/load_registered_N_136"  />
         </nets>
     </instance>
 
@@ -2861,7 +3008,7 @@
 
         <nets>
         <nitem  name = "u_RAM_Line_CS_TA/u_SR_LINE_RAMS_CS/gnd"  />
-        <nitem  name = "CLKOS"  />
+        <nitem  name = "HI_FREQ_TIMING_CLK"  />
         <nitem  name = "u_RAM_Line_CS_TA/RAM_LINE_CS_END"  />
         <nitem  name = "u_RAM_Line_CS_TA/u_SR_LINE_RAMS_CS/shift_reg[14]"  />
         <nitem  name = "u_RAM_Line_CS_TA/u_SR_LINE_RAMS_CS/shift_reg[13]"  />
@@ -2878,22 +3025,22 @@
         <nitem  name = "u_RAM_Line_CS_TA/u_SR_LINE_RAMS_CS/shift_reg[2]"  />
         <nitem  name = "u_RAM_Line_CS_TA/u_SR_LINE_RAMS_CS/shift_reg[1]"  />
         <nitem  name = "u_RAM_Line_CS_TA/u_SR_LINE_RAMS_CS/shift_reg[0]"  />
-        <nitem  name = "u_RAM_Line_CS_TA/u_SR_LINE_RAMS_CS/shift_reg_15__N_97[15]"  />
-        <nitem  name = "u_RAM_Line_CS_TA/u_SR_LINE_RAMS_CS/shift_reg_15__N_97[14]"  />
-        <nitem  name = "u_RAM_Line_CS_TA/u_SR_LINE_RAMS_CS/shift_reg_15__N_97[13]"  />
-        <nitem  name = "u_RAM_Line_CS_TA/u_SR_LINE_RAMS_CS/shift_reg_15__N_97[12]"  />
-        <nitem  name = "u_RAM_Line_CS_TA/u_SR_LINE_RAMS_CS/shift_reg_15__N_97[11]"  />
-        <nitem  name = "u_RAM_Line_CS_TA/u_SR_LINE_RAMS_CS/shift_reg_15__N_97[10]"  />
-        <nitem  name = "u_RAM_Line_CS_TA/u_SR_LINE_RAMS_CS/shift_reg_15__N_97[9]"  />
-        <nitem  name = "u_RAM_Line_CS_TA/u_SR_LINE_RAMS_CS/shift_reg_15__N_97[8]"  />
-        <nitem  name = "u_RAM_Line_CS_TA/u_SR_LINE_RAMS_CS/shift_reg_15__N_97[7]"  />
-        <nitem  name = "u_RAM_Line_CS_TA/u_SR_LINE_RAMS_CS/shift_reg_15__N_97[6]"  />
-        <nitem  name = "u_RAM_Line_CS_TA/u_SR_LINE_RAMS_CS/shift_reg_15__N_97[5]"  />
-        <nitem  name = "u_RAM_Line_CS_TA/u_SR_LINE_RAMS_CS/shift_reg_15__N_97[4]"  />
-        <nitem  name = "u_RAM_Line_CS_TA/u_SR_LINE_RAMS_CS/shift_reg_15__N_97[3]"  />
-        <nitem  name = "u_RAM_Line_CS_TA/u_SR_LINE_RAMS_CS/shift_reg_15__N_97[2]"  />
-        <nitem  name = "u_RAM_Line_CS_TA/u_SR_LINE_RAMS_CS/shift_reg_15__N_97[1]"  />
-        <nitem  name = "u_RAM_Line_CS_TA/u_SR_LINE_RAMS_CS/shift_reg_15__N_97[0]"  />
+        <nitem  name = "u_RAM_Line_CS_TA/u_SR_LINE_RAMS_CS/shift_reg_15__N_101[15]"  />
+        <nitem  name = "u_RAM_Line_CS_TA/u_SR_LINE_RAMS_CS/shift_reg_15__N_101[14]"  />
+        <nitem  name = "u_RAM_Line_CS_TA/u_SR_LINE_RAMS_CS/shift_reg_15__N_101[13]"  />
+        <nitem  name = "u_RAM_Line_CS_TA/u_SR_LINE_RAMS_CS/shift_reg_15__N_101[12]"  />
+        <nitem  name = "u_RAM_Line_CS_TA/u_SR_LINE_RAMS_CS/shift_reg_15__N_101[11]"  />
+        <nitem  name = "u_RAM_Line_CS_TA/u_SR_LINE_RAMS_CS/shift_reg_15__N_101[10]"  />
+        <nitem  name = "u_RAM_Line_CS_TA/u_SR_LINE_RAMS_CS/shift_reg_15__N_101[9]"  />
+        <nitem  name = "u_RAM_Line_CS_TA/u_SR_LINE_RAMS_CS/shift_reg_15__N_101[8]"  />
+        <nitem  name = "u_RAM_Line_CS_TA/u_SR_LINE_RAMS_CS/shift_reg_15__N_101[7]"  />
+        <nitem  name = "u_RAM_Line_CS_TA/u_SR_LINE_RAMS_CS/shift_reg_15__N_101[6]"  />
+        <nitem  name = "u_RAM_Line_CS_TA/u_SR_LINE_RAMS_CS/shift_reg_15__N_101[5]"  />
+        <nitem  name = "u_RAM_Line_CS_TA/u_SR_LINE_RAMS_CS/shift_reg_15__N_101[4]"  />
+        <nitem  name = "u_RAM_Line_CS_TA/u_SR_LINE_RAMS_CS/shift_reg_15__N_101[3]"  />
+        <nitem  name = "u_RAM_Line_CS_TA/u_SR_LINE_RAMS_CS/shift_reg_15__N_101[2]"  />
+        <nitem  name = "u_RAM_Line_CS_TA/u_SR_LINE_RAMS_CS/shift_reg_15__N_101[1]"  />
+        <nitem  name = "u_RAM_Line_CS_TA/u_SR_LINE_RAMS_CS/shift_reg_15__N_101[0]"  />
         </nets>
     </instance>
 
@@ -2951,22 +3098,22 @@
         </pins>
 
         <nets>
-        <nitem  name = "u_RAM_Line_CS_TA/RAM_LINE_CS_END_N_67[15]"  />
-        <nitem  name = "u_RAM_Line_CS_TA/RAM_LINE_CS_END_N_67[14]"  />
-        <nitem  name = "u_RAM_Line_CS_TA/RAM_LINE_CS_END_N_67[13]"  />
-        <nitem  name = "u_RAM_Line_CS_TA/RAM_LINE_CS_END_N_67[12]"  />
-        <nitem  name = "u_RAM_Line_CS_TA/RAM_LINE_CS_END_N_67[11]"  />
-        <nitem  name = "u_RAM_Line_CS_TA/RAM_LINE_CS_END_N_67[10]"  />
-        <nitem  name = "u_RAM_Line_CS_TA/RAM_LINE_CS_END_N_67[9]"  />
-        <nitem  name = "u_RAM_Line_CS_TA/RAM_LINE_CS_END_N_67[8]"  />
-        <nitem  name = "u_RAM_Line_CS_TA/RAM_LINE_CS_END_N_67[7]"  />
-        <nitem  name = "u_RAM_Line_CS_TA/RAM_LINE_CS_END_N_67[6]"  />
-        <nitem  name = "u_RAM_Line_CS_TA/RAM_LINE_CS_END_N_67[5]"  />
-        <nitem  name = "u_RAM_Line_CS_TA/RAM_LINE_CS_END_N_67[4]"  />
-        <nitem  name = "u_RAM_Line_CS_TA/RAM_LINE_CS_END_N_67[3]"  />
-        <nitem  name = "u_RAM_Line_CS_TA/RAM_LINE_CS_END_N_67[2]"  />
-        <nitem  name = "u_RAM_Line_CS_TA/RAM_LINE_CS_END_N_67[1]"  />
-        <nitem  name = "u_RAM_Line_CS_TA/RAM_LINE_CS_END_N_67[0]"  />
+        <nitem  name = "u_RAM_Line_CS_TA/RAM_LINE_CS_END_N_71[15]"  />
+        <nitem  name = "u_RAM_Line_CS_TA/RAM_LINE_CS_END_N_71[14]"  />
+        <nitem  name = "u_RAM_Line_CS_TA/RAM_LINE_CS_END_N_71[13]"  />
+        <nitem  name = "u_RAM_Line_CS_TA/RAM_LINE_CS_END_N_71[12]"  />
+        <nitem  name = "u_RAM_Line_CS_TA/RAM_LINE_CS_END_N_71[11]"  />
+        <nitem  name = "u_RAM_Line_CS_TA/RAM_LINE_CS_END_N_71[10]"  />
+        <nitem  name = "u_RAM_Line_CS_TA/RAM_LINE_CS_END_N_71[9]"  />
+        <nitem  name = "u_RAM_Line_CS_TA/RAM_LINE_CS_END_N_71[8]"  />
+        <nitem  name = "u_RAM_Line_CS_TA/RAM_LINE_CS_END_N_71[7]"  />
+        <nitem  name = "u_RAM_Line_CS_TA/RAM_LINE_CS_END_N_71[6]"  />
+        <nitem  name = "u_RAM_Line_CS_TA/RAM_LINE_CS_END_N_71[5]"  />
+        <nitem  name = "u_RAM_Line_CS_TA/RAM_LINE_CS_END_N_71[4]"  />
+        <nitem  name = "u_RAM_Line_CS_TA/RAM_LINE_CS_END_N_71[3]"  />
+        <nitem  name = "u_RAM_Line_CS_TA/RAM_LINE_CS_END_N_71[2]"  />
+        <nitem  name = "u_RAM_Line_CS_TA/RAM_LINE_CS_END_N_71[1]"  />
+        <nitem  name = "u_RAM_Line_CS_TA/RAM_LINE_CS_END_N_71[0]"  />
         <nitem  name = "u_RAM_Line_CS_TA/gnd"  />
         <nitem  name = "u_RAM_Line_CS_TA/u_SR_LINE_RAMS_CS/shift_reg[14]"  />
         <nitem  name = "u_RAM_Line_CS_TA/u_SR_LINE_RAMS_CS/shift_reg[13]"  />
@@ -3090,22 +3237,22 @@
         <nitem  name = "u_RAM_Line_CS_TA/u_SR_LINE_RAMS_CS/n21"  />
         <nitem  name = "u_RAM_Line_CS_TA/u_SR_LINE_RAMS_CS/n22"  />
         <nitem  name = "u_RAM_Line_CS_TA/u_SR_LINE_RAMS_CS/n23"  />
-        <nitem  name = "u_RAM_Line_CS_TA/u_SR_LINE_RAMS_CS/shift_reg_15__N_113[15]"  />
-        <nitem  name = "u_RAM_Line_CS_TA/u_SR_LINE_RAMS_CS/shift_reg_15__N_113[14]"  />
-        <nitem  name = "u_RAM_Line_CS_TA/u_SR_LINE_RAMS_CS/shift_reg_15__N_113[13]"  />
-        <nitem  name = "u_RAM_Line_CS_TA/u_SR_LINE_RAMS_CS/shift_reg_15__N_113[12]"  />
-        <nitem  name = "u_RAM_Line_CS_TA/u_SR_LINE_RAMS_CS/shift_reg_15__N_113[11]"  />
-        <nitem  name = "u_RAM_Line_CS_TA/u_SR_LINE_RAMS_CS/shift_reg_15__N_113[10]"  />
-        <nitem  name = "u_RAM_Line_CS_TA/u_SR_LINE_RAMS_CS/shift_reg_15__N_113[9]"  />
-        <nitem  name = "u_RAM_Line_CS_TA/u_SR_LINE_RAMS_CS/shift_reg_15__N_113[8]"  />
-        <nitem  name = "u_RAM_Line_CS_TA/u_SR_LINE_RAMS_CS/shift_reg_15__N_113[7]"  />
-        <nitem  name = "u_RAM_Line_CS_TA/u_SR_LINE_RAMS_CS/shift_reg_15__N_113[6]"  />
-        <nitem  name = "u_RAM_Line_CS_TA/u_SR_LINE_RAMS_CS/shift_reg_15__N_113[5]"  />
-        <nitem  name = "u_RAM_Line_CS_TA/u_SR_LINE_RAMS_CS/shift_reg_15__N_113[4]"  />
-        <nitem  name = "u_RAM_Line_CS_TA/u_SR_LINE_RAMS_CS/shift_reg_15__N_113[3]"  />
-        <nitem  name = "u_RAM_Line_CS_TA/u_SR_LINE_RAMS_CS/shift_reg_15__N_113[2]"  />
-        <nitem  name = "u_RAM_Line_CS_TA/u_SR_LINE_RAMS_CS/shift_reg_15__N_113[1]"  />
-        <nitem  name = "u_RAM_Line_CS_TA/u_SR_LINE_RAMS_CS/shift_reg_15__N_113[0]"  />
+        <nitem  name = "u_RAM_Line_CS_TA/u_SR_LINE_RAMS_CS/shift_reg_15__N_117[15]"  />
+        <nitem  name = "u_RAM_Line_CS_TA/u_SR_LINE_RAMS_CS/shift_reg_15__N_117[14]"  />
+        <nitem  name = "u_RAM_Line_CS_TA/u_SR_LINE_RAMS_CS/shift_reg_15__N_117[13]"  />
+        <nitem  name = "u_RAM_Line_CS_TA/u_SR_LINE_RAMS_CS/shift_reg_15__N_117[12]"  />
+        <nitem  name = "u_RAM_Line_CS_TA/u_SR_LINE_RAMS_CS/shift_reg_15__N_117[11]"  />
+        <nitem  name = "u_RAM_Line_CS_TA/u_SR_LINE_RAMS_CS/shift_reg_15__N_117[10]"  />
+        <nitem  name = "u_RAM_Line_CS_TA/u_SR_LINE_RAMS_CS/shift_reg_15__N_117[9]"  />
+        <nitem  name = "u_RAM_Line_CS_TA/u_SR_LINE_RAMS_CS/shift_reg_15__N_117[8]"  />
+        <nitem  name = "u_RAM_Line_CS_TA/u_SR_LINE_RAMS_CS/shift_reg_15__N_117[7]"  />
+        <nitem  name = "u_RAM_Line_CS_TA/u_SR_LINE_RAMS_CS/shift_reg_15__N_117[6]"  />
+        <nitem  name = "u_RAM_Line_CS_TA/u_SR_LINE_RAMS_CS/shift_reg_15__N_117[5]"  />
+        <nitem  name = "u_RAM_Line_CS_TA/u_SR_LINE_RAMS_CS/shift_reg_15__N_117[4]"  />
+        <nitem  name = "u_RAM_Line_CS_TA/u_SR_LINE_RAMS_CS/shift_reg_15__N_117[3]"  />
+        <nitem  name = "u_RAM_Line_CS_TA/u_SR_LINE_RAMS_CS/shift_reg_15__N_117[2]"  />
+        <nitem  name = "u_RAM_Line_CS_TA/u_SR_LINE_RAMS_CS/shift_reg_15__N_117[1]"  />
+        <nitem  name = "u_RAM_Line_CS_TA/u_SR_LINE_RAMS_CS/shift_reg_15__N_117[0]"  />
         </nets>
     </instance>
 
@@ -3165,38 +3312,38 @@
         <nets>
         <nitem  name = "u_RAM_Line_CS_TA/u_SR_LINE_RAMS_CS/gnd"  />
         <nitem  name = "u_RAM_Line_CS_TA/gnd"  />
-        <nitem  name = "u_RAM_Line_CS_TA/u_SR_LINE_RAMS_CS/shift_reg_15__N_113[15]"  />
-        <nitem  name = "u_RAM_Line_CS_TA/u_SR_LINE_RAMS_CS/shift_reg_15__N_113[14]"  />
-        <nitem  name = "u_RAM_Line_CS_TA/u_SR_LINE_RAMS_CS/shift_reg_15__N_113[13]"  />
-        <nitem  name = "u_RAM_Line_CS_TA/u_SR_LINE_RAMS_CS/shift_reg_15__N_113[12]"  />
-        <nitem  name = "u_RAM_Line_CS_TA/u_SR_LINE_RAMS_CS/shift_reg_15__N_113[11]"  />
-        <nitem  name = "u_RAM_Line_CS_TA/u_SR_LINE_RAMS_CS/shift_reg_15__N_113[10]"  />
-        <nitem  name = "u_RAM_Line_CS_TA/u_SR_LINE_RAMS_CS/shift_reg_15__N_113[9]"  />
-        <nitem  name = "u_RAM_Line_CS_TA/u_SR_LINE_RAMS_CS/shift_reg_15__N_113[8]"  />
-        <nitem  name = "u_RAM_Line_CS_TA/u_SR_LINE_RAMS_CS/shift_reg_15__N_113[7]"  />
-        <nitem  name = "u_RAM_Line_CS_TA/u_SR_LINE_RAMS_CS/shift_reg_15__N_113[6]"  />
-        <nitem  name = "u_RAM_Line_CS_TA/u_SR_LINE_RAMS_CS/shift_reg_15__N_113[5]"  />
-        <nitem  name = "u_RAM_Line_CS_TA/u_SR_LINE_RAMS_CS/shift_reg_15__N_113[4]"  />
-        <nitem  name = "u_RAM_Line_CS_TA/u_SR_LINE_RAMS_CS/shift_reg_15__N_113[3]"  />
-        <nitem  name = "u_RAM_Line_CS_TA/u_SR_LINE_RAMS_CS/shift_reg_15__N_113[2]"  />
-        <nitem  name = "u_RAM_Line_CS_TA/u_SR_LINE_RAMS_CS/shift_reg_15__N_113[1]"  />
-        <nitem  name = "u_RAM_Line_CS_TA/u_SR_LINE_RAMS_CS/shift_reg_15__N_113[0]"  />
-        <nitem  name = "u_RAM_Line_CS_TA/u_SR_LINE_RAMS_CS/shift_reg_15__N_97[15]"  />
-        <nitem  name = "u_RAM_Line_CS_TA/u_SR_LINE_RAMS_CS/shift_reg_15__N_97[14]"  />
-        <nitem  name = "u_RAM_Line_CS_TA/u_SR_LINE_RAMS_CS/shift_reg_15__N_97[13]"  />
-        <nitem  name = "u_RAM_Line_CS_TA/u_SR_LINE_RAMS_CS/shift_reg_15__N_97[12]"  />
-        <nitem  name = "u_RAM_Line_CS_TA/u_SR_LINE_RAMS_CS/shift_reg_15__N_97[11]"  />
-        <nitem  name = "u_RAM_Line_CS_TA/u_SR_LINE_RAMS_CS/shift_reg_15__N_97[10]"  />
-        <nitem  name = "u_RAM_Line_CS_TA/u_SR_LINE_RAMS_CS/shift_reg_15__N_97[9]"  />
-        <nitem  name = "u_RAM_Line_CS_TA/u_SR_LINE_RAMS_CS/shift_reg_15__N_97[8]"  />
-        <nitem  name = "u_RAM_Line_CS_TA/u_SR_LINE_RAMS_CS/shift_reg_15__N_97[7]"  />
-        <nitem  name = "u_RAM_Line_CS_TA/u_SR_LINE_RAMS_CS/shift_reg_15__N_97[6]"  />
-        <nitem  name = "u_RAM_Line_CS_TA/u_SR_LINE_RAMS_CS/shift_reg_15__N_97[5]"  />
-        <nitem  name = "u_RAM_Line_CS_TA/u_SR_LINE_RAMS_CS/shift_reg_15__N_97[4]"  />
-        <nitem  name = "u_RAM_Line_CS_TA/u_SR_LINE_RAMS_CS/shift_reg_15__N_97[3]"  />
-        <nitem  name = "u_RAM_Line_CS_TA/u_SR_LINE_RAMS_CS/shift_reg_15__N_97[2]"  />
-        <nitem  name = "u_RAM_Line_CS_TA/u_SR_LINE_RAMS_CS/shift_reg_15__N_97[1]"  />
-        <nitem  name = "u_RAM_Line_CS_TA/u_SR_LINE_RAMS_CS/shift_reg_15__N_97[0]"  />
+        <nitem  name = "u_RAM_Line_CS_TA/u_SR_LINE_RAMS_CS/shift_reg_15__N_117[15]"  />
+        <nitem  name = "u_RAM_Line_CS_TA/u_SR_LINE_RAMS_CS/shift_reg_15__N_117[14]"  />
+        <nitem  name = "u_RAM_Line_CS_TA/u_SR_LINE_RAMS_CS/shift_reg_15__N_117[13]"  />
+        <nitem  name = "u_RAM_Line_CS_TA/u_SR_LINE_RAMS_CS/shift_reg_15__N_117[12]"  />
+        <nitem  name = "u_RAM_Line_CS_TA/u_SR_LINE_RAMS_CS/shift_reg_15__N_117[11]"  />
+        <nitem  name = "u_RAM_Line_CS_TA/u_SR_LINE_RAMS_CS/shift_reg_15__N_117[10]"  />
+        <nitem  name = "u_RAM_Line_CS_TA/u_SR_LINE_RAMS_CS/shift_reg_15__N_117[9]"  />
+        <nitem  name = "u_RAM_Line_CS_TA/u_SR_LINE_RAMS_CS/shift_reg_15__N_117[8]"  />
+        <nitem  name = "u_RAM_Line_CS_TA/u_SR_LINE_RAMS_CS/shift_reg_15__N_117[7]"  />
+        <nitem  name = "u_RAM_Line_CS_TA/u_SR_LINE_RAMS_CS/shift_reg_15__N_117[6]"  />
+        <nitem  name = "u_RAM_Line_CS_TA/u_SR_LINE_RAMS_CS/shift_reg_15__N_117[5]"  />
+        <nitem  name = "u_RAM_Line_CS_TA/u_SR_LINE_RAMS_CS/shift_reg_15__N_117[4]"  />
+        <nitem  name = "u_RAM_Line_CS_TA/u_SR_LINE_RAMS_CS/shift_reg_15__N_117[3]"  />
+        <nitem  name = "u_RAM_Line_CS_TA/u_SR_LINE_RAMS_CS/shift_reg_15__N_117[2]"  />
+        <nitem  name = "u_RAM_Line_CS_TA/u_SR_LINE_RAMS_CS/shift_reg_15__N_117[1]"  />
+        <nitem  name = "u_RAM_Line_CS_TA/u_SR_LINE_RAMS_CS/shift_reg_15__N_117[0]"  />
+        <nitem  name = "u_RAM_Line_CS_TA/u_SR_LINE_RAMS_CS/shift_reg_15__N_101[15]"  />
+        <nitem  name = "u_RAM_Line_CS_TA/u_SR_LINE_RAMS_CS/shift_reg_15__N_101[14]"  />
+        <nitem  name = "u_RAM_Line_CS_TA/u_SR_LINE_RAMS_CS/shift_reg_15__N_101[13]"  />
+        <nitem  name = "u_RAM_Line_CS_TA/u_SR_LINE_RAMS_CS/shift_reg_15__N_101[12]"  />
+        <nitem  name = "u_RAM_Line_CS_TA/u_SR_LINE_RAMS_CS/shift_reg_15__N_101[11]"  />
+        <nitem  name = "u_RAM_Line_CS_TA/u_SR_LINE_RAMS_CS/shift_reg_15__N_101[10]"  />
+        <nitem  name = "u_RAM_Line_CS_TA/u_SR_LINE_RAMS_CS/shift_reg_15__N_101[9]"  />
+        <nitem  name = "u_RAM_Line_CS_TA/u_SR_LINE_RAMS_CS/shift_reg_15__N_101[8]"  />
+        <nitem  name = "u_RAM_Line_CS_TA/u_SR_LINE_RAMS_CS/shift_reg_15__N_101[7]"  />
+        <nitem  name = "u_RAM_Line_CS_TA/u_SR_LINE_RAMS_CS/shift_reg_15__N_101[6]"  />
+        <nitem  name = "u_RAM_Line_CS_TA/u_SR_LINE_RAMS_CS/shift_reg_15__N_101[5]"  />
+        <nitem  name = "u_RAM_Line_CS_TA/u_SR_LINE_RAMS_CS/shift_reg_15__N_101[4]"  />
+        <nitem  name = "u_RAM_Line_CS_TA/u_SR_LINE_RAMS_CS/shift_reg_15__N_101[3]"  />
+        <nitem  name = "u_RAM_Line_CS_TA/u_SR_LINE_RAMS_CS/shift_reg_15__N_101[2]"  />
+        <nitem  name = "u_RAM_Line_CS_TA/u_SR_LINE_RAMS_CS/shift_reg_15__N_101[1]"  />
+        <nitem  name = "u_RAM_Line_CS_TA/u_SR_LINE_RAMS_CS/shift_reg_15__N_101[0]"  />
         </nets>
     </instance>
 
@@ -3212,8 +3359,8 @@
         <nets>
         <nitem  name = "u_RAM_Line_CS_TA/u_SR_LINE_RAMS_CS/gnd"  />
         <nitem  name = "u_RAM_Line_CS_TA/u_SR_LINE_RAMS_CS/load_half"  />
-        <nitem  name = "u_RAM_Line_CS_TA/u_SR_LINE_RAMS_CS/Clock_N_131"  />
-        <nitem  name = "u_RAM_Line_CS_TA/u_SR_LINE_RAMS_CS/load_half_N_129"  />
+        <nitem  name = "u_RAM_Line_CS_TA/u_SR_LINE_RAMS_CS/Clock_N_135"  />
+        <nitem  name = "u_RAM_Line_CS_TA/u_SR_LINE_RAMS_CS/load_half_N_133"  />
         </nets>
     </instance>
 
@@ -3224,8 +3371,8 @@
         </pins>
 
         <nets>
-        <nitem  name = "CLKOS"  />
-        <nitem  name = "u_RAM_Line_CS_TA/u_SR_LINE_TA/Clock_N_131"  />
+        <nitem  name = "HI_FREQ_TIMING_CLK"  />
+        <nitem  name = "u_RAM_Line_CS_TA/u_SR_LINE_TA/Clock_N_135"  />
         </nets>
     </instance>
 
@@ -3241,7 +3388,7 @@
         <nitem  name = "u_RAM_Line_CS_TA/u_SR_LINE_TA/pwr"  />
         <nitem  name = "u_RAM_Line_CS_TA/gnd"  />
         <nitem  name = "u_RAM_Line_CS_TA/loadTA_keep"  />
-        <nitem  name = "u_RAM_Line_CS_TA/u_SR_LINE_TA/load_half_N_129"  />
+        <nitem  name = "u_RAM_Line_CS_TA/u_SR_LINE_TA/load_half_N_133"  />
         </nets>
     </instance>
 
@@ -3256,9 +3403,9 @@
 
         <nets>
         <nitem  name = "u_RAM_Line_CS_TA/u_SR_LINE_TA/gnd"  />
-        <nitem  name = "CLKOS"  />
+        <nitem  name = "HI_FREQ_TIMING_CLK"  />
         <nitem  name = "u_RAM_Line_CS_TA/u_SR_LINE_TA/load_registered"  />
-        <nitem  name = "u_RAM_Line_CS_TA/u_SR_LINE_TA/load_registered_N_132"  />
+        <nitem  name = "u_RAM_Line_CS_TA/u_SR_LINE_TA/load_registered_N_136"  />
         </nets>
     </instance>
 
@@ -3274,7 +3421,7 @@
         <nitem  name = "u_RAM_Line_CS_TA/u_SR_LINE_TA/pwr"  />
         <nitem  name = "u_RAM_Line_CS_TA/gnd"  />
         <nitem  name = "u_RAM_Line_CS_TA/u_SR_LINE_TA/load_half"  />
-        <nitem  name = "u_RAM_Line_CS_TA/u_SR_LINE_TA/load_registered_N_132"  />
+        <nitem  name = "u_RAM_Line_CS_TA/u_SR_LINE_TA/load_registered_N_136"  />
         </nets>
     </instance>
 
@@ -3349,7 +3496,7 @@
 
         <nets>
         <nitem  name = "u_RAM_Line_CS_TA/u_SR_LINE_TA/gnd"  />
-        <nitem  name = "CLKOS"  />
+        <nitem  name = "HI_FREQ_TIMING_CLK"  />
         <nitem  name = "u_RAM_Line_CS_TA/RAM_LINE_TA_END"  />
         <nitem  name = "u_RAM_Line_CS_TA/u_SR_LINE_TA/shift_reg[14]"  />
         <nitem  name = "u_RAM_Line_CS_TA/u_SR_LINE_TA/shift_reg[13]"  />
@@ -3366,22 +3513,22 @@
         <nitem  name = "u_RAM_Line_CS_TA/u_SR_LINE_TA/shift_reg[2]"  />
         <nitem  name = "u_RAM_Line_CS_TA/u_SR_LINE_TA/shift_reg[1]"  />
         <nitem  name = "u_RAM_Line_CS_TA/u_SR_LINE_TA/shift_reg[0]"  />
-        <nitem  name = "u_RAM_Line_CS_TA/u_SR_LINE_TA/shift_reg_15__N_97[15]"  />
-        <nitem  name = "u_RAM_Line_CS_TA/u_SR_LINE_TA/shift_reg_15__N_97[14]"  />
-        <nitem  name = "u_RAM_Line_CS_TA/u_SR_LINE_TA/shift_reg_15__N_97[13]"  />
-        <nitem  name = "u_RAM_Line_CS_TA/u_SR_LINE_TA/shift_reg_15__N_97[12]"  />
-        <nitem  name = "u_RAM_Line_CS_TA/u_SR_LINE_TA/shift_reg_15__N_97[11]"  />
-        <nitem  name = "u_RAM_Line_CS_TA/u_SR_LINE_TA/shift_reg_15__N_97[10]"  />
-        <nitem  name = "u_RAM_Line_CS_TA/u_SR_LINE_TA/shift_reg_15__N_97[9]"  />
-        <nitem  name = "u_RAM_Line_CS_TA/u_SR_LINE_TA/shift_reg_15__N_97[8]"  />
-        <nitem  name = "u_RAM_Line_CS_TA/u_SR_LINE_TA/shift_reg_15__N_97[7]"  />
-        <nitem  name = "u_RAM_Line_CS_TA/u_SR_LINE_TA/shift_reg_15__N_97[6]"  />
-        <nitem  name = "u_RAM_Line_CS_TA/u_SR_LINE_TA/shift_reg_15__N_97[5]"  />
-        <nitem  name = "u_RAM_Line_CS_TA/u_SR_LINE_TA/shift_reg_15__N_97[4]"  />
-        <nitem  name = "u_RAM_Line_CS_TA/u_SR_LINE_TA/shift_reg_15__N_97[3]"  />
-        <nitem  name = "u_RAM_Line_CS_TA/u_SR_LINE_TA/shift_reg_15__N_97[2]"  />
-        <nitem  name = "u_RAM_Line_CS_TA/u_SR_LINE_TA/shift_reg_15__N_97[1]"  />
-        <nitem  name = "u_RAM_Line_CS_TA/u_SR_LINE_TA/shift_reg_15__N_97[0]"  />
+        <nitem  name = "u_RAM_Line_CS_TA/u_SR_LINE_TA/shift_reg_15__N_101[15]"  />
+        <nitem  name = "u_RAM_Line_CS_TA/u_SR_LINE_TA/shift_reg_15__N_101[14]"  />
+        <nitem  name = "u_RAM_Line_CS_TA/u_SR_LINE_TA/shift_reg_15__N_101[13]"  />
+        <nitem  name = "u_RAM_Line_CS_TA/u_SR_LINE_TA/shift_reg_15__N_101[12]"  />
+        <nitem  name = "u_RAM_Line_CS_TA/u_SR_LINE_TA/shift_reg_15__N_101[11]"  />
+        <nitem  name = "u_RAM_Line_CS_TA/u_SR_LINE_TA/shift_reg_15__N_101[10]"  />
+        <nitem  name = "u_RAM_Line_CS_TA/u_SR_LINE_TA/shift_reg_15__N_101[9]"  />
+        <nitem  name = "u_RAM_Line_CS_TA/u_SR_LINE_TA/shift_reg_15__N_101[8]"  />
+        <nitem  name = "u_RAM_Line_CS_TA/u_SR_LINE_TA/shift_reg_15__N_101[7]"  />
+        <nitem  name = "u_RAM_Line_CS_TA/u_SR_LINE_TA/shift_reg_15__N_101[6]"  />
+        <nitem  name = "u_RAM_Line_CS_TA/u_SR_LINE_TA/shift_reg_15__N_101[5]"  />
+        <nitem  name = "u_RAM_Line_CS_TA/u_SR_LINE_TA/shift_reg_15__N_101[4]"  />
+        <nitem  name = "u_RAM_Line_CS_TA/u_SR_LINE_TA/shift_reg_15__N_101[3]"  />
+        <nitem  name = "u_RAM_Line_CS_TA/u_SR_LINE_TA/shift_reg_15__N_101[2]"  />
+        <nitem  name = "u_RAM_Line_CS_TA/u_SR_LINE_TA/shift_reg_15__N_101[1]"  />
+        <nitem  name = "u_RAM_Line_CS_TA/u_SR_LINE_TA/shift_reg_15__N_101[0]"  />
         </nets>
     </instance>
 
@@ -3563,22 +3710,22 @@
         <nitem  name = "u_RAM_Line_CS_TA/u_SR_LINE_TA/n21"  />
         <nitem  name = "u_RAM_Line_CS_TA/u_SR_LINE_TA/n22"  />
         <nitem  name = "u_RAM_Line_CS_TA/u_SR_LINE_TA/n23"  />
-        <nitem  name = "u_RAM_Line_CS_TA/u_SR_LINE_TA/shift_reg_15__N_113[15]"  />
-        <nitem  name = "u_RAM_Line_CS_TA/u_SR_LINE_TA/shift_reg_15__N_113[14]"  />
-        <nitem  name = "u_RAM_Line_CS_TA/u_SR_LINE_TA/shift_reg_15__N_113[13]"  />
-        <nitem  name = "u_RAM_Line_CS_TA/u_SR_LINE_TA/shift_reg_15__N_113[12]"  />
-        <nitem  name = "u_RAM_Line_CS_TA/u_SR_LINE_TA/shift_reg_15__N_113[11]"  />
-        <nitem  name = "u_RAM_Line_CS_TA/u_SR_LINE_TA/shift_reg_15__N_113[10]"  />
-        <nitem  name = "u_RAM_Line_CS_TA/u_SR_LINE_TA/shift_reg_15__N_113[9]"  />
-        <nitem  name = "u_RAM_Line_CS_TA/u_SR_LINE_TA/shift_reg_15__N_113[8]"  />
-        <nitem  name = "u_RAM_Line_CS_TA/u_SR_LINE_TA/shift_reg_15__N_113[7]"  />
-        <nitem  name = "u_RAM_Line_CS_TA/u_SR_LINE_TA/shift_reg_15__N_113[6]"  />
-        <nitem  name = "u_RAM_Line_CS_TA/u_SR_LINE_TA/shift_reg_15__N_113[5]"  />
-        <nitem  name = "u_RAM_Line_CS_TA/u_SR_LINE_TA/shift_reg_15__N_113[4]"  />
-        <nitem  name = "u_RAM_Line_CS_TA/u_SR_LINE_TA/shift_reg_15__N_113[3]"  />
-        <nitem  name = "u_RAM_Line_CS_TA/u_SR_LINE_TA/shift_reg_15__N_113[2]"  />
-        <nitem  name = "u_RAM_Line_CS_TA/u_SR_LINE_TA/shift_reg_15__N_113[1]"  />
-        <nitem  name = "u_RAM_Line_CS_TA/u_SR_LINE_TA/shift_reg_15__N_113[0]"  />
+        <nitem  name = "u_RAM_Line_CS_TA/u_SR_LINE_TA/shift_reg_15__N_117[15]"  />
+        <nitem  name = "u_RAM_Line_CS_TA/u_SR_LINE_TA/shift_reg_15__N_117[14]"  />
+        <nitem  name = "u_RAM_Line_CS_TA/u_SR_LINE_TA/shift_reg_15__N_117[13]"  />
+        <nitem  name = "u_RAM_Line_CS_TA/u_SR_LINE_TA/shift_reg_15__N_117[12]"  />
+        <nitem  name = "u_RAM_Line_CS_TA/u_SR_LINE_TA/shift_reg_15__N_117[11]"  />
+        <nitem  name = "u_RAM_Line_CS_TA/u_SR_LINE_TA/shift_reg_15__N_117[10]"  />
+        <nitem  name = "u_RAM_Line_CS_TA/u_SR_LINE_TA/shift_reg_15__N_117[9]"  />
+        <nitem  name = "u_RAM_Line_CS_TA/u_SR_LINE_TA/shift_reg_15__N_117[8]"  />
+        <nitem  name = "u_RAM_Line_CS_TA/u_SR_LINE_TA/shift_reg_15__N_117[7]"  />
+        <nitem  name = "u_RAM_Line_CS_TA/u_SR_LINE_TA/shift_reg_15__N_117[6]"  />
+        <nitem  name = "u_RAM_Line_CS_TA/u_SR_LINE_TA/shift_reg_15__N_117[5]"  />
+        <nitem  name = "u_RAM_Line_CS_TA/u_SR_LINE_TA/shift_reg_15__N_117[4]"  />
+        <nitem  name = "u_RAM_Line_CS_TA/u_SR_LINE_TA/shift_reg_15__N_117[3]"  />
+        <nitem  name = "u_RAM_Line_CS_TA/u_SR_LINE_TA/shift_reg_15__N_117[2]"  />
+        <nitem  name = "u_RAM_Line_CS_TA/u_SR_LINE_TA/shift_reg_15__N_117[1]"  />
+        <nitem  name = "u_RAM_Line_CS_TA/u_SR_LINE_TA/shift_reg_15__N_117[0]"  />
         </nets>
     </instance>
 
@@ -3638,38 +3785,38 @@
         <nets>
         <nitem  name = "u_RAM_Line_CS_TA/u_SR_LINE_TA/gnd"  />
         <nitem  name = "u_RAM_Line_CS_TA/gnd"  />
-        <nitem  name = "u_RAM_Line_CS_TA/u_SR_LINE_TA/shift_reg_15__N_113[15]"  />
-        <nitem  name = "u_RAM_Line_CS_TA/u_SR_LINE_TA/shift_reg_15__N_113[14]"  />
-        <nitem  name = "u_RAM_Line_CS_TA/u_SR_LINE_TA/shift_reg_15__N_113[13]"  />
-        <nitem  name = "u_RAM_Line_CS_TA/u_SR_LINE_TA/shift_reg_15__N_113[12]"  />
-        <nitem  name = "u_RAM_Line_CS_TA/u_SR_LINE_TA/shift_reg_15__N_113[11]"  />
-        <nitem  name = "u_RAM_Line_CS_TA/u_SR_LINE_TA/shift_reg_15__N_113[10]"  />
-        <nitem  name = "u_RAM_Line_CS_TA/u_SR_LINE_TA/shift_reg_15__N_113[9]"  />
-        <nitem  name = "u_RAM_Line_CS_TA/u_SR_LINE_TA/shift_reg_15__N_113[8]"  />
-        <nitem  name = "u_RAM_Line_CS_TA/u_SR_LINE_TA/shift_reg_15__N_113[7]"  />
-        <nitem  name = "u_RAM_Line_CS_TA/u_SR_LINE_TA/shift_reg_15__N_113[6]"  />
-        <nitem  name = "u_RAM_Line_CS_TA/u_SR_LINE_TA/shift_reg_15__N_113[5]"  />
-        <nitem  name = "u_RAM_Line_CS_TA/u_SR_LINE_TA/shift_reg_15__N_113[4]"  />
-        <nitem  name = "u_RAM_Line_CS_TA/u_SR_LINE_TA/shift_reg_15__N_113[3]"  />
-        <nitem  name = "u_RAM_Line_CS_TA/u_SR_LINE_TA/shift_reg_15__N_113[2]"  />
-        <nitem  name = "u_RAM_Line_CS_TA/u_SR_LINE_TA/shift_reg_15__N_113[1]"  />
-        <nitem  name = "u_RAM_Line_CS_TA/u_SR_LINE_TA/shift_reg_15__N_113[0]"  />
-        <nitem  name = "u_RAM_Line_CS_TA/u_SR_LINE_TA/shift_reg_15__N_97[15]"  />
-        <nitem  name = "u_RAM_Line_CS_TA/u_SR_LINE_TA/shift_reg_15__N_97[14]"  />
-        <nitem  name = "u_RAM_Line_CS_TA/u_SR_LINE_TA/shift_reg_15__N_97[13]"  />
-        <nitem  name = "u_RAM_Line_CS_TA/u_SR_LINE_TA/shift_reg_15__N_97[12]"  />
-        <nitem  name = "u_RAM_Line_CS_TA/u_SR_LINE_TA/shift_reg_15__N_97[11]"  />
-        <nitem  name = "u_RAM_Line_CS_TA/u_SR_LINE_TA/shift_reg_15__N_97[10]"  />
-        <nitem  name = "u_RAM_Line_CS_TA/u_SR_LINE_TA/shift_reg_15__N_97[9]"  />
-        <nitem  name = "u_RAM_Line_CS_TA/u_SR_LINE_TA/shift_reg_15__N_97[8]"  />
-        <nitem  name = "u_RAM_Line_CS_TA/u_SR_LINE_TA/shift_reg_15__N_97[7]"  />
-        <nitem  name = "u_RAM_Line_CS_TA/u_SR_LINE_TA/shift_reg_15__N_97[6]"  />
-        <nitem  name = "u_RAM_Line_CS_TA/u_SR_LINE_TA/shift_reg_15__N_97[5]"  />
-        <nitem  name = "u_RAM_Line_CS_TA/u_SR_LINE_TA/shift_reg_15__N_97[4]"  />
-        <nitem  name = "u_RAM_Line_CS_TA/u_SR_LINE_TA/shift_reg_15__N_97[3]"  />
-        <nitem  name = "u_RAM_Line_CS_TA/u_SR_LINE_TA/shift_reg_15__N_97[2]"  />
-        <nitem  name = "u_RAM_Line_CS_TA/u_SR_LINE_TA/shift_reg_15__N_97[1]"  />
-        <nitem  name = "u_RAM_Line_CS_TA/u_SR_LINE_TA/shift_reg_15__N_97[0]"  />
+        <nitem  name = "u_RAM_Line_CS_TA/u_SR_LINE_TA/shift_reg_15__N_117[15]"  />
+        <nitem  name = "u_RAM_Line_CS_TA/u_SR_LINE_TA/shift_reg_15__N_117[14]"  />
+        <nitem  name = "u_RAM_Line_CS_TA/u_SR_LINE_TA/shift_reg_15__N_117[13]"  />
+        <nitem  name = "u_RAM_Line_CS_TA/u_SR_LINE_TA/shift_reg_15__N_117[12]"  />
+        <nitem  name = "u_RAM_Line_CS_TA/u_SR_LINE_TA/shift_reg_15__N_117[11]"  />
+        <nitem  name = "u_RAM_Line_CS_TA/u_SR_LINE_TA/shift_reg_15__N_117[10]"  />
+        <nitem  name = "u_RAM_Line_CS_TA/u_SR_LINE_TA/shift_reg_15__N_117[9]"  />
+        <nitem  name = "u_RAM_Line_CS_TA/u_SR_LINE_TA/shift_reg_15__N_117[8]"  />
+        <nitem  name = "u_RAM_Line_CS_TA/u_SR_LINE_TA/shift_reg_15__N_117[7]"  />
+        <nitem  name = "u_RAM_Line_CS_TA/u_SR_LINE_TA/shift_reg_15__N_117[6]"  />
+        <nitem  name = "u_RAM_Line_CS_TA/u_SR_LINE_TA/shift_reg_15__N_117[5]"  />
+        <nitem  name = "u_RAM_Line_CS_TA/u_SR_LINE_TA/shift_reg_15__N_117[4]"  />
+        <nitem  name = "u_RAM_Line_CS_TA/u_SR_LINE_TA/shift_reg_15__N_117[3]"  />
+        <nitem  name = "u_RAM_Line_CS_TA/u_SR_LINE_TA/shift_reg_15__N_117[2]"  />
+        <nitem  name = "u_RAM_Line_CS_TA/u_SR_LINE_TA/shift_reg_15__N_117[1]"  />
+        <nitem  name = "u_RAM_Line_CS_TA/u_SR_LINE_TA/shift_reg_15__N_117[0]"  />
+        <nitem  name = "u_RAM_Line_CS_TA/u_SR_LINE_TA/shift_reg_15__N_101[15]"  />
+        <nitem  name = "u_RAM_Line_CS_TA/u_SR_LINE_TA/shift_reg_15__N_101[14]"  />
+        <nitem  name = "u_RAM_Line_CS_TA/u_SR_LINE_TA/shift_reg_15__N_101[13]"  />
+        <nitem  name = "u_RAM_Line_CS_TA/u_SR_LINE_TA/shift_reg_15__N_101[12]"  />
+        <nitem  name = "u_RAM_Line_CS_TA/u_SR_LINE_TA/shift_reg_15__N_101[11]"  />
+        <nitem  name = "u_RAM_Line_CS_TA/u_SR_LINE_TA/shift_reg_15__N_101[10]"  />
+        <nitem  name = "u_RAM_Line_CS_TA/u_SR_LINE_TA/shift_reg_15__N_101[9]"  />
+        <nitem  name = "u_RAM_Line_CS_TA/u_SR_LINE_TA/shift_reg_15__N_101[8]"  />
+        <nitem  name = "u_RAM_Line_CS_TA/u_SR_LINE_TA/shift_reg_15__N_101[7]"  />
+        <nitem  name = "u_RAM_Line_CS_TA/u_SR_LINE_TA/shift_reg_15__N_101[6]"  />
+        <nitem  name = "u_RAM_Line_CS_TA/u_SR_LINE_TA/shift_reg_15__N_101[5]"  />
+        <nitem  name = "u_RAM_Line_CS_TA/u_SR_LINE_TA/shift_reg_15__N_101[4]"  />
+        <nitem  name = "u_RAM_Line_CS_TA/u_SR_LINE_TA/shift_reg_15__N_101[3]"  />
+        <nitem  name = "u_RAM_Line_CS_TA/u_SR_LINE_TA/shift_reg_15__N_101[2]"  />
+        <nitem  name = "u_RAM_Line_CS_TA/u_SR_LINE_TA/shift_reg_15__N_101[1]"  />
+        <nitem  name = "u_RAM_Line_CS_TA/u_SR_LINE_TA/shift_reg_15__N_101[0]"  />
         </nets>
     </instance>
 
@@ -3685,8 +3832,8 @@
         <nets>
         <nitem  name = "u_RAM_Line_CS_TA/u_SR_LINE_TA/gnd"  />
         <nitem  name = "u_RAM_Line_CS_TA/u_SR_LINE_TA/load_half"  />
-        <nitem  name = "u_RAM_Line_CS_TA/u_SR_LINE_TA/Clock_N_131"  />
-        <nitem  name = "u_RAM_Line_CS_TA/u_SR_LINE_TA/load_half_N_129"  />
+        <nitem  name = "u_RAM_Line_CS_TA/u_SR_LINE_TA/Clock_N_135"  />
+        <nitem  name = "u_RAM_Line_CS_TA/u_SR_LINE_TA/load_half_N_133"  />
         </nets>
     </instance>
 
@@ -3697,8 +3844,8 @@
         </pins>
 
         <nets>
-        <nitem  name = "CLKOS2"  />
-        <nitem  name = "u_ROM_CS_TA/u_SR_ROMS_CS/Clock_N_131"  />
+        <nitem  name = "HI_FREQ_ROM_TIMING_CLK"  />
+        <nitem  name = "u_ROM_CS_TA/u_SR_ROMS_CS/Clock_N_135"  />
         </nets>
     </instance>
 
@@ -3714,7 +3861,7 @@
         <nitem  name = "u_ROM_CS_TA/u_SR_ROMS_CS/pwr"  />
         <nitem  name = "u_ROM_CS_TA/gnd"  />
         <nitem  name = "u_ROM_CS_TA/loadCS_keep"  />
-        <nitem  name = "u_ROM_CS_TA/u_SR_ROMS_CS/load_half_N_129"  />
+        <nitem  name = "u_ROM_CS_TA/u_SR_ROMS_CS/load_half_N_133"  />
         </nets>
     </instance>
 
@@ -3729,9 +3876,9 @@
 
         <nets>
         <nitem  name = "u_ROM_CS_TA/u_SR_ROMS_CS/gnd"  />
-        <nitem  name = "CLKOS2"  />
+        <nitem  name = "HI_FREQ_ROM_TIMING_CLK"  />
         <nitem  name = "u_ROM_CS_TA/u_SR_ROMS_CS/load_registered"  />
-        <nitem  name = "u_ROM_CS_TA/u_SR_ROMS_CS/load_registered_N_132"  />
+        <nitem  name = "u_ROM_CS_TA/u_SR_ROMS_CS/load_registered_N_136"  />
         </nets>
     </instance>
 
@@ -3747,7 +3894,7 @@
         <nitem  name = "u_ROM_CS_TA/u_SR_ROMS_CS/pwr"  />
         <nitem  name = "u_ROM_CS_TA/gnd"  />
         <nitem  name = "u_ROM_CS_TA/u_SR_ROMS_CS/load_half"  />
-        <nitem  name = "u_ROM_CS_TA/u_SR_ROMS_CS/load_registered_N_132"  />
+        <nitem  name = "u_ROM_CS_TA/u_SR_ROMS_CS/load_registered_N_136"  />
         </nets>
     </instance>
 
@@ -3822,7 +3969,7 @@
 
         <nets>
         <nitem  name = "u_ROM_CS_TA/u_SR_ROMS_CS/gnd"  />
-        <nitem  name = "CLKOS2"  />
+        <nitem  name = "HI_FREQ_ROM_TIMING_CLK"  />
         <nitem  name = "u_ROM_CS_TA/ROM_CS_END"  />
         <nitem  name = "u_ROM_CS_TA/u_SR_ROMS_CS/shift_reg[14]"  />
         <nitem  name = "u_ROM_CS_TA/u_SR_ROMS_CS/shift_reg[13]"  />
@@ -3839,22 +3986,22 @@
         <nitem  name = "u_ROM_CS_TA/u_SR_ROMS_CS/shift_reg[2]"  />
         <nitem  name = "u_ROM_CS_TA/u_SR_ROMS_CS/shift_reg[1]"  />
         <nitem  name = "u_ROM_CS_TA/u_SR_ROMS_CS/shift_reg[0]"  />
-        <nitem  name = "u_ROM_CS_TA/u_SR_ROMS_CS/shift_reg_15__N_97[15]"  />
-        <nitem  name = "u_ROM_CS_TA/u_SR_ROMS_CS/shift_reg_15__N_97[14]"  />
-        <nitem  name = "u_ROM_CS_TA/u_SR_ROMS_CS/shift_reg_15__N_97[13]"  />
-        <nitem  name = "u_ROM_CS_TA/u_SR_ROMS_CS/shift_reg_15__N_97[12]"  />
-        <nitem  name = "u_ROM_CS_TA/u_SR_ROMS_CS/shift_reg_15__N_97[11]"  />
-        <nitem  name = "u_ROM_CS_TA/u_SR_ROMS_CS/shift_reg_15__N_97[10]"  />
-        <nitem  name = "u_ROM_CS_TA/u_SR_ROMS_CS/shift_reg_15__N_97[9]"  />
-        <nitem  name = "u_ROM_CS_TA/u_SR_ROMS_CS/shift_reg_15__N_97[8]"  />
-        <nitem  name = "u_ROM_CS_TA/u_SR_ROMS_CS/shift_reg_15__N_97[7]"  />
-        <nitem  name = "u_ROM_CS_TA/u_SR_ROMS_CS/shift_reg_15__N_97[6]"  />
-        <nitem  name = "u_ROM_CS_TA/u_SR_ROMS_CS/shift_reg_15__N_97[5]"  />
-        <nitem  name = "u_ROM_CS_TA/u_SR_ROMS_CS/shift_reg_15__N_97[4]"  />
-        <nitem  name = "u_ROM_CS_TA/u_SR_ROMS_CS/shift_reg_15__N_97[3]"  />
-        <nitem  name = "u_ROM_CS_TA/u_SR_ROMS_CS/shift_reg_15__N_97[2]"  />
-        <nitem  name = "u_ROM_CS_TA/u_SR_ROMS_CS/shift_reg_15__N_97[1]"  />
-        <nitem  name = "u_ROM_CS_TA/u_SR_ROMS_CS/shift_reg_15__N_97[0]"  />
+        <nitem  name = "u_ROM_CS_TA/u_SR_ROMS_CS/shift_reg_15__N_101[15]"  />
+        <nitem  name = "u_ROM_CS_TA/u_SR_ROMS_CS/shift_reg_15__N_101[14]"  />
+        <nitem  name = "u_ROM_CS_TA/u_SR_ROMS_CS/shift_reg_15__N_101[13]"  />
+        <nitem  name = "u_ROM_CS_TA/u_SR_ROMS_CS/shift_reg_15__N_101[12]"  />
+        <nitem  name = "u_ROM_CS_TA/u_SR_ROMS_CS/shift_reg_15__N_101[11]"  />
+        <nitem  name = "u_ROM_CS_TA/u_SR_ROMS_CS/shift_reg_15__N_101[10]"  />
+        <nitem  name = "u_ROM_CS_TA/u_SR_ROMS_CS/shift_reg_15__N_101[9]"  />
+        <nitem  name = "u_ROM_CS_TA/u_SR_ROMS_CS/shift_reg_15__N_101[8]"  />
+        <nitem  name = "u_ROM_CS_TA/u_SR_ROMS_CS/shift_reg_15__N_101[7]"  />
+        <nitem  name = "u_ROM_CS_TA/u_SR_ROMS_CS/shift_reg_15__N_101[6]"  />
+        <nitem  name = "u_ROM_CS_TA/u_SR_ROMS_CS/shift_reg_15__N_101[5]"  />
+        <nitem  name = "u_ROM_CS_TA/u_SR_ROMS_CS/shift_reg_15__N_101[4]"  />
+        <nitem  name = "u_ROM_CS_TA/u_SR_ROMS_CS/shift_reg_15__N_101[3]"  />
+        <nitem  name = "u_ROM_CS_TA/u_SR_ROMS_CS/shift_reg_15__N_101[2]"  />
+        <nitem  name = "u_ROM_CS_TA/u_SR_ROMS_CS/shift_reg_15__N_101[1]"  />
+        <nitem  name = "u_ROM_CS_TA/u_SR_ROMS_CS/shift_reg_15__N_101[0]"  />
         </nets>
     </instance>
 
@@ -3912,22 +4059,22 @@
         </pins>
 
         <nets>
-        <nitem  name = "u_ROM_CS_TA/ROM_CS_END_N_138[15]"  />
-        <nitem  name = "u_ROM_CS_TA/ROM_CS_END_N_138[14]"  />
-        <nitem  name = "u_ROM_CS_TA/ROM_CS_END_N_138[13]"  />
-        <nitem  name = "u_ROM_CS_TA/ROM_CS_END_N_138[12]"  />
-        <nitem  name = "u_ROM_CS_TA/ROM_CS_END_N_138[11]"  />
-        <nitem  name = "u_ROM_CS_TA/ROM_CS_END_N_138[10]"  />
-        <nitem  name = "u_ROM_CS_TA/ROM_CS_END_N_138[9]"  />
-        <nitem  name = "u_ROM_CS_TA/ROM_CS_END_N_138[8]"  />
-        <nitem  name = "u_ROM_CS_TA/ROM_CS_END_N_138[7]"  />
-        <nitem  name = "u_ROM_CS_TA/ROM_CS_END_N_138[6]"  />
-        <nitem  name = "u_ROM_CS_TA/ROM_CS_END_N_138[5]"  />
-        <nitem  name = "u_ROM_CS_TA/ROM_CS_END_N_138[4]"  />
-        <nitem  name = "u_ROM_CS_TA/ROM_CS_END_N_138[3]"  />
-        <nitem  name = "u_ROM_CS_TA/ROM_CS_END_N_138[2]"  />
-        <nitem  name = "u_ROM_CS_TA/ROM_CS_END_N_138[1]"  />
-        <nitem  name = "u_ROM_CS_TA/ROM_CS_END_N_138[0]"  />
+        <nitem  name = "u_ROM_CS_TA/ROM_CS_END_N_142[15]"  />
+        <nitem  name = "u_ROM_CS_TA/ROM_CS_END_N_142[14]"  />
+        <nitem  name = "u_ROM_CS_TA/ROM_CS_END_N_142[13]"  />
+        <nitem  name = "u_ROM_CS_TA/ROM_CS_END_N_142[12]"  />
+        <nitem  name = "u_ROM_CS_TA/ROM_CS_END_N_142[11]"  />
+        <nitem  name = "u_ROM_CS_TA/ROM_CS_END_N_142[10]"  />
+        <nitem  name = "u_ROM_CS_TA/ROM_CS_END_N_142[9]"  />
+        <nitem  name = "u_ROM_CS_TA/ROM_CS_END_N_142[8]"  />
+        <nitem  name = "u_ROM_CS_TA/ROM_CS_END_N_142[7]"  />
+        <nitem  name = "u_ROM_CS_TA/ROM_CS_END_N_142[6]"  />
+        <nitem  name = "u_ROM_CS_TA/ROM_CS_END_N_142[5]"  />
+        <nitem  name = "u_ROM_CS_TA/ROM_CS_END_N_142[4]"  />
+        <nitem  name = "u_ROM_CS_TA/ROM_CS_END_N_142[3]"  />
+        <nitem  name = "u_ROM_CS_TA/ROM_CS_END_N_142[2]"  />
+        <nitem  name = "u_ROM_CS_TA/ROM_CS_END_N_142[1]"  />
+        <nitem  name = "u_ROM_CS_TA/ROM_CS_END_N_142[0]"  />
         <nitem  name = "u_ROM_CS_TA/pwr"  />
         <nitem  name = "u_ROM_CS_TA/u_SR_ROMS_CS/shift_reg[14]"  />
         <nitem  name = "u_ROM_CS_TA/u_SR_ROMS_CS/shift_reg[13]"  />
@@ -4051,22 +4198,22 @@
         <nitem  name = "u_ROM_CS_TA/u_SR_ROMS_CS/n21"  />
         <nitem  name = "u_ROM_CS_TA/u_SR_ROMS_CS/n22"  />
         <nitem  name = "u_ROM_CS_TA/u_SR_ROMS_CS/n23"  />
-        <nitem  name = "u_ROM_CS_TA/u_SR_ROMS_CS/shift_reg_15__N_113[15]"  />
-        <nitem  name = "u_ROM_CS_TA/u_SR_ROMS_CS/shift_reg_15__N_113[14]"  />
-        <nitem  name = "u_ROM_CS_TA/u_SR_ROMS_CS/shift_reg_15__N_113[13]"  />
-        <nitem  name = "u_ROM_CS_TA/u_SR_ROMS_CS/shift_reg_15__N_113[12]"  />
-        <nitem  name = "u_ROM_CS_TA/u_SR_ROMS_CS/shift_reg_15__N_113[11]"  />
-        <nitem  name = "u_ROM_CS_TA/u_SR_ROMS_CS/shift_reg_15__N_113[10]"  />
-        <nitem  name = "u_ROM_CS_TA/u_SR_ROMS_CS/shift_reg_15__N_113[9]"  />
-        <nitem  name = "u_ROM_CS_TA/u_SR_ROMS_CS/shift_reg_15__N_113[8]"  />
-        <nitem  name = "u_ROM_CS_TA/u_SR_ROMS_CS/shift_reg_15__N_113[7]"  />
-        <nitem  name = "u_ROM_CS_TA/u_SR_ROMS_CS/shift_reg_15__N_113[6]"  />
-        <nitem  name = "u_ROM_CS_TA/u_SR_ROMS_CS/shift_reg_15__N_113[5]"  />
-        <nitem  name = "u_ROM_CS_TA/u_SR_ROMS_CS/shift_reg_15__N_113[4]"  />
-        <nitem  name = "u_ROM_CS_TA/u_SR_ROMS_CS/shift_reg_15__N_113[3]"  />
-        <nitem  name = "u_ROM_CS_TA/u_SR_ROMS_CS/shift_reg_15__N_113[2]"  />
-        <nitem  name = "u_ROM_CS_TA/u_SR_ROMS_CS/shift_reg_15__N_113[1]"  />
-        <nitem  name = "u_ROM_CS_TA/u_SR_ROMS_CS/shift_reg_15__N_113[0]"  />
+        <nitem  name = "u_ROM_CS_TA/u_SR_ROMS_CS/shift_reg_15__N_117[15]"  />
+        <nitem  name = "u_ROM_CS_TA/u_SR_ROMS_CS/shift_reg_15__N_117[14]"  />
+        <nitem  name = "u_ROM_CS_TA/u_SR_ROMS_CS/shift_reg_15__N_117[13]"  />
+        <nitem  name = "u_ROM_CS_TA/u_SR_ROMS_CS/shift_reg_15__N_117[12]"  />
+        <nitem  name = "u_ROM_CS_TA/u_SR_ROMS_CS/shift_reg_15__N_117[11]"  />
+        <nitem  name = "u_ROM_CS_TA/u_SR_ROMS_CS/shift_reg_15__N_117[10]"  />
+        <nitem  name = "u_ROM_CS_TA/u_SR_ROMS_CS/shift_reg_15__N_117[9]"  />
+        <nitem  name = "u_ROM_CS_TA/u_SR_ROMS_CS/shift_reg_15__N_117[8]"  />
+        <nitem  name = "u_ROM_CS_TA/u_SR_ROMS_CS/shift_reg_15__N_117[7]"  />
+        <nitem  name = "u_ROM_CS_TA/u_SR_ROMS_CS/shift_reg_15__N_117[6]"  />
+        <nitem  name = "u_ROM_CS_TA/u_SR_ROMS_CS/shift_reg_15__N_117[5]"  />
+        <nitem  name = "u_ROM_CS_TA/u_SR_ROMS_CS/shift_reg_15__N_117[4]"  />
+        <nitem  name = "u_ROM_CS_TA/u_SR_ROMS_CS/shift_reg_15__N_117[3]"  />
+        <nitem  name = "u_ROM_CS_TA/u_SR_ROMS_CS/shift_reg_15__N_117[2]"  />
+        <nitem  name = "u_ROM_CS_TA/u_SR_ROMS_CS/shift_reg_15__N_117[1]"  />
+        <nitem  name = "u_ROM_CS_TA/u_SR_ROMS_CS/shift_reg_15__N_117[0]"  />
         </nets>
     </instance>
 
@@ -4126,38 +4273,38 @@
         <nets>
         <nitem  name = "u_ROM_CS_TA/u_SR_ROMS_CS/gnd"  />
         <nitem  name = "u_ROM_CS_TA/gnd"  />
-        <nitem  name = "u_ROM_CS_TA/u_SR_ROMS_CS/shift_reg_15__N_113[15]"  />
-        <nitem  name = "u_ROM_CS_TA/u_SR_ROMS_CS/shift_reg_15__N_113[14]"  />
-        <nitem  name = "u_ROM_CS_TA/u_SR_ROMS_CS/shift_reg_15__N_113[13]"  />
-        <nitem  name = "u_ROM_CS_TA/u_SR_ROMS_CS/shift_reg_15__N_113[12]"  />
-        <nitem  name = "u_ROM_CS_TA/u_SR_ROMS_CS/shift_reg_15__N_113[11]"  />
-        <nitem  name = "u_ROM_CS_TA/u_SR_ROMS_CS/shift_reg_15__N_113[10]"  />
-        <nitem  name = "u_ROM_CS_TA/u_SR_ROMS_CS/shift_reg_15__N_113[9]"  />
-        <nitem  name = "u_ROM_CS_TA/u_SR_ROMS_CS/shift_reg_15__N_113[8]"  />
-        <nitem  name = "u_ROM_CS_TA/u_SR_ROMS_CS/shift_reg_15__N_113[7]"  />
-        <nitem  name = "u_ROM_CS_TA/u_SR_ROMS_CS/shift_reg_15__N_113[6]"  />
-        <nitem  name = "u_ROM_CS_TA/u_SR_ROMS_CS/shift_reg_15__N_113[5]"  />
-        <nitem  name = "u_ROM_CS_TA/u_SR_ROMS_CS/shift_reg_15__N_113[4]"  />
-        <nitem  name = "u_ROM_CS_TA/u_SR_ROMS_CS/shift_reg_15__N_113[3]"  />
-        <nitem  name = "u_ROM_CS_TA/u_SR_ROMS_CS/shift_reg_15__N_113[2]"  />
-        <nitem  name = "u_ROM_CS_TA/u_SR_ROMS_CS/shift_reg_15__N_113[1]"  />
-        <nitem  name = "u_ROM_CS_TA/u_SR_ROMS_CS/shift_reg_15__N_113[0]"  />
-        <nitem  name = "u_ROM_CS_TA/u_SR_ROMS_CS/shift_reg_15__N_97[15]"  />
-        <nitem  name = "u_ROM_CS_TA/u_SR_ROMS_CS/shift_reg_15__N_97[14]"  />
-        <nitem  name = "u_ROM_CS_TA/u_SR_ROMS_CS/shift_reg_15__N_97[13]"  />
-        <nitem  name = "u_ROM_CS_TA/u_SR_ROMS_CS/shift_reg_15__N_97[12]"  />
-        <nitem  name = "u_ROM_CS_TA/u_SR_ROMS_CS/shift_reg_15__N_97[11]"  />
-        <nitem  name = "u_ROM_CS_TA/u_SR_ROMS_CS/shift_reg_15__N_97[10]"  />
-        <nitem  name = "u_ROM_CS_TA/u_SR_ROMS_CS/shift_reg_15__N_97[9]"  />
-        <nitem  name = "u_ROM_CS_TA/u_SR_ROMS_CS/shift_reg_15__N_97[8]"  />
-        <nitem  name = "u_ROM_CS_TA/u_SR_ROMS_CS/shift_reg_15__N_97[7]"  />
-        <nitem  name = "u_ROM_CS_TA/u_SR_ROMS_CS/shift_reg_15__N_97[6]"  />
-        <nitem  name = "u_ROM_CS_TA/u_SR_ROMS_CS/shift_reg_15__N_97[5]"  />
-        <nitem  name = "u_ROM_CS_TA/u_SR_ROMS_CS/shift_reg_15__N_97[4]"  />
-        <nitem  name = "u_ROM_CS_TA/u_SR_ROMS_CS/shift_reg_15__N_97[3]"  />
-        <nitem  name = "u_ROM_CS_TA/u_SR_ROMS_CS/shift_reg_15__N_97[2]"  />
-        <nitem  name = "u_ROM_CS_TA/u_SR_ROMS_CS/shift_reg_15__N_97[1]"  />
-        <nitem  name = "u_ROM_CS_TA/u_SR_ROMS_CS/shift_reg_15__N_97[0]"  />
+        <nitem  name = "u_ROM_CS_TA/u_SR_ROMS_CS/shift_reg_15__N_117[15]"  />
+        <nitem  name = "u_ROM_CS_TA/u_SR_ROMS_CS/shift_reg_15__N_117[14]"  />
+        <nitem  name = "u_ROM_CS_TA/u_SR_ROMS_CS/shift_reg_15__N_117[13]"  />
+        <nitem  name = "u_ROM_CS_TA/u_SR_ROMS_CS/shift_reg_15__N_117[12]"  />
+        <nitem  name = "u_ROM_CS_TA/u_SR_ROMS_CS/shift_reg_15__N_117[11]"  />
+        <nitem  name = "u_ROM_CS_TA/u_SR_ROMS_CS/shift_reg_15__N_117[10]"  />
+        <nitem  name = "u_ROM_CS_TA/u_SR_ROMS_CS/shift_reg_15__N_117[9]"  />
+        <nitem  name = "u_ROM_CS_TA/u_SR_ROMS_CS/shift_reg_15__N_117[8]"  />
+        <nitem  name = "u_ROM_CS_TA/u_SR_ROMS_CS/shift_reg_15__N_117[7]"  />
+        <nitem  name = "u_ROM_CS_TA/u_SR_ROMS_CS/shift_reg_15__N_117[6]"  />
+        <nitem  name = "u_ROM_CS_TA/u_SR_ROMS_CS/shift_reg_15__N_117[5]"  />
+        <nitem  name = "u_ROM_CS_TA/u_SR_ROMS_CS/shift_reg_15__N_117[4]"  />
+        <nitem  name = "u_ROM_CS_TA/u_SR_ROMS_CS/shift_reg_15__N_117[3]"  />
+        <nitem  name = "u_ROM_CS_TA/u_SR_ROMS_CS/shift_reg_15__N_117[2]"  />
+        <nitem  name = "u_ROM_CS_TA/u_SR_ROMS_CS/shift_reg_15__N_117[1]"  />
+        <nitem  name = "u_ROM_CS_TA/u_SR_ROMS_CS/shift_reg_15__N_117[0]"  />
+        <nitem  name = "u_ROM_CS_TA/u_SR_ROMS_CS/shift_reg_15__N_101[15]"  />
+        <nitem  name = "u_ROM_CS_TA/u_SR_ROMS_CS/shift_reg_15__N_101[14]"  />
+        <nitem  name = "u_ROM_CS_TA/u_SR_ROMS_CS/shift_reg_15__N_101[13]"  />
+        <nitem  name = "u_ROM_CS_TA/u_SR_ROMS_CS/shift_reg_15__N_101[12]"  />
+        <nitem  name = "u_ROM_CS_TA/u_SR_ROMS_CS/shift_reg_15__N_101[11]"  />
+        <nitem  name = "u_ROM_CS_TA/u_SR_ROMS_CS/shift_reg_15__N_101[10]"  />
+        <nitem  name = "u_ROM_CS_TA/u_SR_ROMS_CS/shift_reg_15__N_101[9]"  />
+        <nitem  name = "u_ROM_CS_TA/u_SR_ROMS_CS/shift_reg_15__N_101[8]"  />
+        <nitem  name = "u_ROM_CS_TA/u_SR_ROMS_CS/shift_reg_15__N_101[7]"  />
+        <nitem  name = "u_ROM_CS_TA/u_SR_ROMS_CS/shift_reg_15__N_101[6]"  />
+        <nitem  name = "u_ROM_CS_TA/u_SR_ROMS_CS/shift_reg_15__N_101[5]"  />
+        <nitem  name = "u_ROM_CS_TA/u_SR_ROMS_CS/shift_reg_15__N_101[4]"  />
+        <nitem  name = "u_ROM_CS_TA/u_SR_ROMS_CS/shift_reg_15__N_101[3]"  />
+        <nitem  name = "u_ROM_CS_TA/u_SR_ROMS_CS/shift_reg_15__N_101[2]"  />
+        <nitem  name = "u_ROM_CS_TA/u_SR_ROMS_CS/shift_reg_15__N_101[1]"  />
+        <nitem  name = "u_ROM_CS_TA/u_SR_ROMS_CS/shift_reg_15__N_101[0]"  />
         </nets>
     </instance>
 
@@ -4173,8 +4320,8 @@
         <nets>
         <nitem  name = "u_ROM_CS_TA/u_SR_ROMS_CS/gnd"  />
         <nitem  name = "u_ROM_CS_TA/u_SR_ROMS_CS/load_half"  />
-        <nitem  name = "u_ROM_CS_TA/u_SR_ROMS_CS/Clock_N_131"  />
-        <nitem  name = "u_ROM_CS_TA/u_SR_ROMS_CS/load_half_N_129"  />
+        <nitem  name = "u_ROM_CS_TA/u_SR_ROMS_CS/Clock_N_135"  />
+        <nitem  name = "u_ROM_CS_TA/u_SR_ROMS_CS/load_half_N_133"  />
         </nets>
     </instance>
 
@@ -4185,8 +4332,8 @@
         </pins>
 
         <nets>
-        <nitem  name = "CLKOS2"  />
-        <nitem  name = "u_ROM_CS_TA/u_SR_TA/Clock_N_131"  />
+        <nitem  name = "HI_FREQ_ROM_TIMING_CLK"  />
+        <nitem  name = "u_ROM_CS_TA/u_SR_TA/Clock_N_135"  />
         </nets>
     </instance>
 
@@ -4202,7 +4349,7 @@
         <nitem  name = "u_ROM_CS_TA/u_SR_TA/pwr"  />
         <nitem  name = "u_ROM_CS_TA/gnd"  />
         <nitem  name = "u_ROM_CS_TA/loadTA_keep"  />
-        <nitem  name = "u_ROM_CS_TA/u_SR_TA/load_half_N_129"  />
+        <nitem  name = "u_ROM_CS_TA/u_SR_TA/load_half_N_133"  />
         </nets>
     </instance>
 
@@ -4217,9 +4364,9 @@
 
         <nets>
         <nitem  name = "u_ROM_CS_TA/u_SR_TA/gnd"  />
-        <nitem  name = "CLKOS2"  />
+        <nitem  name = "HI_FREQ_ROM_TIMING_CLK"  />
         <nitem  name = "u_ROM_CS_TA/u_SR_TA/load_registered"  />
-        <nitem  name = "u_ROM_CS_TA/u_SR_TA/load_registered_N_132"  />
+        <nitem  name = "u_ROM_CS_TA/u_SR_TA/load_registered_N_136"  />
         </nets>
     </instance>
 
@@ -4235,7 +4382,7 @@
         <nitem  name = "u_ROM_CS_TA/u_SR_TA/pwr"  />
         <nitem  name = "u_ROM_CS_TA/gnd"  />
         <nitem  name = "u_ROM_CS_TA/u_SR_TA/load_half"  />
-        <nitem  name = "u_ROM_CS_TA/u_SR_TA/load_registered_N_132"  />
+        <nitem  name = "u_ROM_CS_TA/u_SR_TA/load_registered_N_136"  />
         </nets>
     </instance>
 
@@ -4310,7 +4457,7 @@
 
         <nets>
         <nitem  name = "u_ROM_CS_TA/u_SR_TA/gnd"  />
-        <nitem  name = "CLKOS2"  />
+        <nitem  name = "HI_FREQ_ROM_TIMING_CLK"  />
         <nitem  name = "ROM_TA_N"  />
         <nitem  name = "u_ROM_CS_TA/u_SR_TA/shift_reg[14]"  />
         <nitem  name = "u_ROM_CS_TA/u_SR_TA/shift_reg[13]"  />
@@ -4327,22 +4474,22 @@
         <nitem  name = "u_ROM_CS_TA/u_SR_TA/shift_reg[2]"  />
         <nitem  name = "u_ROM_CS_TA/u_SR_TA/shift_reg[1]"  />
         <nitem  name = "u_ROM_CS_TA/u_SR_TA/shift_reg[0]"  />
-        <nitem  name = "u_ROM_CS_TA/u_SR_TA/shift_reg_15__N_97[15]"  />
-        <nitem  name = "u_ROM_CS_TA/u_SR_TA/shift_reg_15__N_97[14]"  />
-        <nitem  name = "u_ROM_CS_TA/u_SR_TA/shift_reg_15__N_97[13]"  />
-        <nitem  name = "u_ROM_CS_TA/u_SR_TA/shift_reg_15__N_97[12]"  />
-        <nitem  name = "u_ROM_CS_TA/u_SR_TA/shift_reg_15__N_97[11]"  />
-        <nitem  name = "u_ROM_CS_TA/u_SR_TA/shift_reg_15__N_97[10]"  />
-        <nitem  name = "u_ROM_CS_TA/u_SR_TA/shift_reg_15__N_97[9]"  />
-        <nitem  name = "u_ROM_CS_TA/u_SR_TA/shift_reg_15__N_97[8]"  />
-        <nitem  name = "u_ROM_CS_TA/u_SR_TA/shift_reg_15__N_97[7]"  />
-        <nitem  name = "u_ROM_CS_TA/u_SR_TA/shift_reg_15__N_97[6]"  />
-        <nitem  name = "u_ROM_CS_TA/u_SR_TA/shift_reg_15__N_97[5]"  />
-        <nitem  name = "u_ROM_CS_TA/u_SR_TA/shift_reg_15__N_97[4]"  />
-        <nitem  name = "u_ROM_CS_TA/u_SR_TA/shift_reg_15__N_97[3]"  />
-        <nitem  name = "u_ROM_CS_TA/u_SR_TA/shift_reg_15__N_97[2]"  />
-        <nitem  name = "u_ROM_CS_TA/u_SR_TA/shift_reg_15__N_97[1]"  />
-        <nitem  name = "u_ROM_CS_TA/u_SR_TA/shift_reg_15__N_97[0]"  />
+        <nitem  name = "u_ROM_CS_TA/u_SR_TA/shift_reg_15__N_101[15]"  />
+        <nitem  name = "u_ROM_CS_TA/u_SR_TA/shift_reg_15__N_101[14]"  />
+        <nitem  name = "u_ROM_CS_TA/u_SR_TA/shift_reg_15__N_101[13]"  />
+        <nitem  name = "u_ROM_CS_TA/u_SR_TA/shift_reg_15__N_101[12]"  />
+        <nitem  name = "u_ROM_CS_TA/u_SR_TA/shift_reg_15__N_101[11]"  />
+        <nitem  name = "u_ROM_CS_TA/u_SR_TA/shift_reg_15__N_101[10]"  />
+        <nitem  name = "u_ROM_CS_TA/u_SR_TA/shift_reg_15__N_101[9]"  />
+        <nitem  name = "u_ROM_CS_TA/u_SR_TA/shift_reg_15__N_101[8]"  />
+        <nitem  name = "u_ROM_CS_TA/u_SR_TA/shift_reg_15__N_101[7]"  />
+        <nitem  name = "u_ROM_CS_TA/u_SR_TA/shift_reg_15__N_101[6]"  />
+        <nitem  name = "u_ROM_CS_TA/u_SR_TA/shift_reg_15__N_101[5]"  />
+        <nitem  name = "u_ROM_CS_TA/u_SR_TA/shift_reg_15__N_101[4]"  />
+        <nitem  name = "u_ROM_CS_TA/u_SR_TA/shift_reg_15__N_101[3]"  />
+        <nitem  name = "u_ROM_CS_TA/u_SR_TA/shift_reg_15__N_101[2]"  />
+        <nitem  name = "u_ROM_CS_TA/u_SR_TA/shift_reg_15__N_101[1]"  />
+        <nitem  name = "u_ROM_CS_TA/u_SR_TA/shift_reg_15__N_101[0]"  />
         </nets>
     </instance>
 
@@ -4524,22 +4671,22 @@
         <nitem  name = "u_ROM_CS_TA/u_SR_TA/n21"  />
         <nitem  name = "u_ROM_CS_TA/u_SR_TA/n22"  />
         <nitem  name = "u_ROM_CS_TA/u_SR_TA/n23"  />
-        <nitem  name = "u_ROM_CS_TA/u_SR_TA/shift_reg_15__N_113[15]"  />
-        <nitem  name = "u_ROM_CS_TA/u_SR_TA/shift_reg_15__N_113[14]"  />
-        <nitem  name = "u_ROM_CS_TA/u_SR_TA/shift_reg_15__N_113[13]"  />
-        <nitem  name = "u_ROM_CS_TA/u_SR_TA/shift_reg_15__N_113[12]"  />
-        <nitem  name = "u_ROM_CS_TA/u_SR_TA/shift_reg_15__N_113[11]"  />
-        <nitem  name = "u_ROM_CS_TA/u_SR_TA/shift_reg_15__N_113[10]"  />
-        <nitem  name = "u_ROM_CS_TA/u_SR_TA/shift_reg_15__N_113[9]"  />
-        <nitem  name = "u_ROM_CS_TA/u_SR_TA/shift_reg_15__N_113[8]"  />
-        <nitem  name = "u_ROM_CS_TA/u_SR_TA/shift_reg_15__N_113[7]"  />
-        <nitem  name = "u_ROM_CS_TA/u_SR_TA/shift_reg_15__N_113[6]"  />
-        <nitem  name = "u_ROM_CS_TA/u_SR_TA/shift_reg_15__N_113[5]"  />
-        <nitem  name = "u_ROM_CS_TA/u_SR_TA/shift_reg_15__N_113[4]"  />
-        <nitem  name = "u_ROM_CS_TA/u_SR_TA/shift_reg_15__N_113[3]"  />
-        <nitem  name = "u_ROM_CS_TA/u_SR_TA/shift_reg_15__N_113[2]"  />
-        <nitem  name = "u_ROM_CS_TA/u_SR_TA/shift_reg_15__N_113[1]"  />
-        <nitem  name = "u_ROM_CS_TA/u_SR_TA/shift_reg_15__N_113[0]"  />
+        <nitem  name = "u_ROM_CS_TA/u_SR_TA/shift_reg_15__N_117[15]"  />
+        <nitem  name = "u_ROM_CS_TA/u_SR_TA/shift_reg_15__N_117[14]"  />
+        <nitem  name = "u_ROM_CS_TA/u_SR_TA/shift_reg_15__N_117[13]"  />
+        <nitem  name = "u_ROM_CS_TA/u_SR_TA/shift_reg_15__N_117[12]"  />
+        <nitem  name = "u_ROM_CS_TA/u_SR_TA/shift_reg_15__N_117[11]"  />
+        <nitem  name = "u_ROM_CS_TA/u_SR_TA/shift_reg_15__N_117[10]"  />
+        <nitem  name = "u_ROM_CS_TA/u_SR_TA/shift_reg_15__N_117[9]"  />
+        <nitem  name = "u_ROM_CS_TA/u_SR_TA/shift_reg_15__N_117[8]"  />
+        <nitem  name = "u_ROM_CS_TA/u_SR_TA/shift_reg_15__N_117[7]"  />
+        <nitem  name = "u_ROM_CS_TA/u_SR_TA/shift_reg_15__N_117[6]"  />
+        <nitem  name = "u_ROM_CS_TA/u_SR_TA/shift_reg_15__N_117[5]"  />
+        <nitem  name = "u_ROM_CS_TA/u_SR_TA/shift_reg_15__N_117[4]"  />
+        <nitem  name = "u_ROM_CS_TA/u_SR_TA/shift_reg_15__N_117[3]"  />
+        <nitem  name = "u_ROM_CS_TA/u_SR_TA/shift_reg_15__N_117[2]"  />
+        <nitem  name = "u_ROM_CS_TA/u_SR_TA/shift_reg_15__N_117[1]"  />
+        <nitem  name = "u_ROM_CS_TA/u_SR_TA/shift_reg_15__N_117[0]"  />
         </nets>
     </instance>
 
@@ -4599,38 +4746,38 @@
         <nets>
         <nitem  name = "u_ROM_CS_TA/u_SR_TA/gnd"  />
         <nitem  name = "u_ROM_CS_TA/gnd"  />
-        <nitem  name = "u_ROM_CS_TA/u_SR_TA/shift_reg_15__N_113[15]"  />
-        <nitem  name = "u_ROM_CS_TA/u_SR_TA/shift_reg_15__N_113[14]"  />
-        <nitem  name = "u_ROM_CS_TA/u_SR_TA/shift_reg_15__N_113[13]"  />
-        <nitem  name = "u_ROM_CS_TA/u_SR_TA/shift_reg_15__N_113[12]"  />
-        <nitem  name = "u_ROM_CS_TA/u_SR_TA/shift_reg_15__N_113[11]"  />
-        <nitem  name = "u_ROM_CS_TA/u_SR_TA/shift_reg_15__N_113[10]"  />
-        <nitem  name = "u_ROM_CS_TA/u_SR_TA/shift_reg_15__N_113[9]"  />
-        <nitem  name = "u_ROM_CS_TA/u_SR_TA/shift_reg_15__N_113[8]"  />
-        <nitem  name = "u_ROM_CS_TA/u_SR_TA/shift_reg_15__N_113[7]"  />
-        <nitem  name = "u_ROM_CS_TA/u_SR_TA/shift_reg_15__N_113[6]"  />
-        <nitem  name = "u_ROM_CS_TA/u_SR_TA/shift_reg_15__N_113[5]"  />
-        <nitem  name = "u_ROM_CS_TA/u_SR_TA/shift_reg_15__N_113[4]"  />
-        <nitem  name = "u_ROM_CS_TA/u_SR_TA/shift_reg_15__N_113[3]"  />
-        <nitem  name = "u_ROM_CS_TA/u_SR_TA/shift_reg_15__N_113[2]"  />
-        <nitem  name = "u_ROM_CS_TA/u_SR_TA/shift_reg_15__N_113[1]"  />
-        <nitem  name = "u_ROM_CS_TA/u_SR_TA/shift_reg_15__N_113[0]"  />
-        <nitem  name = "u_ROM_CS_TA/u_SR_TA/shift_reg_15__N_97[15]"  />
-        <nitem  name = "u_ROM_CS_TA/u_SR_TA/shift_reg_15__N_97[14]"  />
-        <nitem  name = "u_ROM_CS_TA/u_SR_TA/shift_reg_15__N_97[13]"  />
-        <nitem  name = "u_ROM_CS_TA/u_SR_TA/shift_reg_15__N_97[12]"  />
-        <nitem  name = "u_ROM_CS_TA/u_SR_TA/shift_reg_15__N_97[11]"  />
-        <nitem  name = "u_ROM_CS_TA/u_SR_TA/shift_reg_15__N_97[10]"  />
-        <nitem  name = "u_ROM_CS_TA/u_SR_TA/shift_reg_15__N_97[9]"  />
-        <nitem  name = "u_ROM_CS_TA/u_SR_TA/shift_reg_15__N_97[8]"  />
-        <nitem  name = "u_ROM_CS_TA/u_SR_TA/shift_reg_15__N_97[7]"  />
-        <nitem  name = "u_ROM_CS_TA/u_SR_TA/shift_reg_15__N_97[6]"  />
-        <nitem  name = "u_ROM_CS_TA/u_SR_TA/shift_reg_15__N_97[5]"  />
-        <nitem  name = "u_ROM_CS_TA/u_SR_TA/shift_reg_15__N_97[4]"  />
-        <nitem  name = "u_ROM_CS_TA/u_SR_TA/shift_reg_15__N_97[3]"  />
-        <nitem  name = "u_ROM_CS_TA/u_SR_TA/shift_reg_15__N_97[2]"  />
-        <nitem  name = "u_ROM_CS_TA/u_SR_TA/shift_reg_15__N_97[1]"  />
-        <nitem  name = "u_ROM_CS_TA/u_SR_TA/shift_reg_15__N_97[0]"  />
+        <nitem  name = "u_ROM_CS_TA/u_SR_TA/shift_reg_15__N_117[15]"  />
+        <nitem  name = "u_ROM_CS_TA/u_SR_TA/shift_reg_15__N_117[14]"  />
+        <nitem  name = "u_ROM_CS_TA/u_SR_TA/shift_reg_15__N_117[13]"  />
+        <nitem  name = "u_ROM_CS_TA/u_SR_TA/shift_reg_15__N_117[12]"  />
+        <nitem  name = "u_ROM_CS_TA/u_SR_TA/shift_reg_15__N_117[11]"  />
+        <nitem  name = "u_ROM_CS_TA/u_SR_TA/shift_reg_15__N_117[10]"  />
+        <nitem  name = "u_ROM_CS_TA/u_SR_TA/shift_reg_15__N_117[9]"  />
+        <nitem  name = "u_ROM_CS_TA/u_SR_TA/shift_reg_15__N_117[8]"  />
+        <nitem  name = "u_ROM_CS_TA/u_SR_TA/shift_reg_15__N_117[7]"  />
+        <nitem  name = "u_ROM_CS_TA/u_SR_TA/shift_reg_15__N_117[6]"  />
+        <nitem  name = "u_ROM_CS_TA/u_SR_TA/shift_reg_15__N_117[5]"  />
+        <nitem  name = "u_ROM_CS_TA/u_SR_TA/shift_reg_15__N_117[4]"  />
+        <nitem  name = "u_ROM_CS_TA/u_SR_TA/shift_reg_15__N_117[3]"  />
+        <nitem  name = "u_ROM_CS_TA/u_SR_TA/shift_reg_15__N_117[2]"  />
+        <nitem  name = "u_ROM_CS_TA/u_SR_TA/shift_reg_15__N_117[1]"  />
+        <nitem  name = "u_ROM_CS_TA/u_SR_TA/shift_reg_15__N_117[0]"  />
+        <nitem  name = "u_ROM_CS_TA/u_SR_TA/shift_reg_15__N_101[15]"  />
+        <nitem  name = "u_ROM_CS_TA/u_SR_TA/shift_reg_15__N_101[14]"  />
+        <nitem  name = "u_ROM_CS_TA/u_SR_TA/shift_reg_15__N_101[13]"  />
+        <nitem  name = "u_ROM_CS_TA/u_SR_TA/shift_reg_15__N_101[12]"  />
+        <nitem  name = "u_ROM_CS_TA/u_SR_TA/shift_reg_15__N_101[11]"  />
+        <nitem  name = "u_ROM_CS_TA/u_SR_TA/shift_reg_15__N_101[10]"  />
+        <nitem  name = "u_ROM_CS_TA/u_SR_TA/shift_reg_15__N_101[9]"  />
+        <nitem  name = "u_ROM_CS_TA/u_SR_TA/shift_reg_15__N_101[8]"  />
+        <nitem  name = "u_ROM_CS_TA/u_SR_TA/shift_reg_15__N_101[7]"  />
+        <nitem  name = "u_ROM_CS_TA/u_SR_TA/shift_reg_15__N_101[6]"  />
+        <nitem  name = "u_ROM_CS_TA/u_SR_TA/shift_reg_15__N_101[5]"  />
+        <nitem  name = "u_ROM_CS_TA/u_SR_TA/shift_reg_15__N_101[4]"  />
+        <nitem  name = "u_ROM_CS_TA/u_SR_TA/shift_reg_15__N_101[3]"  />
+        <nitem  name = "u_ROM_CS_TA/u_SR_TA/shift_reg_15__N_101[2]"  />
+        <nitem  name = "u_ROM_CS_TA/u_SR_TA/shift_reg_15__N_101[1]"  />
+        <nitem  name = "u_ROM_CS_TA/u_SR_TA/shift_reg_15__N_101[0]"  />
         </nets>
     </instance>
 
@@ -4646,8 +4793,8 @@
         <nets>
         <nitem  name = "u_ROM_CS_TA/u_SR_TA/gnd"  />
         <nitem  name = "u_ROM_CS_TA/u_SR_TA/load_half"  />
-        <nitem  name = "u_ROM_CS_TA/u_SR_TA/Clock_N_131"  />
-        <nitem  name = "u_ROM_CS_TA/u_SR_TA/load_half_N_129"  />
+        <nitem  name = "u_ROM_CS_TA/u_SR_TA/Clock_N_135"  />
+        <nitem  name = "u_ROM_CS_TA/u_SR_TA/load_half_N_133"  />
         </nets>
     </instance>
 
@@ -4663,22 +4810,25 @@
     <instance  name = "u_ZenPLL"  />
     <instance  name = "u_decode"  />
     <!--
-        REG instances in netlist: 30
+        REG instances in netlist: 33
     -->
 
     <regs>
-        <reg  name = "u_RAM_CS_TA/loadTA_16"  />
-        <reg  name = "u_RAM_CS_TA/int_RAM_CS_N_17"  />
-        <reg  name = "u_RAM_CS_TA/loadCS_15"  />
-        <reg  name = "u_RAM_Line_CS_TA/loadCS_41"  />
-        <reg  name = "u_RAM_Line_CS_TA/loadTA_42"  />
-        <reg  name = "u_RAM_Line_CS_TA/int_RAM_LINE_CS_N_43"  />
-        <reg  name = "u_RAM_Line_CS_TA/int_CLA_N_44"  />
+        <reg  name = "u_RAM_CS_TA/loadTA_19"  />
+        <reg  name = "u_RAM_CS_TA/int_RAM_CS_N_20"  />
+        <reg  name = "u_RAM_CS_TA/sampledRW_21"  />
+        <reg  name = "u_RAM_CS_TA/loadCS_18"  />
+        <reg  name = "u_RAM_Line_CS_TA/loadCS_44"  />
+        <reg  name = "u_RAM_Line_CS_TA/loadTA_45"  />
+        <reg  name = "u_RAM_Line_CS_TA/int_RAM_LINE_CS_N_46"  />
+        <reg  name = "u_RAM_Line_CS_TA/int_CLA_N_47"  />
+        <reg  name = "u_RAM_Line_CS_TA/sampledRW_48"  />
         <reg  name = "u_RAM_Line_CS_TA/state"  />
-        <reg  name = "u_ROM_CS_TA/loadCS_27"  />
-        <reg  name = "u_ROM_CS_TA/loadTA_28"  />
-        <reg  name = "u_ROM_CS_TA/int_ROM_CS_N_29"  />
-        <reg  name = "u_ROM_CS_TA/state_26"  />
+        <reg  name = "u_ROM_CS_TA/loadCS_30"  />
+        <reg  name = "u_ROM_CS_TA/loadTA_31"  />
+        <reg  name = "u_ROM_CS_TA/int_ROM_CS_N_32"  />
+        <reg  name = "u_ROM_CS_TA/sampledRW_33"  />
+        <reg  name = "u_ROM_CS_TA/state_29"  />
         <reg  name = "u_RAM_CS_TA/u_SR_RAMS_CS/load_registered_14"  />
         <reg  name = "u_RAM_CS_TA/u_SR_RAMS_CS/shift_reg"  />
         <reg  name = "u_RAM_CS_TA/u_SR_RAMS_CS/load_half_13"  />

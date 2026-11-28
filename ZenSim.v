@@ -70,7 +70,7 @@ module mainLogic_tb;
         repeat (40) begin
 			// Address outside ROM region
 			A = 9'b000000000;
-			
+			#1000;
 			/*********************************** ROM READ ************************************/
 			RW_IN = 1'b1;					// C1
 			// Address outside ROM region
@@ -78,7 +78,7 @@ module mainLogic_tb;
 			#12.3;
 			TS_N = 1'b0;					// First assert TS
 			#1.2;
-			// Address inside ROM region:	// Assert SRAM address
+			// Address inside ROM region:	// Assert ROM address
 			// A[31:23] = 000010000
 			A = 9'b000100000;
 			RW_IN = 1'b1;
@@ -97,7 +97,7 @@ module mainLogic_tb;
 			#12.3;
 			TS_N = 1'b0;					// First assert TS
 			#1.2;
-			// Address inside ROM region:	// Assert SRAM address
+			// Address inside ROM region:	// Assert ROM address
 			// A[31:23] = 000010000
 			A = 9'b000100000;
 			RW_IN = 1'b0;

@@ -12,6 +12,7 @@ module ZenRAM_Line_CS_TA (
 	reg int_RAM_LINE_CS_N=1'b1;
 	reg int_CLA_N /* synthesis syn_preserve=1 syn_keep=1 */ = 1'b1;
 	assign CLA_N = int_CLA_N;
+	reg sampledRW = 1'b1;
 	wire RAM_LINE_CS_END;
 	wire RAM_LINE_TA_END;
 	
@@ -27,7 +28,7 @@ module ZenRAM_Line_CS_TA (
 		.Reset(0),
 		.ClockEn(1),
 		.Load(loadCS),       // High = Load Parallel Data, Low = Shift Out
-		.ParallelIn(16'b0100010001000111&(RW?16'b0000000000000011:16'b1111111111111111)), // The 16-bit word you want to serialize
+		.ParallelIn(16'b0100010001000111&(sampledRW?16'b0000000000000011:16'b1111111111111111)), // The 16-bit word you want to serialize
 		.ShiftInValue(1'b0),
 		.SerialOut(RAM_LINE_CS_END)
 	);
@@ -52,6 +53,7 @@ module ZenRAM_Line_CS_TA (
 				loadTA <=0;
 				int_RAM_LINE_CS_N <=1'b0;	// Assert CS as soon as possible
 				int_CLA_N <= 1'b0;
+				sampledRW <= RW;
 			end
 			else begin
 				if (state) begin
