@@ -14,7 +14,7 @@ Copyright (c) 1995 AT&T Corp.   All rights reserved.
 Copyright (c) 1995-2001 Lucent Technologies Inc.  All rights reserved.
 Copyright (c) 2001 Agere Systems   All rights reserved.
 Copyright (c) 2002-2024 Lattice Semiconductor Corporation,  All rights reserved.
-Sat Nov 28 20:37:11 2026
+Sun Nov 29 14:13:41 2026
 
 
 Command Line:  synthesis -f Zen68060Firmware_impl1_lattice.synproj -gui -msgset C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/promote.xml 
@@ -82,6 +82,7 @@ Verilog design file = C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/ZenRAM_CS_T
 Verilog design file = C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/ZenROM_CS_TA.v
 Verilog design file = C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/ZenRAM_Line_CS_TA.v
 Verilog design file = C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/efb.v
+Verilog design file = C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/ZenTimingSequencer.v
 NGD file = Zen68060Firmware_impl1.ngd
 -sdc option: SDC file input not used.
 -lpf option: Output file option is ON.
@@ -100,33 +101,15 @@ Analyzing Verilog file c:/lscc/diamond/3.14/bin/nt64/zen68060firmware/zenram_cs_
 Analyzing Verilog file c:/lscc/diamond/3.14/bin/nt64/zen68060firmware/zenrom_cs_ta.v. VERI-1482
 Analyzing Verilog file c:/lscc/diamond/3.14/bin/nt64/zen68060firmware/zenram_line_cs_ta.v. VERI-1482
 Analyzing Verilog file c:/lscc/diamond/3.14/bin/nt64/zen68060firmware/efb.v. VERI-1482
+Analyzing Verilog file c:/lscc/diamond/3.14/bin/nt64/zen68060firmware/zentimingsequencer.v. VERI-1482
 Analyzing Verilog file C:/lscc/diamond/3.14/ispfpga/userware/NT/SYNTHESIS_HEADERS/machxo2.v. VERI-1482
 Top module name (Verilog): ZenMainLogic
 INFO - synthesis: c:/lscc/diamond/3.14/bin/nt64/zen68060firmware/zen68060machmainlogic.v(1): compiling module ZenMainLogic. VERI-1018
 INFO - synthesis: c:/lscc/diamond/3.14/bin/nt64/zen68060firmware/zenpll.v(8): compiling module ZenPLL. VERI-1018
 INFO - synthesis: C:/lscc/diamond/3.14/ispfpga/userware/NT/SYNTHESIS_HEADERS/machxo2.v(1124): compiling module VLO. VERI-1018
-INFO - synthesis: C:/lscc/diamond/3.14/ispfpga/userware/NT/SYNTHESIS_HEADERS/machxo2.v(1730): compiling module EHXPLLJ(CLKOP_DIV=12,CLKOS_DIV=12,CLKOS2_DIV=3,CLKOS3_DIV=3,CLKOP_CPHASE=11,CLKOS_CPHASE=20,CLKOS2_CPHASE=4,CLKOS3_CPHASE=3,CLKOS2_FPHASE=5,CLKOS3_FPHASE=1,CLKOS_TRIM_DELAY=4,PLLRST_ENA="ENABLED"). VERI-1018
+INFO - synthesis: C:/lscc/diamond/3.14/ispfpga/userware/NT/SYNTHESIS_HEADERS/machxo2.v(1730): compiling module EHXPLLJ(CLKOP_DIV=12,CLKOS_DIV=12,CLKOS2_DIV=3,CLKOS3_DIV=2,CLKOP_CPHASE=11,CLKOS_CPHASE=20,CLKOS2_CPHASE=3,CLKOS3_CPHASE=2,CLKOS2_FPHASE=7,CLKOS3_FPHASE=4,CLKOS_TRIM_DELAY=4,PLLRST_ENA="ENABLED"). VERI-1018
 INFO - synthesis: c:/lscc/diamond/3.14/bin/nt64/zen68060firmware/zenaddressdecode.v(1): compiling module ZenAddressDecode. VERI-1018
-INFO - synthesis: c:/lscc/diamond/3.14/bin/nt64/zen68060firmware/zenram_cs_ta.v(1): compiling module ZenRAM_CS_TA. VERI-1018
-INFO - synthesis: c:/lscc/diamond/3.14/bin/nt64/zen68060firmware/zenshiftregister.v(65): compiling module PISO_Short_ShiftReg. VERI-1018
-WARNING - synthesis: c:/lscc/diamond/3.14/bin/nt64/zen68060firmware/zenshiftregister.v(121): index 14 is out of range [7:0] for shift_reg. VERI-1216
-WARNING - synthesis: c:/lscc/diamond/3.14/bin/nt64/zen68060firmware/zenshiftregister.v(121): expression size 16 truncated to fit in target size 8. VERI-1209
-WARNING - synthesis: c:/lscc/diamond/3.14/bin/nt64/zen68060firmware/zenram_cs_ta.v(24): actual bit length 32 differs from formal bit length 1 for port Reset. VERI-1330
-WARNING - synthesis: c:/lscc/diamond/3.14/bin/nt64/zen68060firmware/zenram_cs_ta.v(25): actual bit length 32 differs from formal bit length 1 for port ClockEn. VERI-1330
-WARNING - synthesis: c:/lscc/diamond/3.14/bin/nt64/zen68060firmware/zenram_cs_ta.v(33): actual bit length 32 differs from formal bit length 1 for port Reset. VERI-1330
-WARNING - synthesis: c:/lscc/diamond/3.14/bin/nt64/zen68060firmware/zenram_cs_ta.v(34): actual bit length 32 differs from formal bit length 1 for port ClockEn. VERI-1330
-INFO - synthesis: c:/lscc/diamond/3.14/bin/nt64/zen68060firmware/zenram_line_cs_ta.v(1): compiling module ZenRAM_Line_CS_TA. VERI-1018
-INFO - synthesis: c:/lscc/diamond/3.14/bin/nt64/zen68060firmware/zenshiftregister.v(1): compiling module PISO_Long_ShiftReg. VERI-1018
-WARNING - synthesis: c:/lscc/diamond/3.14/bin/nt64/zen68060firmware/zenram_line_cs_ta.v(28): actual bit length 32 differs from formal bit length 1 for port Reset. VERI-1330
-WARNING - synthesis: c:/lscc/diamond/3.14/bin/nt64/zen68060firmware/zenram_line_cs_ta.v(29): actual bit length 32 differs from formal bit length 1 for port ClockEn. VERI-1330
-WARNING - synthesis: c:/lscc/diamond/3.14/bin/nt64/zen68060firmware/zenram_line_cs_ta.v(37): actual bit length 32 differs from formal bit length 1 for port Reset. VERI-1330
-WARNING - synthesis: c:/lscc/diamond/3.14/bin/nt64/zen68060firmware/zenram_line_cs_ta.v(38): actual bit length 32 differs from formal bit length 1 for port ClockEn. VERI-1330
-WARNING - synthesis: c:/lscc/diamond/3.14/bin/nt64/zen68060firmware/zenram_line_cs_ta.v(73): expression size 32 truncated to fit in target size 3. VERI-1209
-INFO - synthesis: c:/lscc/diamond/3.14/bin/nt64/zen68060firmware/zenrom_cs_ta.v(1): compiling module ZenROM_CS_TA. VERI-1018
-WARNING - synthesis: c:/lscc/diamond/3.14/bin/nt64/zen68060firmware/zenrom_cs_ta.v(24): actual bit length 32 differs from formal bit length 1 for port Reset. VERI-1330
-WARNING - synthesis: c:/lscc/diamond/3.14/bin/nt64/zen68060firmware/zenrom_cs_ta.v(25): actual bit length 32 differs from formal bit length 1 for port ClockEn. VERI-1330
-WARNING - synthesis: c:/lscc/diamond/3.14/bin/nt64/zen68060firmware/zenrom_cs_ta.v(33): actual bit length 32 differs from formal bit length 1 for port Reset. VERI-1330
-WARNING - synthesis: c:/lscc/diamond/3.14/bin/nt64/zen68060firmware/zenrom_cs_ta.v(34): actual bit length 32 differs from formal bit length 1 for port ClockEn. VERI-1330
+INFO - synthesis: c:/lscc/diamond/3.14/bin/nt64/zen68060firmware/zentimingsequencer.v(1): compiling module ZenTimingSequencer. VERI-1018
 Loading NGL library 'C:/lscc/diamond/3.14/ispfpga/xo2c00a/data/xo2alib.ngl'...
 Loading NGL library 'C:/lscc/diamond/3.14/ispfpga/xo2c00/data/xo2clib.ngl'...
 Loading NGL library 'C:/lscc/diamond/3.14/ispfpga/mg5g00/data/mg5glib.ngl'...
@@ -134,74 +117,38 @@ Loading NGL library 'C:/lscc/diamond/3.14/ispfpga/or5g00/data/orc5glib.ngl'...
 Loading device for application map from file 'xo2c7000.nph' in environment: C:/lscc/diamond/3.14/ispfpga.
 Package Status:                     Final          Version 1.39.
 Top-level module name = ZenMainLogic.
-WARNING - synthesis: Initial value found on net loadCS_keep will be ignored due to unrecognized driver type
-WARNING - synthesis: Initial value found on net loadTA_keep will be ignored due to unrecognized driver type
-WARNING - synthesis: Initial value found on net loadCS_keep will be ignored due to unrecognized driver type
-WARNING - synthesis: Initial value found on net loadTA_keep will be ignored due to unrecognized driver type
-WARNING - synthesis: Initial value found on net int_CLA_N_keep will be ignored due to unrecognized driver type
-WARNING - synthesis: Initial value found on net loadCS_keep will be ignored due to unrecognized driver type
-WARNING - synthesis: Initial value found on net loadTA_keep will be ignored due to unrecognized driver type
-Skip shifter inference for instance \u_RAM_CS_TA/u_SR_RAMS_CS/shift_reg, since syn_srlstyle attribute = registers
-
-Skip shifter inference for instance \u_RAM_CS_TA/u_SR_TA/shift_reg, since syn_srlstyle attribute = registers
-
-Skip shifter inference for instance \u_RAM_Line_CS_TA/u_SR_LINE_RAMS_CS/shift_reg, since syn_srlstyle attribute = registers
-
-Skip shifter inference for instance \u_RAM_Line_CS_TA/u_SR_LINE_TA/shift_reg, since syn_srlstyle attribute = registers
-
-Skip shifter inference for instance \u_ROM_CS_TA/u_SR_ROMS_CS/shift_reg, since syn_srlstyle attribute = registers
-
-Skip shifter inference for instance \u_ROM_CS_TA/u_SR_TA/shift_reg, since syn_srlstyle attribute = registers
+WARNING - synthesis: I/O Port RW_IN 's net has no driver and is unused.
+WARNING - synthesis: I/O Port SIZ0 's net has no driver and is unused.
+WARNING - synthesis: I/O Port SIZ1 's net has no driver and is unused.
+WARNING - synthesis: I/O Port RW_OUT 's net has no driver and is unused.
+WARNING - synthesis: I/O Port CLA_N 's net has no driver and is unused.
+WARNING - synthesis: I/O Port ROM_CS_N 's net has no driver and is unused.
+WARNING - synthesis: I/O Port ROM_OE_N 's net has no driver and is unused.
+WARNING - synthesis: I/O Port ROM_BUFFER_OE_N 's net has no driver and is unused.
+######## Missing driver on net CLA_N. Patching with GND.
+######## Missing driver on net ROM_CS_N. Patching with GND.
+######## Missing driver on net ROM_OE_N. Patching with GND.
+######## Missing driver on net ROM_BUFFER_OE_N. Patching with GND.
 
 
 
-
-WARNING - synthesis: Bit 0 of Register \u_ROM_CS_TA/u_SR_ROMS_CS/shift_reg is stuck at One
-WARNING - synthesis: Bit 1 of Register \u_ROM_CS_TA/u_SR_ROMS_CS/shift_reg is stuck at One
-WARNING - synthesis: Bit 0 of Register \u_ROM_CS_TA/u_SR_TA/shift_reg is stuck at One
-WARNING - synthesis: Bit 1 of Register \u_ROM_CS_TA/u_SR_TA/shift_reg is stuck at One
-WARNING - synthesis: Bit 2 of Register \u_ROM_CS_TA/u_SR_ROMS_CS/shift_reg is stuck at One
-WARNING - synthesis: Bit 2 of Register \u_ROM_CS_TA/u_SR_TA/shift_reg is stuck at One
-WARNING - synthesis: Bit 3 of Register \u_ROM_CS_TA/u_SR_ROMS_CS/shift_reg is stuck at One
-WARNING - synthesis: Bit 3 of Register \u_ROM_CS_TA/u_SR_TA/shift_reg is stuck at One
-WARNING - synthesis: Bit 4 of Register \u_ROM_CS_TA/u_SR_ROMS_CS/shift_reg is stuck at One
-WARNING - synthesis: Bit 4 of Register \u_ROM_CS_TA/u_SR_TA/shift_reg is stuck at One
-WARNING - synthesis: Bit 5 of Register \u_ROM_CS_TA/u_SR_ROMS_CS/shift_reg is stuck at One
-WARNING - synthesis: Bit 5 of Register \u_ROM_CS_TA/u_SR_TA/shift_reg is stuck at One
-Skip shifter inference since syn_srlstyle attribute = registers for instance \u_RAM_CS_TA/u_SR_RAMS_CS/shift_reg
-
-Skip shifter inference since syn_srlstyle attribute = registers for instance \u_RAM_CS_TA/u_SR_TA/shift_reg
-
-Skip shifter inference since syn_srlstyle attribute = registers for instance \u_RAM_Line_CS_TA/u_SR_LINE_RAMS_CS/shift_reg
-
-Skip shifter inference since syn_srlstyle attribute = registers for instance \u_RAM_Line_CS_TA/u_SR_LINE_TA/shift_reg
-
-Skip shifter inference since syn_srlstyle attribute = registers for instance \u_ROM_CS_TA/u_SR_ROMS_CS/shift_reg
-
-Skip shifter inference since syn_srlstyle attribute = registers for instance \u_ROM_CS_TA/u_SR_TA/shift_reg
-
+WARNING - synthesis: I/O Port RW_IN 's net has no driver and is unused.
+WARNING - synthesis: I/O Port SIZ0 's net has no driver and is unused.
+WARNING - synthesis: I/O Port SIZ1 's net has no driver and is unused.
+WARNING - synthesis: I/O Port RW_OUT 's net has no driver and is unused.
+WARNING - synthesis: c:/lscc/diamond/3.14/bin/nt64/zen68060firmware/zentimingsequencer.v(73): Register \u_RAM_TIMING/cs_i0 is stuck at One. VDB-5014
 GSR will not be inferred because no asynchronous signal was found in the netlist.
-WARNING - synthesis: Initial value found on instance \u_RAM_Line_CS_TA/int_RAM_LINE_CS_N_46 will be ignored.
-WARNING - synthesis: Initial value found on instance \u_ROM_CS_TA/u_SR_ROMS_CS/shift_reg_i1 will be ignored.
-WARNING - synthesis: Initial value found on instance \u_ROM_CS_TA/u_SR_TA/shift_reg_i10 will be ignored.
-WARNING - synthesis: Initial value found on instance \u_ROM_CS_TA/u_SR_TA/shift_reg_i9 will be ignored.
-WARNING - synthesis: Initial value found on instance \u_ROM_CS_TA/u_SR_TA/shift_reg_i8 will be ignored.
-WARNING - synthesis: Initial value found on instance \u_ROM_CS_TA/u_SR_TA/shift_reg_i7 will be ignored.
-WARNING - synthesis: Initial value found on instance \u_ROM_CS_TA/u_SR_TA/shift_reg_i6 will be ignored.
-WARNING - synthesis: Initial value found on instance \u_ROM_CS_TA/u_SR_TA/shift_reg_i5 will be ignored.
-WARNING - synthesis: Initial value found on instance \u_ROM_CS_TA/u_SR_TA/shift_reg_i4 will be ignored.
-WARNING - synthesis: Initial value found on instance \u_RAM_Line_CS_TA/u_SR_LINE_TA/shift_reg_i2 will be ignored.
-WARNING - synthesis: Initial value found on instance \u_RAM_Line_CS_TA/u_SR_LINE_TA/shift_reg_i1 will be ignored.
-WARNING - synthesis: Initial value found on instance \u_RAM_Line_CS_TA/u_SR_LINE_RAMS_CS/shift_reg_i1 will be ignored.
-WARNING - synthesis: Initial value found on instance \u_RAM_CS_TA/u_SR_TA/shift_reg_i4 will be ignored.
-WARNING - synthesis: Initial value found on instance \u_RAM_CS_TA/u_SR_TA/shift_reg_i3 will be ignored.
-WARNING - synthesis: Initial value found on instance \u_RAM_CS_TA/u_SR_TA/shift_reg_i2 will be ignored.
-WARNING - synthesis: Initial value found on instance \u_RAM_CS_TA/u_SR_TA/shift_reg_i1 will be ignored.
-WARNING - synthesis: Initial value found on instance \u_RAM_CS_TA/u_SR_RAMS_CS/shift_reg_i5 will be ignored.
-WARNING - synthesis: Initial value found on instance \u_RAM_CS_TA/u_SR_RAMS_CS/shift_reg_i4 will be ignored.
-WARNING - synthesis: Initial value found on instance \u_RAM_CS_TA/u_SR_RAMS_CS/shift_reg_i3 will be ignored.
-WARNING - synthesis: Initial value found on instance \u_RAM_CS_TA/u_SR_RAMS_CS/shift_reg_i2 will be ignored.
-WARNING - synthesis: Initial value found on instance \u_RAM_CS_TA/u_SR_RAMS_CS/shift_reg_i1 will be ignored.
+WARNING - synthesis: Initial value found on instance \u_RAM_TIMING/remaining_i1 will be ignored.
+WARNING - synthesis: Initial value found on instance \u_RAM_TIMING/remaining_i3 will be ignored.
+WARNING - synthesis: Initial value found on instance \u_RAM_TIMING/cs_i8 will be ignored.
+WARNING - synthesis: Initial value found on instance \u_RAM_TIMING/cs_i9 will be ignored.
+WARNING - synthesis: Initial value found on instance \u_RAM_TIMING/oe_i7 will be ignored.
+WARNING - synthesis: Initial value found on instance \u_RAM_TIMING/oe_i8 will be ignored.
+WARNING - synthesis: Initial value found on instance \u_RAM_TIMING/oe_i9 will be ignored.
+WARNING - synthesis: Initial value found on instance \u_RAM_TIMING/ta_i6 will be ignored.
+WARNING - synthesis: Initial value found on instance \u_RAM_TIMING/ta_i7 will be ignored.
+WARNING - synthesis: Initial value found on instance \u_RAM_TIMING/ta_i8 will be ignored.
+WARNING - synthesis: Initial value found on instance \u_RAM_TIMING/ta_i9 will be ignored.
 Applying 200.000000 MHz constraint to all clocks
 
 WARNING - synthesis: No user .sdc file.
@@ -210,23 +157,27 @@ Loading NGL library 'C:/lscc/diamond/3.14/ispfpga/xo2c00a/data/xo2alib.ngl'...
 Loading NGL library 'C:/lscc/diamond/3.14/ispfpga/xo2c00/data/xo2clib.ngl'...
 Loading NGL library 'C:/lscc/diamond/3.14/ispfpga/mg5g00/data/mg5glib.ngl'...
 Loading NGL library 'C:/lscc/diamond/3.14/ispfpga/or5g00/data/orc5glib.ngl'...
+WARNING - synthesis: Port 'CLKOS2' has no signal connected to it. Property 'FREQUENCY_PIN_CLKOS2' is ignored for instance 'PLLInst_0'.
+WARNING - synthesis: logical net 'SIZ0' has no load.
+WARNING - synthesis: input pad net 'SIZ0' has no legal load.
+WARNING - synthesis: logical net 'SIZ1' has no load.
+WARNING - synthesis: input pad net 'SIZ1' has no legal load.
+WARNING - synthesis: DRC complete with 4 warnings.
 All blocks are expanded and NGD expansion is successful.
 Writing NGD file Zen68060Firmware_impl1.ngd.
 
 ################### Begin Area Report (ZenMainLogic)######################
-Number of register bits => 96 of 7209 (1 % )
+Number of register bits => 18 of 7209 (0 % )
 EHXPLLJ => 1
-FD1P3AX => 3
-FD1P3AY => 3
-FD1P3IX => 1
-FD1S3AX => 18
-FD1S3AY => 14
-FD1S3IX => 36
-FD1S3JX => 21
+FD1P3AX => 2
+FD1P3IX => 9
+FD1P3JX => 2
+FD1S3AX => 1
+FD1S3IX => 1
+FD1S3JX => 3
 GSR => 1
-IB => 15
-INV => 2
-LUT4 => 44
+IB => 13
+LUT4 => 24
 OB => 9
 ################### End Area Report ##################
 
@@ -236,30 +187,26 @@ TSALL => 1
 
 ################### Begin Clock Report ######################
 Clock Nets
-Number of Clocks: 4
-  Net : u_ZenPLL/HI_FREQ_TIMING_CLK, loads : 53
-  Net : u_ZenPLL/HI_FREQ_ROM_TIMING_CLK, loads : 23
-  Net : CLK_c, loads : 14
-  Net : u_ZenPLL/EARLY_CLK, loads : 3
+Number of Clocks: 3
+  Net : u_ZenPLL/HI_FREQ_TIMING_CLK, loads : 17
+  Net : u_ZenPLL/EARLY_CLK, loads : 1
+  Net : CLK_c, loads : 1
 Clock Enable Nets
-Number of Clock Enables: 5
-Top 5 highest fanout Clock Enables:
-  Net : u_RAM_Line_CS_TA/CLK_c_enable_3, loads : 1
-  Net : CLK_c_enable_6, loads : 1
-  Net : EARLY_CLK_enable_1, loads : 1
-  Net : CLK_c_enable_2, loads : 1
+Number of Clock Enables: 1
+Top 1 highest fanout Clock Enables:
+  Net : u_RAM_TIMING/HI_FREQ_TIMING_CLK_enable_13, loads : 13
 Highest fanout non-clock nets
 Top 10 highest fanout non-clock nets:
-  Net : u_RAM_Line_CS_TA/u_SR_LINE_TA/shift_reg_15_N_117_0, loads : 16
-  Net : u_RAM_Line_CS_TA/u_SR_LINE_RAMS_CS/shift_reg_15_N_117_0, loads : 16
-  Net : TS_N_c, loads : 15
-  Net : u_ROM_CS_TA/u_SR_TA/load_registered, loads : 10
-  Net : u_ROM_CS_TA/u_SR_ROMS_CS/load_registered, loads : 9
-  Net : u_RAM_CS_TA/u_SR_TA/shift_reg_7_N_43_0, loads : 8
-  Net : u_RAM_CS_TA/u_SR_RAMS_CS/shift_reg_7_N_43_0, loads : 8
-  Net : RW_OUT_c_c, loads : 7
-  Net : u_RAM_Line_CS_TA/state_0, loads : 7
-  Net : u_RAM_Line_CS_TA/state_1, loads : 7
+  Net : u_RAM_TIMING/HI_FREQ_TIMING_CLK_enable_13, loads : 13
+  Net : u_RAM_TIMING/n538, loads : 12
+  Net : u_RAM_TIMING/n347, loads : 11
+  Net : u_RAM_TIMING/oe_8_N_66_6, loads : 8
+  Net : startRAM, loads : 6
+  Net : u_RAM_TIMING/remaining_0, loads : 4
+  Net : u_RAM_TIMING/remaining_2, loads : 3
+  Net : u_RAM_TIMING/remaining_1, loads : 3
+  Net : u_RAM_TIMING/oe_6, loads : 2
+  Net : u_RAM_TIMING/remaining_3, loads : 2
 ################### End Clock Report ##################
 
 <A name="lse_trs"></A><B><U><big>Timing Report Summary</big></U></B>
@@ -269,27 +216,21 @@ Constraint                              |   Constraint|       Actual|Levels
 --------------------------------------------------------------------------------
                                         |             |             |
 create_clock -period 5.000000 -name     |             |             |
-clk3 [get_nets HI_FREQ_ROM_TIMING_CLK]  |  200.000 MHz|  366.569 MHz|     2  
+clk1 [get_nets EARLY_CLK]               |            -|            -|     0  
                                         |             |             |
 create_clock -period 5.000000 -name     |             |             |
-clk2 [get_nets EARLY_CLK]               |            -|            -|     0  
-                                        |             |             |
-create_clock -period 5.000000 -name     |             |             |
-clk1 [get_nets CLK_c]                   |  200.000 MHz|  194.175 MHz|     4 *
-                                        |             |             |
-create_clock -period 5.000000 -name     |             |             |
-clk0 [get_nets HI_FREQ_TIMING_CLK]      |  200.000 MHz|  347.947 MHz|     2  
+clk0 [get_nets HI_FREQ_TIMING_CLK]      |  200.000 MHz|  243.368 MHz|     3  
                                         |             |             |
 --------------------------------------------------------------------------------
 
 
-1 constraints not met.
+All constraints were met.
 
 
-Peak Memory Usage: 62.855  MB
+Peak Memory Usage: 61.465  MB
 
 --------------------------------------------------------------
-Elapsed CPU time for LSE flow : 0.547  secs
+Elapsed CPU time for LSE flow : 0.453  secs
 --------------------------------------------------------------
 
 

@@ -39,26 +39,20 @@ module ZenRAM_CS_TA (
 	);
 
 
-	always @(posedge CLK )
+	always @(posedge CLKOS )
 	begin
 		if (ENABLE)
 		begin
 			if (!TS_N)
 			begin
-				loadCS <=0; // Allow SR to run
-				loadTA <=0;
+				
 				int_RAM_CS_N <=1'b0;
-				sampledRW <= RW;
 			end
 			else begin
-				loadCS<=1;
-				loadTA<=1;
 				int_RAM_CS_N <=1'b1;
 			end
 		end
 		else begin	// Not in ROM address space
-			loadCS <=1;	// Reset SR
-			loadTA <=1;
 			int_RAM_CS_N <=1'b1;	
 		end
 	end

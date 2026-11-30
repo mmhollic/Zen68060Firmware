@@ -17,346 +17,193 @@
 # Loading project ZenSim
 # ** Warning: (vdel-134) Unable to remove locked optimized design "_opt".  Locker is hollo@DESKTOP-LK95KVP.
 # Questa Lattice OEM Edition-64 vlog 2024.2 Compiler 2024.05 May 20 2024
-# Start time: 20:39:09 on Nov 28,2026
+# Start time: 14:14:39 on Nov 29,2026
 # vlog -reportprogress 300 "+incdir+C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/impl1" -work work C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/impl1/Zen68060Firmware_impl1_vo.vo 
 # -- Compiling module ZenMainLogic
-# -- Compiling module SLICE_0
+# -- Compiling module u_RAM_TIMING_SLICE_0
 # -- Compiling module lut4
 # -- Compiling module gnd
-# -- Compiling module lut40001
 # -- Compiling module vmuxregsre
 # -- Compiling module vcc
-# -- Compiling module u_RAM_CS_TA_u_SR_TA_SLICE_3
-# -- Compiling module vmuxregsre0002
-# -- Compiling module SLICE_6
+# -- Compiling module u_RAM_TIMING_SLICE_1
+# -- Compiling module lut40001
+# -- Compiling module u_RAM_TIMING_SLICE_2
+# -- Compiling module lut40002
+# -- Compiling module SLICE_3
 # -- Compiling module lut40003
 # -- Compiling module lut40004
-# -- Compiling module vmuxregsre0005
-# -- Compiling module SLICE_7
-# -- Compiling module lut40006
-# -- Compiling module u_ROM_CS_TA_SLICE_8
+# -- Compiling module u_RAM_TIMING_SLICE_4
+# -- Compiling module lut40005
+# -- Compiling module vmuxregsre0006
+# -- Compiling module u_RAM_TIMING_SLICE_5
 # -- Compiling module lut40007
-# -- Compiling module u_RAM_CS_TA_u_SR_RAMS_CS_SLICE_16
+# -- Compiling module u_RAM_TIMING_SLICE_6
 # -- Compiling module lut40008
-# -- Compiling module u_RAM_Line_CS_TA_SLICE_25
+# -- Compiling module u_RAM_TIMING_SLICE_7
+# -- Compiling module u_RAM_TIMING_SLICE_8
 # -- Compiling module lut40009
 # -- Compiling module lut40010
-# -- Compiling module SLICE_26
-# -- Compiling module lut40011
+# -- Compiling module vmuxregsre0011
+# -- Compiling module u_RAM_TIMING_SLICE_9
 # -- Compiling module lut40012
-# -- Compiling module u_RAM_Line_CS_TA_SLICE_27
-# -- Compiling module u_RAM_Line_CS_TA_SLICE_28
+# -- Compiling module SLICE_10
 # -- Compiling module lut40013
 # -- Compiling module lut40014
-# -- Compiling module u_RAM_Line_CS_TA_SLICE_29
+# -- Compiling module u_RAM_TIMING_SLICE_11
 # -- Compiling module lut40015
 # -- Compiling module lut40016
-# -- Compiling module SLICE_33
+# -- Compiling module u_RAM_TIMING_SLICE_12
 # -- Compiling module lut40017
-# -- Compiling module u_RAM_Line_CS_TA_u_SR_LINE_RAMS_CS_SLICE_34
-# -- Compiling module u_RAM_Line_CS_TA_u_SR_LINE_RAMS_CS_SLICE_35
-# -- Compiling module u_RAM_Line_CS_TA_u_SR_LINE_RAMS_CS_SLICE_36
 # -- Compiling module lut40018
-# -- Compiling module u_RAM_Line_CS_TA_u_SR_LINE_RAMS_CS_SLICE_38
-# -- Compiling module SLICE_39
+# -- Compiling module u_RAM_TIMING_SLICE_13
 # -- Compiling module lut40019
-# -- Compiling module u_RAM_Line_CS_TA_u_SR_LINE_RAMS_CS_SLICE_40
-# -- Compiling module vmuxregsre0020
-# -- Compiling module u_RAM_Line_CS_TA_u_SR_LINE_RAMS_CS_SLICE_41
-# -- Compiling module SLICE_42
+# -- Compiling module u_RAM_TIMING_SLICE_14
+# -- Compiling module lut40020
 # -- Compiling module lut40021
-# -- Compiling module u_RAM_Line_CS_TA_SLICE_44
-# -- Compiling module inverter
-# -- Compiling module u_RAM_Line_CS_TA_u_SR_LINE_TA_SLICE_50
-# -- Compiling module u_RAM_Line_CS_TA_SLICE_53
-# -- Compiling module SLICE_54
+# -- Compiling module SLICE_15
 # -- Compiling module lut40022
-# -- Compiling module lut40023
-# -- Compiling module SLICE_56
-# -- Compiling module lut40024
-# -- Compiling module lut40025
-# -- Compiling module u_ROM_CS_TA_SLICE_58
-# -- Compiling module u_ROM_CS_TA_SLICE_59
-# -- Compiling module lut40026
-# -- Compiling module u_ROM_CS_TA_SLICE_60
-# -- Compiling module lut40027
-# -- Compiling module lut40028
-# -- Compiling module u_ROM_CS_TA_SLICE_62
-# -- Compiling module lut40029
-# -- Compiling module u_ROM_CS_TA_u_SR_ROMS_CS_SLICE_63
-# -- Compiling module u_ROM_CS_TA_u_SR_ROMS_CS_SLICE_64
-# -- Compiling module u_ROM_CS_TA_u_SR_ROMS_CS_SLICE_65
-# -- Compiling module u_ROM_CS_TA_SLICE_66
-# -- Compiling module u_ROM_CS_TA_u_SR_TA_SLICE_68
-# -- Compiling module lut40030
-# -- Compiling module u_ROM_CS_TA_u_SR_TA_SLICE_69
-# -- Compiling module u_ROM_CS_TA_u_SR_TA_SLICE_70
-# -- Compiling module u_ROM_CS_TA_u_SR_TA_SLICE_71
-# -- Compiling module SLICE_72
-# -- Compiling module lut40031
-# -- Compiling module SLICE_73
-# -- Compiling module lut40032
-# -- Compiling module lut40033
-# -- Compiling module SLICE_74
-# -- Compiling module lut40034
-# -- Compiling module lut40035
-# -- Compiling module SLICE_75
-# -- Compiling module lut40036
-# -- Compiling module lut40037
-# -- Compiling module SLICE_76
-# -- Compiling module lut40038
-# -- Compiling module lut40039
-# -- Compiling module SLICE_77
-# -- Compiling module lut40040
-# -- Compiling module lut40041
-# -- Compiling module SLICE_78
-# -- Compiling module lut40042
-# -- Compiling module lut40043
-# -- Compiling module SLICE_79
-# -- Compiling module lut40044
-# -- Compiling module lut40045
-# -- Compiling module u_RAM_CS_TA_u_SR_TA_SLICE_85
-# -- Compiling module u_RAM_Line_CS_TA_u_SR_LINE_RAMS_CS_SLICE_88
-# -- Compiling module u_RAM_Line_CS_TA_u_SR_LINE_TA_SLICE_91
-# -- Compiling module u_RAM_Line_CS_TA_u_SR_LINE_TA_SLICE_92
-# -- Compiling module u_RAM_Line_CS_TA_u_SR_LINE_TA_SLICE_93
-# -- Compiling module u_RAM_Line_CS_TA_u_SR_LINE_TA_SLICE_94
-# -- Compiling module u_RAM_Line_CS_TA_u_SR_LINE_TA_SLICE_95
-# -- Compiling module u_RAM_Line_CS_TA_u_SR_LINE_TA_SLICE_96
-# -- Compiling module u_RAM_Line_CS_TA_u_SR_LINE_TA_SLICE_97
-# -- Compiling module u_RAM_Line_CS_TA_u_SR_LINE_TA_SLICE_98
-# -- Compiling module u_ROM_CS_TA_u_SR_TA_SLICE_104
-# -- Compiling module A_28_
-# -- Compiling module xo2iobuf
-# -- Compiling module A_29_
-# -- Compiling module A_30_
-# -- Compiling module ROM_CS_N
-# -- Compiling module xo2iobuf0046
-# -- Compiling module RAM_OE_N
-# -- Compiling module RAM_CS_N
-# -- Compiling module CLA_N
-# -- Compiling module A_31_
-# -- Compiling module RST
-# -- Compiling module ROM_BUFFER_OE_N
-# -- Compiling module A_23_
-# -- Compiling module A_24_
 # -- Compiling module A_25_
+# -- Compiling module xo2iobuf
 # -- Compiling module A_26_
-# -- Compiling module TA_N
-# -- Compiling module A_27_
-# -- Compiling module RW_OUT
-# -- Compiling module ROM_OE_N
-# -- Compiling module LOCK
-# -- Compiling module SIZ1
-# -- Compiling module SIZ0
+# -- Compiling module A_28_
 # -- Compiling module RW_IN
 # -- Compiling module TS_N
 # -- Compiling module CLK
+# -- Compiling module A_23_
+# -- Compiling module A_24_
+# -- Compiling module CLA_N
+# -- Compiling module xo2iobuf0023
+# -- Compiling module A_27_
+# -- Compiling module TA_N
+# -- Compiling module ROM_CS_N
+# -- Compiling module A_29_
+# -- Compiling module A_30_
+# -- Compiling module A_31_
+# -- Compiling module RAM_OE_N
+# -- Compiling module RST
+# -- Compiling module RAM_CS_N
+# -- Compiling module ROM_BUFFER_OE_N
+# -- Compiling module ROM_OE_N
+# -- Compiling module RW_OUT
+# -- Compiling module LOCK
 # -- Compiling module u_ZenPLL_PLLInst_0
 # -- Compiling module EHXPLLJ_B
 # 
 # Top level modules:
 # 	ZenMainLogic
-# End time: 20:39:09 on Nov 28,2026, Elapsed time: 0:00:00
+# End time: 14:14:39 on Nov 29,2026, Elapsed time: 0:00:00
 # Errors: 0, Warnings: 0
 # Questa Lattice OEM Edition-64 vlog 2024.2 Compiler 2024.05 May 20 2024
-# Start time: 20:39:09 on Nov 28,2026
+# Start time: 14:14:39 on Nov 29,2026
 # vlog -reportprogress 300 "+incdir+C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware" -work work C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/ZenSim.v 
 # -- Compiling module mainLogic_tb
 # 
 # Top level modules:
 # 	mainLogic_tb
-# End time: 20:39:09 on Nov 28,2026, Elapsed time: 0:00:00
+# End time: 14:14:39 on Nov 29,2026, Elapsed time: 0:00:00
 # Errors: 0, Warnings: 0
 # vsim -voptargs="+acc" -L work -L pmi_work -L ovi_machxo2 "+transport_path_delays" "+transport_int_delays" mainLogic_tb -sdfmax "/mainLogic_tb/dut=C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/impl1/Zen68060Firmware_impl1_vo.sdf" 
-# Start time: 20:39:10 on Nov 28,2026
+# Start time: 14:14:40 on Nov 29,2026
 # ** Note: (vsim-3812) Design is being optimized...
 # ** Warning: (vopt-10587) Some optimizations are turned off because the +acc switch is in effect. This will cause your simulation to run slowly. Please use -access/-debug to maintain needed visibility. The +acc switch would be deprecated in a future release.
 # ** Note: (vsim-12126) Error and warning message counts have been restored: Errors=0, Warnings=1.
 # Loading work.mainLogic_tb(fast)
 # Loading work.ZenMainLogic(fast)
-# Loading work.SLICE_0(fast)
+# Loading work.u_RAM_TIMING_SLICE_0(fast)
 # Loading work.lut4(fast)
 # Loading ovi_machxo2.ROM16X1A(fast)
 # Loading work.gnd(fast)
 # Loading ovi_machxo2.VLO(fast)
-# Loading work.lut40001(fast)
-# Loading ovi_machxo2.ROM16X1A(fast__1)
 # Loading work.vmuxregsre(fast)
-# Loading ovi_machxo2.FL1P3DX(fast)
+# Loading ovi_machxo2.FL1P3IY(fast)
 # Loading work.vcc(fast)
 # Loading ovi_machxo2.VHI(fast)
-# Loading work.u_RAM_CS_TA_u_SR_TA_SLICE_3(fast)
-# Loading work.vmuxregsre0002(fast)
-# Loading ovi_machxo2.FL1P3IY(fast)
-# Loading work.SLICE_6(fast)
-# Loading work.lut40003(fast)
+# Loading work.u_RAM_TIMING_SLICE_1(fast)
+# Loading work.lut40001(fast)
+# Loading ovi_machxo2.ROM16X1A(fast__1)
+# Loading work.u_RAM_TIMING_SLICE_2(fast)
+# Loading work.lut40002(fast)
 # Loading ovi_machxo2.ROM16X1A(fast__2)
-# Loading work.lut40004(fast)
+# Loading work.SLICE_3(fast)
+# Loading work.lut40003(fast)
 # Loading ovi_machxo2.ROM16X1A(fast__3)
-# Loading work.vmuxregsre0005(fast)
-# Loading ovi_machxo2.FL1P3BX(fast)
-# Loading work.SLICE_7(fast)
-# Loading work.lut40006(fast)
+# Loading work.lut40004(fast)
 # Loading ovi_machxo2.ROM16X1A(fast__4)
-# Loading work.u_ROM_CS_TA_SLICE_8(fast)
-# Loading work.lut40007(fast)
+# Loading work.u_RAM_TIMING_SLICE_4(fast)
+# Loading work.lut40005(fast)
 # Loading ovi_machxo2.ROM16X1A(fast__5)
-# Loading work.u_RAM_CS_TA_u_SR_RAMS_CS_SLICE_16(fast)
-# Loading work.lut40008(fast)
-# Loading ovi_machxo2.ROM16X1A(fast__6)
-# Loading work.u_RAM_Line_CS_TA_SLICE_25(fast)
-# Loading work.lut40009(fast)
-# Loading ovi_machxo2.ROM16X1A(fast__7)
-# Loading work.lut40010(fast)
-# Loading ovi_machxo2.ROM16X1A(fast__8)
-# Loading work.SLICE_26(fast)
-# Loading work.lut40011(fast)
-# Loading ovi_machxo2.ROM16X1A(fast__9)
-# Loading work.lut40012(fast)
-# Loading ovi_machxo2.ROM16X1A(fast__10)
-# Loading work.u_RAM_Line_CS_TA_SLICE_27(fast)
-# Loading work.u_RAM_Line_CS_TA_SLICE_28(fast)
-# Loading work.lut40013(fast)
-# Loading ovi_machxo2.ROM16X1A(fast__11)
-# Loading work.lut40014(fast)
-# Loading ovi_machxo2.ROM16X1A(fast__12)
-# Loading work.u_RAM_Line_CS_TA_SLICE_29(fast)
-# Loading work.lut40015(fast)
-# Loading ovi_machxo2.ROM16X1A(fast__13)
-# Loading work.lut40016(fast)
-# Loading ovi_machxo2.ROM16X1A(fast__14)
-# Loading work.SLICE_33(fast)
-# Loading work.lut40017(fast)
-# Loading ovi_machxo2.ROM16X1A(fast__15)
-# Loading work.u_RAM_Line_CS_TA_u_SR_LINE_RAMS_CS_SLICE_34(fast)
-# Loading work.u_RAM_Line_CS_TA_u_SR_LINE_RAMS_CS_SLICE_35(fast)
-# Loading work.u_RAM_Line_CS_TA_u_SR_LINE_RAMS_CS_SLICE_36(fast)
-# Loading work.lut40018(fast)
-# Loading ovi_machxo2.ROM16X1A(fast__16)
-# Loading work.u_RAM_Line_CS_TA_u_SR_LINE_RAMS_CS_SLICE_38(fast)
-# Loading work.SLICE_39(fast)
-# Loading work.lut40019(fast)
-# Loading ovi_machxo2.ROM16X1A(fast__17)
-# Loading work.u_RAM_Line_CS_TA_u_SR_LINE_RAMS_CS_SLICE_40(fast)
-# Loading work.vmuxregsre0020(fast)
+# Loading work.vmuxregsre0006(fast)
 # Loading ovi_machxo2.FL1P3JY(fast)
-# Loading work.u_RAM_Line_CS_TA_u_SR_LINE_RAMS_CS_SLICE_41(fast)
-# Loading work.SLICE_42(fast)
+# Loading work.u_RAM_TIMING_SLICE_5(fast)
+# Loading work.lut40007(fast)
+# Loading ovi_machxo2.ROM16X1A(fast__6)
+# Loading work.u_RAM_TIMING_SLICE_6(fast)
+# Loading work.lut40008(fast)
+# Loading ovi_machxo2.ROM16X1A(fast__7)
+# Loading work.u_RAM_TIMING_SLICE_7(fast)
+# Loading work.u_RAM_TIMING_SLICE_8(fast)
+# Loading work.lut40009(fast)
+# Loading ovi_machxo2.ROM16X1A(fast__8)
+# Loading work.lut40010(fast)
+# Loading ovi_machxo2.ROM16X1A(fast__9)
+# Loading work.vmuxregsre0011(fast)
+# Loading ovi_machxo2.FL1P3DX(fast)
+# Loading work.u_RAM_TIMING_SLICE_9(fast)
+# Loading work.lut40012(fast)
+# Loading work.SLICE_10(fast)
+# Loading work.lut40013(fast)
+# Loading ovi_machxo2.ROM16X1A(fast__10)
+# Loading work.lut40014(fast)
+# Loading ovi_machxo2.ROM16X1A(fast__11)
+# Loading work.u_RAM_TIMING_SLICE_11(fast)
+# Loading work.lut40015(fast)
+# Loading ovi_machxo2.ROM16X1A(fast__12)
+# Loading work.lut40016(fast)
+# Loading ovi_machxo2.ROM16X1A(fast__13)
+# Loading work.u_RAM_TIMING_SLICE_12(fast)
+# Loading work.lut40017(fast)
+# Loading ovi_machxo2.ROM16X1A(fast__14)
+# Loading work.lut40018(fast)
+# Loading ovi_machxo2.ROM16X1A(fast__15)
+# Loading work.u_RAM_TIMING_SLICE_13(fast)
+# Loading work.lut40019(fast)
+# Loading ovi_machxo2.ROM16X1A(fast__16)
+# Loading work.u_RAM_TIMING_SLICE_14(fast)
+# Loading work.lut40020(fast)
+# Loading ovi_machxo2.ROM16X1A(fast__17)
 # Loading work.lut40021(fast)
 # Loading ovi_machxo2.ROM16X1A(fast__18)
-# Loading work.u_RAM_Line_CS_TA_SLICE_44(fast)
-# Loading work.inverter(fast)
-# Loading ovi_machxo2.INV(fast)
-# Loading work.u_RAM_Line_CS_TA_u_SR_LINE_TA_SLICE_50(fast)
-# Loading work.u_RAM_Line_CS_TA_SLICE_53(fast)
-# Loading work.SLICE_54(fast)
+# Loading work.SLICE_15(fast)
 # Loading work.lut40022(fast)
-# Loading work.lut40023(fast)
 # Loading ovi_machxo2.ROM16X1A(fast__19)
-# Loading work.SLICE_56(fast)
-# Loading work.lut40024(fast)
-# Loading ovi_machxo2.ROM16X1A(fast__20)
-# Loading work.lut40025(fast)
-# Loading ovi_machxo2.ROM16X1A(fast__21)
-# Loading work.u_ROM_CS_TA_SLICE_58(fast)
-# Loading work.u_ROM_CS_TA_SLICE_59(fast)
-# Loading work.lut40026(fast)
-# Loading ovi_machxo2.ROM16X1A(fast__22)
-# Loading work.u_ROM_CS_TA_SLICE_60(fast)
-# Loading work.lut40027(fast)
-# Loading ovi_machxo2.ROM16X1A(fast__23)
-# Loading work.lut40028(fast)
-# Loading work.u_ROM_CS_TA_SLICE_62(fast)
-# Loading work.lut40029(fast)
-# Loading work.u_ROM_CS_TA_u_SR_ROMS_CS_SLICE_63(fast)
-# Loading work.u_ROM_CS_TA_u_SR_ROMS_CS_SLICE_64(fast)
-# Loading work.u_ROM_CS_TA_u_SR_ROMS_CS_SLICE_65(fast)
-# Loading work.u_ROM_CS_TA_SLICE_66(fast)
-# Loading work.u_ROM_CS_TA_u_SR_TA_SLICE_68(fast)
-# Loading work.lut40030(fast)
-# Loading ovi_machxo2.ROM16X1A(fast__24)
-# Loading work.u_ROM_CS_TA_u_SR_TA_SLICE_69(fast)
-# Loading work.u_ROM_CS_TA_u_SR_TA_SLICE_70(fast)
-# Loading work.u_ROM_CS_TA_u_SR_TA_SLICE_71(fast)
-# Loading work.SLICE_72(fast)
-# Loading work.lut40031(fast)
-# Loading ovi_machxo2.ROM16X1A(fast__25)
-# Loading work.SLICE_73(fast)
-# Loading work.lut40032(fast)
-# Loading ovi_machxo2.ROM16X1A(fast__26)
-# Loading work.lut40033(fast)
-# Loading ovi_machxo2.ROM16X1A(fast__27)
-# Loading work.SLICE_74(fast)
-# Loading work.lut40034(fast)
-# Loading ovi_machxo2.ROM16X1A(fast__28)
-# Loading work.lut40035(fast)
-# Loading ovi_machxo2.ROM16X1A(fast__29)
-# Loading work.SLICE_75(fast)
-# Loading work.lut40036(fast)
-# Loading ovi_machxo2.ROM16X1A(fast__30)
-# Loading work.lut40037(fast)
-# Loading ovi_machxo2.ROM16X1A(fast__31)
-# Loading work.SLICE_76(fast)
-# Loading work.lut40038(fast)
-# Loading ovi_machxo2.ROM16X1A(fast__32)
-# Loading work.lut40039(fast)
-# Loading ovi_machxo2.ROM16X1A(fast__33)
-# Loading work.SLICE_77(fast)
-# Loading work.lut40040(fast)
-# Loading ovi_machxo2.ROM16X1A(fast__34)
-# Loading work.lut40041(fast)
-# Loading ovi_machxo2.ROM16X1A(fast__35)
-# Loading work.SLICE_78(fast)
-# Loading work.lut40042(fast)
-# Loading ovi_machxo2.ROM16X1A(fast__36)
-# Loading work.lut40043(fast)
-# Loading work.SLICE_79(fast)
-# Loading work.lut40044(fast)
-# Loading ovi_machxo2.ROM16X1A(fast__37)
-# Loading work.lut40045(fast)
-# Loading ovi_machxo2.ROM16X1A(fast__38)
-# Loading work.u_RAM_CS_TA_u_SR_TA_SLICE_85(fast)
-# Loading work.u_RAM_Line_CS_TA_u_SR_LINE_RAMS_CS_SLICE_88(fast)
-# Loading work.u_RAM_Line_CS_TA_u_SR_LINE_TA_SLICE_91(fast)
-# Loading work.u_RAM_Line_CS_TA_u_SR_LINE_TA_SLICE_92(fast)
-# Loading work.u_RAM_Line_CS_TA_u_SR_LINE_TA_SLICE_93(fast)
-# Loading work.u_RAM_Line_CS_TA_u_SR_LINE_TA_SLICE_94(fast)
-# Loading work.u_RAM_Line_CS_TA_u_SR_LINE_TA_SLICE_95(fast)
-# Loading work.u_RAM_Line_CS_TA_u_SR_LINE_TA_SLICE_96(fast)
-# Loading work.u_RAM_Line_CS_TA_u_SR_LINE_TA_SLICE_97(fast)
-# Loading work.u_RAM_Line_CS_TA_u_SR_LINE_TA_SLICE_98(fast)
-# Loading work.u_ROM_CS_TA_u_SR_TA_SLICE_104(fast)
-# Loading work.A_28_(fast)
+# Loading work.A_25_(fast)
 # Loading work.xo2iobuf(fast)
 # Loading ovi_machxo2.IBPD(fast)
-# Loading work.A_29_(fast)
-# Loading work.A_30_(fast)
-# Loading work.ROM_CS_N(fast)
-# Loading work.xo2iobuf0046(fast)
-# Loading ovi_machxo2.OBZPD(fast)
-# Loading work.RAM_OE_N(fast)
-# Loading work.RAM_CS_N(fast)
-# Loading work.CLA_N(fast)
-# Loading work.A_31_(fast)
-# Loading work.RST(fast)
-# Loading work.ROM_BUFFER_OE_N(fast)
-# Loading work.A_23_(fast)
-# Loading work.A_24_(fast)
-# Loading work.A_25_(fast)
 # Loading work.A_26_(fast)
-# Loading work.TA_N(fast)
-# Loading work.A_27_(fast)
-# Loading work.RW_OUT(fast)
-# Loading work.ROM_OE_N(fast)
-# Loading work.LOCK(fast)
-# Loading work.SIZ1(fast)
-# Loading work.SIZ0(fast)
+# Loading work.A_28_(fast)
 # Loading work.RW_IN(fast)
 # Loading work.TS_N(fast)
 # Loading work.CLK(fast)
 # Loading work.xo2iobuf(fast__1)
 # Loading ovi_machxo2.IBPD(fast__1)
+# Loading work.A_23_(fast)
+# Loading work.A_24_(fast)
+# Loading work.CLA_N(fast)
+# Loading work.xo2iobuf0023(fast)
+# Loading ovi_machxo2.OBZPD(fast)
+# Loading work.A_27_(fast)
+# Loading work.TA_N(fast)
+# Loading work.ROM_CS_N(fast)
+# Loading work.A_29_(fast)
+# Loading work.A_30_(fast)
+# Loading work.A_31_(fast)
+# Loading work.RAM_OE_N(fast)
+# Loading work.RST(fast)
+# Loading work.RAM_CS_N(fast)
+# Loading work.ROM_BUFFER_OE_N(fast)
+# Loading work.ROM_OE_N(fast)
+# Loading work.RW_OUT(fast)
+# Loading work.LOCK(fast)
 # Loading work.u_ZenPLL_PLLInst_0(fast)
 # Loading work.EHXPLLJ_B(fast)
 # Loading ovi_machxo2.EHXPLLJ(fast)
@@ -369,13 +216,12 @@
 # .main_pane.wave.interior.cs.body.pw.wf
 # ** Warning: (vsim-WLF-5000) WLF file currently in use: vsim.wlf
 #           File in use by: hollo  Hostname: DESKTOP-LK95KVP  ProcessID: 34904
-#           Attempting to use alternate WLF file "./wlft1dnqye".
+#           Attempting to use alternate WLF file "./wlftjtq04w".
 # ** Warning: (vsim-WLF-5001) Could not open WLF file: vsim.wlf
-#           Using alternate file: ./wlft1dnqye
-# ** Error: $setup( M1:1383 ps, negedge CLK:1560 ps, 258 ps );
-#    Time: 1560 ps  Iteration: 2  Process: /mainLogic_tb/dut/SLICE_79/#Setuphold# File: C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/impl1/Zen68060Firmware_impl1_vo.vo Line: 1942
-# ** Error: $setup( M0:1383 ps, negedge CLK:1560 ps, 258 ps );
-#    Time: 1560 ps  Iteration: 2  Process: /mainLogic_tb/dut/SLICE_79/#Setuphold# File: C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/impl1/Zen68060Firmware_impl1_vo.vo Line: 1943
+#           Using alternate file: ./wlftjtq04w
+add wave sim:/mainLogic_tb/dut/CLK
+add wave sim:/mainLogic_tb/dut/EARLY_CLK
+add wave sim:/mainLogic_tb/dut/HI_FREQ_TIMING_CLK
 nolog -r /*
 when {/mainLogic_tb/dut/LOCK == 1} {
     log -r /*

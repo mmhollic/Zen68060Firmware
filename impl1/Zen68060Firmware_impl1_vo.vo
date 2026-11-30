@@ -2,8 +2,8 @@
 // Verilog netlist produced by program ldbanno, Version Diamond (64-bit) 3.14.0.75.2
 
 // ldbanno -n Verilog -o Zen68060Firmware_impl1_vo.vo -w -neg -gui -msgset C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/promote.xml Zen68060Firmware_impl1.ncd 
-// Netlist created on Sat Nov 28 20:38:13 2026
-// Netlist written on Sat Nov 28 20:38:29 2026
+// Netlist created on Sun Nov 29 14:13:42 2026
+// Netlist written on Sun Nov 29 14:14:07 2026
 // Design is for device LCMXO2-7000HC
 // Design is for package TQFP144
 // Design is for performance grade 6
@@ -18,623 +18,158 @@ module ZenMainLogic ( LOCK, RST, A, CLK, TS_N, RW_IN, SIZ0, SIZ1, RW_OUT, TA_N,
   input  CLK, TS_N, RW_IN, SIZ0, SIZ1;
   output LOCK, RW_OUT, TA_N, CLA_N, RAM_CS_N, RAM_OE_N, ROM_CS_N, ROM_OE_N, 
          ROM_BUFFER_OE_N;
-  wire   \u_RAM_Line_CS_TA/state_0 , \u_RAM_Line_CS_TA/state_1 , 
-         \u_RAM_Line_CS_TA/state_2 , n698, \u_RAM_Line_CS_TA/n697 , TS_N_c, 
-         CLA_N_c, \u_RAM_Line_CS_TA/int_CLA_N_N_95 , loadCS_N_168, CLK_c, 
-         \u_ROM_CS_TA/loadCS , \u_RAM_CS_TA/u_SR_TA/shift_reg_6 , 
-         \u_RAM_CS_TA/u_SR_TA/shift_reg_7_N_43_0 , HI_FREQ_TIMING_CLK, 
-         RAM_TA_END, n700, SIZ1_c, SIZ0_c, n699, EARLY_CLK, int_RAM_CS_N, 
-         CLK_c_enable_2, \u_RAM_CS_TA/loadTA , n712, 
-         \u_RAM_Line_CS_TA/CLK_c_enable_3 , int_RAM_LINE_CS_N, ROM_CS_END, 
-         state, \u_ROM_CS_TA/state_N_159 , n701, 
-         \u_RAM_CS_TA/u_SR_RAMS_CS/shift_reg_7_N_43_0 , 
-         \u_RAM_CS_TA/sampledRW , \u_RAM_CS_TA/u_SR_RAMS_CS/shift_reg_5 , 
-         \u_RAM_CS_TA/u_SR_RAMS_CS/shift_reg_7_N_43_6 , 
-         \u_RAM_CS_TA/u_SR_RAMS_CS/load_half , 
-         \u_RAM_CS_TA/u_SR_RAMS_CS/shift_reg_6 , n702, n457, 
-         \u_RAM_Line_CS_TA/loadCS , \u_RAM_Line_CS_TA/loadCS_N_91 , n704, 
-         \u_RAM_Line_CS_TA/loadTA , \u_RAM_Line_CS_TA/loadTA_N_87 , RW_OUT_c_c, 
-         \u_RAM_Line_CS_TA/sampledRW , \u_RAM_Line_CS_TA/state_2_N_58_1 , 
-         \u_RAM_Line_CS_TA/state_2_N_58_0 , CLK_c_enable_6, 
-         \u_RAM_Line_CS_TA/state_2_N_58_2 , int_RAM_LINE_CS_N_N_66, 
-         \u_RAM_Line_CS_TA/u_SR_LINE_RAMS_CS/shift_reg_1 , 
-         \u_RAM_Line_CS_TA/u_SR_LINE_RAMS_CS/shift_reg_15_N_117_0 , 
-         \u_RAM_Line_CS_TA/u_SR_LINE_RAMS_CS/shift_reg_15_N_117_2 , 
-         \u_RAM_Line_CS_TA/u_SR_LINE_RAMS_CS/shift_reg_2 , 
-         \u_RAM_CS_TA/u_SR_TA/shift_reg_0 , 
-         \u_RAM_Line_CS_TA/u_SR_LINE_RAMS_CS/shift_reg_14 , 
-         \u_RAM_Line_CS_TA/u_SR_LINE_RAMS_CS/shift_reg_3 , RAM_LINE_CS_END, 
-         \u_RAM_Line_CS_TA/u_SR_LINE_RAMS_CS/shift_reg_4 , 
-         \u_RAM_Line_CS_TA/u_SR_LINE_RAMS_CS/shift_reg_5 , 
-         \u_RAM_Line_CS_TA/u_SR_LINE_RAMS_CS/shift_reg_15_N_117_6 , 
-         \u_RAM_Line_CS_TA/u_SR_LINE_RAMS_CS/load_half , 
-         \u_RAM_Line_CS_TA/u_SR_LINE_RAMS_CS/shift_reg_6 , 
-         \u_RAM_Line_CS_TA/u_SR_LINE_RAMS_CS/shift_reg_8 , 
-         \u_RAM_Line_CS_TA/u_SR_LINE_RAMS_CS/shift_reg_9 , 
-         \u_RAM_Line_CS_TA/u_SR_LINE_RAMS_CS/shift_reg_15_N_117_10 , 
-         \u_RAM_Line_CS_TA/u_SR_LINE_RAMS_CS/shift_reg_10 , 
-         \u_RAM_CS_TA/u_SR_RAMS_CS/shift_reg_0 , 
-         \u_RAM_Line_CS_TA/u_SR_LINE_RAMS_CS/shift_reg_0 , 
-         \u_RAM_Line_CS_TA/u_SR_LINE_RAMS_CS/shift_reg_11 , 
-         \u_RAM_Line_CS_TA/u_SR_LINE_RAMS_CS/shift_reg_12 , 
-         \u_RAM_Line_CS_TA/u_SR_LINE_RAMS_CS/shift_reg_13 , 
-         \u_RAM_Line_CS_TA/u_SR_LINE_RAMS_CS/shift_reg_15_N_117_14 , 
-         \u_RAM_CS_TA/u_SR_TA/load_half , 
-         \u_RAM_Line_CS_TA/u_SR_LINE_TA/load_half , 
-         \u_RAM_Line_CS_TA/u_SR_LINE_TA/shift_reg_8 , 
-         \u_RAM_Line_CS_TA/u_SR_LINE_TA/shift_reg_15_N_117_0 , 
-         \u_RAM_Line_CS_TA/u_SR_LINE_TA/shift_reg_9 , A_c_27, A_c_28, 
-         \u_decode/n433 , \u_ROM_CS_TA/int_ROM_CS_N , 
-         \u_ROM_CS_TA/loadTA_N_163 , \u_ROM_CS_TA/loadTA , EARLY_CLK_enable_1, 
-         CLK_c_enable_4, \u_ROM_CS_TA/sampledRW , \u_ROM_CS_TA/n703 , 
-         \u_ROM_CS_TA/load_registered , HI_FREQ_ROM_TIMING_CLK, 
-         \u_ROM_CS_TA/shift_reg_6 , \u_ROM_CS_TA/shift_reg_7 , 
-         \u_ROM_CS_TA/shift_reg_15_N_117_8 , 
-         \u_ROM_CS_TA/shift_reg_15_N_117_7 , \u_ROM_CS_TA/shift_reg_8 , 
-         \u_ROM_CS_TA/shift_reg_15_N_117_9 , 
-         \u_ROM_CS_TA/u_SR_ROMS_CS/load_half , 
-         \u_ROM_CS_TA/u_SR_ROMS_CS/shift_reg_9 , 
-         \u_ROM_CS_TA/u_SR_ROMS_CS/shift_reg_14 , 
-         \u_ROM_CS_TA/u_SR_ROMS_CS/shift_reg_10 , 
-         \u_ROM_CS_TA/u_SR_ROMS_CS/shift_reg_11 , 
-         \u_ROM_CS_TA/u_SR_ROMS_CS/shift_reg_12 , 
-         \u_ROM_CS_TA/u_SR_ROMS_CS/shift_reg_13 , 
-         \u_ROM_CS_TA/u_SR_TA/load_half , 
-         \u_ROM_CS_TA/u_SR_TA/load_registered , 
-         \u_ROM_CS_TA/u_SR_TA/shift_reg_15_N_117_6 , 
-         \u_ROM_CS_TA/u_SR_TA/shift_reg_6 , \u_ROM_CS_TA/u_SR_TA/shift_reg_14 , 
-         \u_ROM_CS_TA/u_SR_TA/shift_reg_7 , ROM_TA_N, 
-         \u_ROM_CS_TA/u_SR_TA/shift_reg_8 , \u_ROM_CS_TA/u_SR_TA/shift_reg_9 , 
-         \u_ROM_CS_TA/u_SR_TA/shift_reg_10 , 
-         \u_ROM_CS_TA/u_SR_TA/shift_reg_11 , A_c_29, A_c_31, A_c_23, A_c_26, 
-         \u_ROM_CS_TA/u_SR_TA/shift_reg_13 , 
-         \u_ROM_CS_TA/u_SR_TA/shift_reg_12 , \u_decode/n12 , RAM_CS_END, 
-         RAM_CS_N_c, \u_RAM_CS_TA/u_SR_RAMS_CS/shift_reg_3 , 
-         \u_RAM_CS_TA/u_SR_RAMS_CS/shift_reg_2 , RAM_OE_N_c, 
-         \u_RAM_CS_TA/u_SR_RAMS_CS/shift_reg_4 , 
-         \u_RAM_CS_TA/u_SR_TA/shift_reg_3 , \u_RAM_CS_TA/u_SR_TA/shift_reg_2 , 
-         \u_RAM_CS_TA/u_SR_TA/shift_reg_4 , \u_RAM_Line_CS_TA/RAM_LINE_TA_END , 
-         RAM_LINE_TA_N, \u_RAM_CS_TA/u_SR_TA/shift_reg_1 , TA_N_c, 
-         \u_RAM_Line_CS_TA/n705 , A_c_25, A_c_24, A_c_30, 
-         \u_RAM_CS_TA/u_SR_RAMS_CS/shift_reg_1 , ROM_BUFFER_OE_N_c, ROM_OE_N_c, 
-         \u_RAM_CS_TA/u_SR_TA/shift_reg_5 , 
-         \u_RAM_Line_CS_TA/u_SR_LINE_RAMS_CS/shift_reg_7 , 
-         \u_RAM_Line_CS_TA/u_SR_LINE_TA/shift_reg_14 , 
-         \u_RAM_Line_CS_TA/u_SR_LINE_TA/shift_reg_1 , 
-         \u_RAM_Line_CS_TA/u_SR_LINE_TA/shift_reg_2 , 
-         \u_RAM_Line_CS_TA/u_SR_LINE_TA/shift_reg_3 , 
-         \u_RAM_Line_CS_TA/u_SR_LINE_TA/shift_reg_4 , 
-         \u_RAM_Line_CS_TA/u_SR_LINE_TA/shift_reg_5 , 
-         \u_RAM_Line_CS_TA/u_SR_LINE_TA/shift_reg_6 , 
-         \u_RAM_Line_CS_TA/u_SR_LINE_TA/shift_reg_7 , 
-         \u_RAM_Line_CS_TA/u_SR_LINE_TA/shift_reg_0 , 
-         \u_RAM_Line_CS_TA/u_SR_LINE_TA/shift_reg_10 , 
-         \u_RAM_Line_CS_TA/u_SR_LINE_TA/shift_reg_11 , 
-         \u_RAM_Line_CS_TA/u_SR_LINE_TA/shift_reg_12 , 
-         \u_RAM_Line_CS_TA/u_SR_LINE_TA/shift_reg_13 , RST_c, LOCK_c, 
+  wire   \u_RAM_TIMING/n538 , \u_RAM_TIMING/cs_8 , \u_RAM_TIMING/n89 , 
+         \u_RAM_TIMING/HI_FREQ_TIMING_CLK_enable_13 , \u_RAM_TIMING/n347 , 
+         HI_FREQ_TIMING_CLK, RAM_CS_N_c, \u_RAM_TIMING/oe_8 , 
+         \u_RAM_TIMING/n99 , RAM_OE_N_c, \u_RAM_TIMING/ta_8 , 
+         \u_RAM_TIMING/n109 , TA_N_c, A_c_25, A_c_29, A_c_26, A_c_28, 
+         \u_decode/n15 , A_c_24, A_c_23, \u_decode/n14 , RAM_ADDR_N_4, TS_N_c, 
+         EARLY_CLK, startRAM, \u_RAM_TIMING/cs_7 , \u_RAM_TIMING/n344 , 
+         \u_RAM_TIMING/oe_8_N_66_6 , \u_RAM_TIMING/n90 , \u_RAM_TIMING/oe_6 , 
+         \u_RAM_TIMING/n342 , \u_RAM_TIMING/oe_7 , \u_RAM_TIMING/n100 , 
+         \u_RAM_TIMING/n101 , \u_RAM_TIMING/n291 , \u_RAM_TIMING/remaining_0 , 
+         \u_RAM_TIMING/remaining_3_N_52_0 , \u_RAM_TIMING/remaining_1 , 
+         \u_RAM_TIMING/n45 , GND_net, \u_RAM_TIMING/n4 , 
+         \u_RAM_TIMING/remaining_2 , \u_RAM_TIMING/remaining_3_N_52_2 , 
+         \u_RAM_TIMING/remaining_3 , \u_RAM_TIMING/n43 , \u_RAM_TIMING/ta_5 , 
+         \u_RAM_TIMING/n340 , \u_RAM_TIMING/ta_6 , \u_RAM_TIMING/n111 , 
+         \u_RAM_TIMING/n112 , \u_RAM_TIMING/ta_7 , A_c_27, A_c_30, A_c_31, 
+         \u_RAM_TIMING/n110 , RW_OUT_c_c, CLK_c, RST_c, LOCK_c, 
          \u_ZenPLL/CLKOP , VCCI;
 
-  SLICE_0 SLICE_0( .D1(\u_RAM_Line_CS_TA/state_0 ), 
-    .C1(\u_RAM_Line_CS_TA/state_1 ), .A1(\u_RAM_Line_CS_TA/state_2 ), 
-    .D0(n698), .C0(\u_RAM_Line_CS_TA/n697 ), .B0(TS_N_c), .A0(CLA_N_c), 
-    .DI0(\u_RAM_Line_CS_TA/int_CLA_N_N_95 ), .M1(loadCS_N_168), .CLK(CLK_c), 
-    .F0(\u_RAM_Line_CS_TA/int_CLA_N_N_95 ), .Q0(CLA_N_c), 
-    .F1(\u_RAM_Line_CS_TA/n697 ), .Q1(\u_ROM_CS_TA/loadCS ));
-  u_RAM_CS_TA_u_SR_TA_SLICE_3 \u_RAM_CS_TA/u_SR_TA/SLICE_3 ( 
-    .M0(\u_RAM_CS_TA/u_SR_TA/shift_reg_6 ), 
-    .LSR(\u_RAM_CS_TA/u_SR_TA/shift_reg_7_N_43_0 ), .CLK(HI_FREQ_TIMING_CLK), 
-    .Q0(RAM_TA_END));
-  SLICE_6 SLICE_6( .D1(n700), .C1(TS_N_c), .B1(SIZ1_c), .A1(SIZ0_c), .D0(n700), 
-    .C0(TS_N_c), .B0(SIZ1_c), .A0(SIZ0_c), .DI0(n699), .M1(n699), 
-    .CLK(EARLY_CLK), .F0(n699), .Q0(int_RAM_CS_N), .F1(CLK_c_enable_2), 
-    .Q1(\u_RAM_CS_TA/loadTA ));
-  SLICE_7 SLICE_7( .DI0(n712), .CE(\u_RAM_Line_CS_TA/CLK_c_enable_3 ), 
-    .LSR(CLK_c_enable_2), .CLK(CLK_c), .F0(n712), .Q0(int_RAM_LINE_CS_N));
-  u_ROM_CS_TA_SLICE_8 \u_ROM_CS_TA/SLICE_8 ( .D0(ROM_CS_END), .B0(TS_N_c), 
-    .A0(state), .DI0(\u_ROM_CS_TA/state_N_159 ), .LSR(n701), .CLK(CLK_c), 
-    .F0(\u_ROM_CS_TA/state_N_159 ), .Q0(state));
-  u_RAM_CS_TA_u_SR_RAMS_CS_SLICE_16 \u_RAM_CS_TA/u_SR_RAMS_CS/SLICE_16 ( 
-    .D0(\u_RAM_CS_TA/u_SR_RAMS_CS/shift_reg_7_N_43_0 ), 
-    .C0(\u_RAM_CS_TA/sampledRW ), .A0(\u_RAM_CS_TA/u_SR_RAMS_CS/shift_reg_5 ), 
-    .DI0(\u_RAM_CS_TA/u_SR_RAMS_CS/shift_reg_7_N_43_6 ), 
-    .M1(\u_RAM_CS_TA/u_SR_RAMS_CS/load_half ), .CLK(HI_FREQ_TIMING_CLK), 
-    .F0(\u_RAM_CS_TA/u_SR_RAMS_CS/shift_reg_7_N_43_6 ), 
-    .Q0(\u_RAM_CS_TA/u_SR_RAMS_CS/shift_reg_6 ), 
-    .Q1(\u_RAM_CS_TA/u_SR_RAMS_CS/shift_reg_7_N_43_0 ));
-  u_RAM_Line_CS_TA_SLICE_25 \u_RAM_Line_CS_TA/SLICE_25 ( 
-    .D1(\u_RAM_Line_CS_TA/state_0 ), .C1(\u_RAM_Line_CS_TA/state_2 ), 
-    .A1(\u_RAM_Line_CS_TA/state_1 ), .D0(n702), .C0(n457), .B0(TS_N_c), 
-    .A0(\u_RAM_Line_CS_TA/loadCS ), .DI0(\u_RAM_Line_CS_TA/loadCS_N_91 ), 
-    .CLK(CLK_c), .F0(\u_RAM_Line_CS_TA/loadCS_N_91 ), 
-    .Q0(\u_RAM_Line_CS_TA/loadCS ), .F1(n702));
-  SLICE_26 SLICE_26( .D1(TS_N_c), .C1(n702), .B1(n704), .A1(n700), .D0(TS_N_c), 
-    .C0(n457), .B0(n702), .A0(\u_RAM_Line_CS_TA/loadTA ), 
-    .DI0(\u_RAM_Line_CS_TA/loadTA_N_87 ), .CLK(CLK_c), 
-    .F0(\u_RAM_Line_CS_TA/loadTA_N_87 ), .Q0(\u_RAM_Line_CS_TA/loadTA ), 
-    .F1(n457));
-  u_RAM_Line_CS_TA_SLICE_27 \u_RAM_Line_CS_TA/SLICE_27 ( .M0(RW_OUT_c_c), 
-    .CE(CLK_c_enable_2), .CLK(CLK_c), .Q0(\u_RAM_Line_CS_TA/sampledRW ));
-  u_RAM_Line_CS_TA_SLICE_28 \u_RAM_Line_CS_TA/SLICE_28 ( 
-    .D1(\u_RAM_Line_CS_TA/state_1 ), .B1(TS_N_c), 
-    .A1(\u_RAM_Line_CS_TA/state_0 ), .D0(\u_RAM_Line_CS_TA/state_1 ), 
-    .B0(TS_N_c), .A0(\u_RAM_Line_CS_TA/state_0 ), 
-    .DI1(\u_RAM_Line_CS_TA/state_2_N_58_1 ), 
-    .DI0(\u_RAM_Line_CS_TA/state_2_N_58_0 ), .CE(CLK_c_enable_6), .CLK(CLK_c), 
-    .F0(\u_RAM_Line_CS_TA/state_2_N_58_0 ), .Q0(\u_RAM_Line_CS_TA/state_0 ), 
-    .F1(\u_RAM_Line_CS_TA/state_2_N_58_1 ), .Q1(\u_RAM_Line_CS_TA/state_1 ));
-  u_RAM_Line_CS_TA_SLICE_29 \u_RAM_Line_CS_TA/SLICE_29 ( 
-    .D1(\u_RAM_Line_CS_TA/state_2 ), .C1(\u_RAM_Line_CS_TA/state_1 ), 
-    .B1(\u_RAM_Line_CS_TA/state_0 ), .D0(\u_RAM_Line_CS_TA/state_2 ), 
-    .C0(\u_RAM_Line_CS_TA/state_1 ), .B0(\u_RAM_Line_CS_TA/state_0 ), 
-    .A0(TS_N_c), .DI0(\u_RAM_Line_CS_TA/state_2_N_58_2 ), .CE(CLK_c_enable_6), 
-    .CLK(CLK_c), .F0(\u_RAM_Line_CS_TA/state_2_N_58_2 ), 
-    .Q0(\u_RAM_Line_CS_TA/state_2 ), .F1(int_RAM_LINE_CS_N_N_66));
-  SLICE_33 SLICE_33( .C0(\u_RAM_Line_CS_TA/sampledRW ), 
-    .B0(\u_RAM_Line_CS_TA/u_SR_LINE_RAMS_CS/shift_reg_1 ), 
-    .A0(\u_RAM_Line_CS_TA/u_SR_LINE_RAMS_CS/shift_reg_15_N_117_0 ), 
-    .DI0(\u_RAM_Line_CS_TA/u_SR_LINE_RAMS_CS/shift_reg_15_N_117_2 ), 
-    .M1(\u_RAM_CS_TA/u_SR_TA/shift_reg_7_N_43_0 ), .CLK(HI_FREQ_TIMING_CLK), 
-    .F0(\u_RAM_Line_CS_TA/u_SR_LINE_RAMS_CS/shift_reg_15_N_117_2 ), 
-    .Q0(\u_RAM_Line_CS_TA/u_SR_LINE_RAMS_CS/shift_reg_2 ), 
-    .Q1(\u_RAM_CS_TA/u_SR_TA/shift_reg_0 ));
-  u_RAM_Line_CS_TA_u_SR_LINE_RAMS_CS_SLICE_34 
-    \u_RAM_Line_CS_TA/u_SR_LINE_RAMS_CS/SLICE_34 ( 
-    .M1(\u_RAM_Line_CS_TA/u_SR_LINE_RAMS_CS/shift_reg_14 ), 
-    .M0(\u_RAM_Line_CS_TA/u_SR_LINE_RAMS_CS/shift_reg_2 ), 
-    .LSR(\u_RAM_Line_CS_TA/u_SR_LINE_RAMS_CS/shift_reg_15_N_117_0 ), 
-    .CLK(HI_FREQ_TIMING_CLK), 
-    .Q0(\u_RAM_Line_CS_TA/u_SR_LINE_RAMS_CS/shift_reg_3 ), 
-    .Q1(RAM_LINE_CS_END));
-  u_RAM_Line_CS_TA_u_SR_LINE_RAMS_CS_SLICE_35 
-    \u_RAM_Line_CS_TA/u_SR_LINE_RAMS_CS/SLICE_35 ( 
-    .M1(\u_RAM_Line_CS_TA/u_SR_LINE_RAMS_CS/shift_reg_3 ), 
-    .M0(\u_RAM_Line_CS_TA/u_SR_LINE_RAMS_CS/shift_reg_4 ), 
-    .LSR(\u_RAM_Line_CS_TA/u_SR_LINE_RAMS_CS/shift_reg_15_N_117_0 ), 
-    .CLK(HI_FREQ_TIMING_CLK), 
-    .Q0(\u_RAM_Line_CS_TA/u_SR_LINE_RAMS_CS/shift_reg_5 ), 
-    .Q1(\u_RAM_Line_CS_TA/u_SR_LINE_RAMS_CS/shift_reg_4 ));
-  u_RAM_Line_CS_TA_u_SR_LINE_RAMS_CS_SLICE_36 
-    \u_RAM_Line_CS_TA/u_SR_LINE_RAMS_CS/SLICE_36 ( 
-    .C0(\u_RAM_Line_CS_TA/u_SR_LINE_RAMS_CS/shift_reg_15_N_117_0 ), 
-    .B0(\u_RAM_Line_CS_TA/u_SR_LINE_RAMS_CS/shift_reg_5 ), 
-    .A0(\u_RAM_Line_CS_TA/sampledRW ), 
-    .DI0(\u_RAM_Line_CS_TA/u_SR_LINE_RAMS_CS/shift_reg_15_N_117_6 ), 
-    .M1(\u_RAM_Line_CS_TA/u_SR_LINE_RAMS_CS/load_half ), 
-    .CLK(HI_FREQ_TIMING_CLK), 
-    .F0(\u_RAM_Line_CS_TA/u_SR_LINE_RAMS_CS/shift_reg_15_N_117_6 ), 
-    .Q0(\u_RAM_Line_CS_TA/u_SR_LINE_RAMS_CS/shift_reg_6 ), 
-    .Q1(\u_RAM_Line_CS_TA/u_SR_LINE_RAMS_CS/shift_reg_15_N_117_0 ));
-  u_RAM_Line_CS_TA_u_SR_LINE_RAMS_CS_SLICE_38 
-    \u_RAM_Line_CS_TA/u_SR_LINE_RAMS_CS/SLICE_38 ( 
-    .M0(\u_RAM_Line_CS_TA/u_SR_LINE_RAMS_CS/shift_reg_8 ), 
-    .LSR(\u_RAM_Line_CS_TA/u_SR_LINE_RAMS_CS/shift_reg_15_N_117_0 ), 
-    .CLK(HI_FREQ_TIMING_CLK), 
-    .Q0(\u_RAM_Line_CS_TA/u_SR_LINE_RAMS_CS/shift_reg_9 ));
-  SLICE_39 SLICE_39( 
-    .D0(\u_RAM_Line_CS_TA/u_SR_LINE_RAMS_CS/shift_reg_15_N_117_0 ), 
-    .C0(\u_RAM_Line_CS_TA/sampledRW ), 
-    .B0(\u_RAM_Line_CS_TA/u_SR_LINE_RAMS_CS/shift_reg_9 ), 
-    .DI0(\u_RAM_Line_CS_TA/u_SR_LINE_RAMS_CS/shift_reg_15_N_117_10 ), 
-    .M1(\u_RAM_CS_TA/u_SR_RAMS_CS/shift_reg_7_N_43_0 ), 
-    .CLK(HI_FREQ_TIMING_CLK), 
-    .F0(\u_RAM_Line_CS_TA/u_SR_LINE_RAMS_CS/shift_reg_15_N_117_10 ), 
-    .Q0(\u_RAM_Line_CS_TA/u_SR_LINE_RAMS_CS/shift_reg_10 ), 
-    .Q1(\u_RAM_CS_TA/u_SR_RAMS_CS/shift_reg_0 ));
-  u_RAM_Line_CS_TA_u_SR_LINE_RAMS_CS_SLICE_40 
-    \u_RAM_Line_CS_TA/u_SR_LINE_RAMS_CS/SLICE_40 ( 
-    .M1(\u_RAM_Line_CS_TA/u_SR_LINE_RAMS_CS/shift_reg_0 ), 
-    .M0(\u_RAM_Line_CS_TA/u_SR_LINE_RAMS_CS/shift_reg_10 ), 
-    .LSR(\u_RAM_Line_CS_TA/u_SR_LINE_RAMS_CS/shift_reg_15_N_117_0 ), 
-    .CLK(HI_FREQ_TIMING_CLK), 
-    .Q0(\u_RAM_Line_CS_TA/u_SR_LINE_RAMS_CS/shift_reg_11 ), 
-    .Q1(\u_RAM_Line_CS_TA/u_SR_LINE_RAMS_CS/shift_reg_1 ));
-  u_RAM_Line_CS_TA_u_SR_LINE_RAMS_CS_SLICE_41 
-    \u_RAM_Line_CS_TA/u_SR_LINE_RAMS_CS/SLICE_41 ( 
-    .M1(\u_RAM_Line_CS_TA/u_SR_LINE_RAMS_CS/shift_reg_11 ), 
-    .M0(\u_RAM_Line_CS_TA/u_SR_LINE_RAMS_CS/shift_reg_12 ), 
-    .LSR(\u_RAM_Line_CS_TA/u_SR_LINE_RAMS_CS/shift_reg_15_N_117_0 ), 
-    .CLK(HI_FREQ_TIMING_CLK), 
-    .Q0(\u_RAM_Line_CS_TA/u_SR_LINE_RAMS_CS/shift_reg_13 ), 
-    .Q1(\u_RAM_Line_CS_TA/u_SR_LINE_RAMS_CS/shift_reg_12 ));
-  SLICE_42 SLICE_42( .D0(\u_RAM_Line_CS_TA/sampledRW ), 
-    .B0(\u_RAM_Line_CS_TA/u_SR_LINE_RAMS_CS/shift_reg_15_N_117_0 ), 
-    .A0(\u_RAM_Line_CS_TA/u_SR_LINE_RAMS_CS/shift_reg_13 ), 
-    .DI0(\u_RAM_Line_CS_TA/u_SR_LINE_RAMS_CS/shift_reg_15_N_117_14 ), 
-    .M1(\u_RAM_CS_TA/u_SR_TA/load_half ), .CLK(HI_FREQ_TIMING_CLK), 
-    .F0(\u_RAM_Line_CS_TA/u_SR_LINE_RAMS_CS/shift_reg_15_N_117_14 ), 
-    .Q0(\u_RAM_Line_CS_TA/u_SR_LINE_RAMS_CS/shift_reg_14 ), 
-    .Q1(\u_RAM_CS_TA/u_SR_TA/shift_reg_7_N_43_0 ));
-  u_RAM_Line_CS_TA_SLICE_44 \u_RAM_Line_CS_TA/SLICE_44 ( 
-    .M1(\u_RAM_Line_CS_TA/loadCS ), .M0(\u_RAM_Line_CS_TA/loadTA ), 
-    .CLK(HI_FREQ_TIMING_CLK), .Q0(\u_RAM_Line_CS_TA/u_SR_LINE_TA/load_half ), 
-    .Q1(\u_RAM_Line_CS_TA/u_SR_LINE_RAMS_CS/load_half ));
-  u_RAM_Line_CS_TA_u_SR_LINE_TA_SLICE_50 
-    \u_RAM_Line_CS_TA/u_SR_LINE_TA/SLICE_50 ( 
-    .M0(\u_RAM_Line_CS_TA/u_SR_LINE_TA/shift_reg_8 ), 
-    .LSR(\u_RAM_Line_CS_TA/u_SR_LINE_TA/shift_reg_15_N_117_0 ), 
-    .CLK(HI_FREQ_TIMING_CLK), .Q0(\u_RAM_Line_CS_TA/u_SR_LINE_TA/shift_reg_9 ));
-  u_RAM_Line_CS_TA_SLICE_53 \u_RAM_Line_CS_TA/SLICE_53 ( 
-    .M1(\u_RAM_Line_CS_TA/u_SR_LINE_RAMS_CS/shift_reg_15_N_117_0 ), 
-    .M0(\u_RAM_Line_CS_TA/u_SR_LINE_TA/load_half ), .CLK(HI_FREQ_TIMING_CLK), 
-    .Q0(\u_RAM_Line_CS_TA/u_SR_LINE_TA/shift_reg_15_N_117_0 ), 
-    .Q1(\u_RAM_Line_CS_TA/u_SR_LINE_RAMS_CS/shift_reg_0 ));
-  SLICE_54 SLICE_54( .D1(A_c_27), .C1(A_c_28), .A1(\u_decode/n433 ), 
-    .D0(ROM_CS_END), .C0(TS_N_c), .B0(n701), .A0(state), .DI0(loadCS_N_168), 
-    .CLK(CLK_c), .F0(loadCS_N_168), .Q0(\u_ROM_CS_TA/int_ROM_CS_N ), .F1(n701));
-  SLICE_56 SLICE_56( .D1(SIZ0_c), .C1(TS_N_c), .B1(SIZ1_c), .A1(n700), 
-    .D0(ROM_CS_END), .C0(TS_N_c), .B0(RW_OUT_c_c), .A0(state), 
-    .DI0(\u_ROM_CS_TA/loadTA_N_163 ), .LSR(n701), .CLK(CLK_c), 
-    .F0(\u_ROM_CS_TA/loadTA_N_163 ), .Q0(\u_ROM_CS_TA/loadTA ), 
-    .F1(EARLY_CLK_enable_1));
-  u_ROM_CS_TA_SLICE_58 \u_ROM_CS_TA/SLICE_58 ( .M0(RW_OUT_c_c), 
-    .CE(CLK_c_enable_4), .CLK(CLK_c), .Q0(\u_ROM_CS_TA/sampledRW ));
-  u_ROM_CS_TA_SLICE_59 \u_ROM_CS_TA/SLICE_59 ( .D0(\u_ROM_CS_TA/sampledRW ), 
-    .DI0(\u_ROM_CS_TA/n703 ), .LSR(\u_ROM_CS_TA/load_registered ), 
-    .CLK(HI_FREQ_ROM_TIMING_CLK), .F0(\u_ROM_CS_TA/n703 ), 
-    .Q0(\u_ROM_CS_TA/shift_reg_6 ));
-  u_ROM_CS_TA_SLICE_60 \u_ROM_CS_TA/SLICE_60 ( .D1(\u_ROM_CS_TA/shift_reg_7 ), 
-    .C1(\u_ROM_CS_TA/sampledRW ), .B1(\u_ROM_CS_TA/load_registered ), 
-    .D0(\u_ROM_CS_TA/sampledRW ), .B0(\u_ROM_CS_TA/load_registered ), 
-    .A0(\u_ROM_CS_TA/shift_reg_6 ), .DI1(\u_ROM_CS_TA/shift_reg_15_N_117_8 ), 
-    .DI0(\u_ROM_CS_TA/shift_reg_15_N_117_7 ), .CLK(HI_FREQ_ROM_TIMING_CLK), 
-    .F0(\u_ROM_CS_TA/shift_reg_15_N_117_7 ), .Q0(\u_ROM_CS_TA/shift_reg_7 ), 
-    .F1(\u_ROM_CS_TA/shift_reg_15_N_117_8 ), .Q1(\u_ROM_CS_TA/shift_reg_8 ));
-  u_ROM_CS_TA_SLICE_62 \u_ROM_CS_TA/SLICE_62 ( 
-    .D0(\u_ROM_CS_TA/load_registered ), .C0(\u_ROM_CS_TA/sampledRW ), 
-    .A0(\u_ROM_CS_TA/shift_reg_8 ), .DI0(\u_ROM_CS_TA/shift_reg_15_N_117_9 ), 
-    .M1(\u_ROM_CS_TA/u_SR_ROMS_CS/load_half ), .CLK(HI_FREQ_ROM_TIMING_CLK), 
-    .F0(\u_ROM_CS_TA/shift_reg_15_N_117_9 ), 
-    .Q0(\u_ROM_CS_TA/u_SR_ROMS_CS/shift_reg_9 ), 
-    .Q1(\u_ROM_CS_TA/load_registered ));
-  u_ROM_CS_TA_u_SR_ROMS_CS_SLICE_63 \u_ROM_CS_TA/u_SR_ROMS_CS/SLICE_63 ( 
-    .M1(\u_ROM_CS_TA/u_SR_ROMS_CS/shift_reg_14 ), 
-    .M0(\u_ROM_CS_TA/u_SR_ROMS_CS/shift_reg_9 ), 
-    .LSR(\u_ROM_CS_TA/load_registered ), .CLK(HI_FREQ_ROM_TIMING_CLK), 
-    .Q0(\u_ROM_CS_TA/u_SR_ROMS_CS/shift_reg_10 ), .Q1(ROM_CS_END));
-  u_ROM_CS_TA_u_SR_ROMS_CS_SLICE_64 \u_ROM_CS_TA/u_SR_ROMS_CS/SLICE_64 ( 
-    .M1(\u_ROM_CS_TA/u_SR_ROMS_CS/shift_reg_10 ), 
-    .M0(\u_ROM_CS_TA/u_SR_ROMS_CS/shift_reg_11 ), 
-    .LSR(\u_ROM_CS_TA/load_registered ), .CLK(HI_FREQ_ROM_TIMING_CLK), 
-    .Q0(\u_ROM_CS_TA/u_SR_ROMS_CS/shift_reg_12 ), 
-    .Q1(\u_ROM_CS_TA/u_SR_ROMS_CS/shift_reg_11 ));
-  u_ROM_CS_TA_u_SR_ROMS_CS_SLICE_65 \u_ROM_CS_TA/u_SR_ROMS_CS/SLICE_65 ( 
-    .M1(\u_ROM_CS_TA/u_SR_ROMS_CS/shift_reg_12 ), 
-    .M0(\u_ROM_CS_TA/u_SR_ROMS_CS/shift_reg_13 ), 
-    .LSR(\u_ROM_CS_TA/load_registered ), .CLK(HI_FREQ_ROM_TIMING_CLK), 
-    .Q0(\u_ROM_CS_TA/u_SR_ROMS_CS/shift_reg_14 ), 
-    .Q1(\u_ROM_CS_TA/u_SR_ROMS_CS/shift_reg_13 ));
-  u_ROM_CS_TA_SLICE_66 \u_ROM_CS_TA/SLICE_66 ( .M1(\u_ROM_CS_TA/loadCS ), 
-    .M0(\u_ROM_CS_TA/loadTA ), .CLK(HI_FREQ_ROM_TIMING_CLK), 
-    .Q0(\u_ROM_CS_TA/u_SR_TA/load_half ), 
-    .Q1(\u_ROM_CS_TA/u_SR_ROMS_CS/load_half ));
-  u_ROM_CS_TA_u_SR_TA_SLICE_68 \u_ROM_CS_TA/u_SR_TA/SLICE_68 ( 
-    .A0(\u_ROM_CS_TA/u_SR_TA/load_registered ), 
-    .DI0(\u_ROM_CS_TA/u_SR_TA/shift_reg_15_N_117_6 ), 
-    .M1(\u_ROM_CS_TA/u_SR_TA/load_half ), .CLK(HI_FREQ_ROM_TIMING_CLK), 
-    .F0(\u_ROM_CS_TA/u_SR_TA/shift_reg_15_N_117_6 ), 
-    .Q0(\u_ROM_CS_TA/u_SR_TA/shift_reg_6 ), 
-    .Q1(\u_ROM_CS_TA/u_SR_TA/load_registered ));
-  u_ROM_CS_TA_u_SR_TA_SLICE_69 \u_ROM_CS_TA/u_SR_TA/SLICE_69 ( 
-    .M1(\u_ROM_CS_TA/u_SR_TA/shift_reg_14 ), 
-    .M0(\u_ROM_CS_TA/u_SR_TA/shift_reg_6 ), 
-    .LSR(\u_ROM_CS_TA/u_SR_TA/load_registered ), .CLK(HI_FREQ_ROM_TIMING_CLK), 
-    .Q0(\u_ROM_CS_TA/u_SR_TA/shift_reg_7 ), .Q1(ROM_TA_N));
-  u_ROM_CS_TA_u_SR_TA_SLICE_70 \u_ROM_CS_TA/u_SR_TA/SLICE_70 ( 
-    .M1(\u_ROM_CS_TA/u_SR_TA/shift_reg_7 ), 
-    .M0(\u_ROM_CS_TA/u_SR_TA/shift_reg_8 ), 
-    .LSR(\u_ROM_CS_TA/u_SR_TA/load_registered ), .CLK(HI_FREQ_ROM_TIMING_CLK), 
-    .Q0(\u_ROM_CS_TA/u_SR_TA/shift_reg_9 ), 
-    .Q1(\u_ROM_CS_TA/u_SR_TA/shift_reg_8 ));
-  u_ROM_CS_TA_u_SR_TA_SLICE_71 \u_ROM_CS_TA/u_SR_TA/SLICE_71 ( 
-    .M1(\u_ROM_CS_TA/u_SR_TA/shift_reg_9 ), 
-    .M0(\u_ROM_CS_TA/u_SR_TA/shift_reg_10 ), 
-    .LSR(\u_ROM_CS_TA/u_SR_TA/load_registered ), .CLK(HI_FREQ_ROM_TIMING_CLK), 
-    .Q0(\u_ROM_CS_TA/u_SR_TA/shift_reg_11 ), 
-    .Q1(\u_ROM_CS_TA/u_SR_TA/shift_reg_10 ));
-  SLICE_72 SLICE_72( .D0(A_c_29), .C0(A_c_31), .B0(A_c_23), .A0(A_c_26), 
-    .M1(\u_ROM_CS_TA/u_SR_TA/shift_reg_13 ), 
-    .M0(\u_ROM_CS_TA/u_SR_TA/shift_reg_12 ), 
-    .LSR(\u_ROM_CS_TA/u_SR_TA/load_registered ), .CLK(HI_FREQ_ROM_TIMING_CLK), 
-    .F0(\u_decode/n12 ), .Q0(\u_ROM_CS_TA/u_SR_TA/shift_reg_13 ), 
-    .Q1(\u_ROM_CS_TA/u_SR_TA/shift_reg_14 ));
-  SLICE_73 SLICE_73( .D1(RAM_CS_END), .C1(int_RAM_CS_N), 
-    .B1(int_RAM_LINE_CS_N), .A1(RAM_LINE_CS_END), .C0(RAM_CS_N_c), 
-    .A0(RW_OUT_c_c), .M1(\u_RAM_CS_TA/u_SR_RAMS_CS/shift_reg_3 ), 
-    .M0(\u_RAM_CS_TA/u_SR_RAMS_CS/shift_reg_2 ), 
-    .LSR(\u_RAM_CS_TA/u_SR_RAMS_CS/shift_reg_7_N_43_0 ), 
-    .CLK(HI_FREQ_TIMING_CLK), .F0(RAM_OE_N_c), 
-    .Q0(\u_RAM_CS_TA/u_SR_RAMS_CS/shift_reg_3 ), .F1(RAM_CS_N_c), 
-    .Q1(\u_RAM_CS_TA/u_SR_RAMS_CS/shift_reg_4 ));
-  SLICE_74 SLICE_74( .D1(A_c_27), .C1(A_c_28), .B1(\u_decode/n433 ), 
-    .D0(int_RAM_LINE_CS_N_N_66), .C0(n704), .B0(TS_N_c), .A0(n700), 
-    .M1(\u_RAM_CS_TA/u_SR_TA/shift_reg_3 ), 
-    .M0(\u_RAM_CS_TA/u_SR_TA/shift_reg_2 ), 
-    .LSR(\u_RAM_CS_TA/u_SR_TA/shift_reg_7_N_43_0 ), .CLK(HI_FREQ_TIMING_CLK), 
-    .F0(CLK_c_enable_6), .Q0(\u_RAM_CS_TA/u_SR_TA/shift_reg_3 ), .F1(n700), 
-    .Q1(\u_RAM_CS_TA/u_SR_TA/shift_reg_4 ));
-  SLICE_75 SLICE_75( .D1(\u_decode/n433 ), .C1(n704), .B1(A_c_28), .A1(A_c_27), 
-    .C0(SIZ0_c), .B0(SIZ1_c), .M1(\u_RAM_CS_TA/u_SR_RAMS_CS/shift_reg_6 ), 
-    .M0(\u_RAM_CS_TA/u_SR_RAMS_CS/shift_reg_4 ), 
-    .LSR(\u_RAM_CS_TA/u_SR_RAMS_CS/shift_reg_7_N_43_0 ), 
-    .CLK(HI_FREQ_TIMING_CLK), .F0(n704), 
-    .Q0(\u_RAM_CS_TA/u_SR_RAMS_CS/shift_reg_5 ), .F1(n698), .Q1(RAM_CS_END));
-  SLICE_76 SLICE_76( .D1(\u_RAM_Line_CS_TA/RAM_LINE_TA_END ), 
-    .C1(int_RAM_LINE_CS_N), .D0(RAM_TA_END), .C0(RAM_LINE_TA_N), .B0(ROM_TA_N), 
-    .A0(int_RAM_CS_N), .M1(\u_RAM_CS_TA/u_SR_TA/shift_reg_1 ), 
-    .M0(\u_RAM_CS_TA/u_SR_TA/shift_reg_0 ), 
-    .LSR(\u_RAM_CS_TA/u_SR_TA/shift_reg_7_N_43_0 ), .CLK(HI_FREQ_TIMING_CLK), 
-    .F0(TA_N_c), .Q0(\u_RAM_CS_TA/u_SR_TA/shift_reg_1 ), .F1(RAM_LINE_TA_N), 
-    .Q1(\u_RAM_CS_TA/u_SR_TA/shift_reg_2 ));
-  SLICE_77 SLICE_77( .D1(\u_RAM_Line_CS_TA/state_2 ), .C1(n704), .B1(n700), 
-    .A1(\u_RAM_Line_CS_TA/n705 ), .C0(\u_RAM_Line_CS_TA/state_1 ), 
-    .B0(\u_RAM_Line_CS_TA/state_0 ), .M0(RW_OUT_c_c), .CE(EARLY_CLK_enable_1), 
-    .CLK(EARLY_CLK), .F0(\u_RAM_Line_CS_TA/n705 ), 
-    .Q0(\u_RAM_CS_TA/sampledRW ), .F1(\u_RAM_Line_CS_TA/CLK_c_enable_3 ));
-  SLICE_78 SLICE_78( .D1(TS_N_c), .C1(A_c_27), .B1(A_c_28), 
-    .A1(\u_decode/n433 ), .D0(A_c_25), .C0(\u_decode/n12 ), .B0(A_c_24), 
-    .A0(A_c_30), .M1(\u_RAM_CS_TA/u_SR_RAMS_CS/shift_reg_1 ), 
-    .M0(\u_RAM_CS_TA/u_SR_RAMS_CS/shift_reg_0 ), 
-    .LSR(\u_RAM_CS_TA/u_SR_RAMS_CS/shift_reg_7_N_43_0 ), 
-    .CLK(HI_FREQ_TIMING_CLK), .F0(\u_decode/n433 ), 
-    .Q0(\u_RAM_CS_TA/u_SR_RAMS_CS/shift_reg_1 ), .F1(CLK_c_enable_4), 
-    .Q1(\u_RAM_CS_TA/u_SR_RAMS_CS/shift_reg_2 ));
-  SLICE_79 SLICE_79( .D1(ROM_CS_END), .B1(RW_OUT_c_c), 
-    .A1(\u_ROM_CS_TA/int_ROM_CS_N ), .D0(ROM_CS_END), 
-    .A0(\u_ROM_CS_TA/int_ROM_CS_N ), .M1(\u_RAM_CS_TA/loadTA ), 
-    .M0(\u_RAM_CS_TA/loadTA ), .CLK(HI_FREQ_TIMING_CLK), 
-    .F0(ROM_BUFFER_OE_N_c), .Q0(\u_RAM_CS_TA/u_SR_RAMS_CS/load_half ), 
-    .F1(ROM_OE_N_c), .Q1(\u_RAM_CS_TA/u_SR_TA/load_half ));
-  u_RAM_CS_TA_u_SR_TA_SLICE_85 \u_RAM_CS_TA/u_SR_TA/SLICE_85 ( 
-    .M1(\u_RAM_CS_TA/u_SR_TA/shift_reg_4 ), 
-    .M0(\u_RAM_CS_TA/u_SR_TA/shift_reg_5 ), 
-    .LSR(\u_RAM_CS_TA/u_SR_TA/shift_reg_7_N_43_0 ), .CLK(HI_FREQ_TIMING_CLK), 
-    .Q0(\u_RAM_CS_TA/u_SR_TA/shift_reg_6 ), 
-    .Q1(\u_RAM_CS_TA/u_SR_TA/shift_reg_5 ));
-  u_RAM_Line_CS_TA_u_SR_LINE_RAMS_CS_SLICE_88 
-    \u_RAM_Line_CS_TA/u_SR_LINE_RAMS_CS/SLICE_88 ( 
-    .M1(\u_RAM_Line_CS_TA/u_SR_LINE_RAMS_CS/shift_reg_6 ), 
-    .M0(\u_RAM_Line_CS_TA/u_SR_LINE_RAMS_CS/shift_reg_7 ), 
-    .LSR(\u_RAM_Line_CS_TA/u_SR_LINE_RAMS_CS/shift_reg_15_N_117_0 ), 
-    .CLK(HI_FREQ_TIMING_CLK), 
-    .Q0(\u_RAM_Line_CS_TA/u_SR_LINE_RAMS_CS/shift_reg_8 ), 
-    .Q1(\u_RAM_Line_CS_TA/u_SR_LINE_RAMS_CS/shift_reg_7 ));
-  u_RAM_Line_CS_TA_u_SR_LINE_TA_SLICE_91 
-    \u_RAM_Line_CS_TA/u_SR_LINE_TA/SLICE_91 ( 
-    .M1(\u_RAM_Line_CS_TA/u_SR_LINE_TA/shift_reg_14 ), 
-    .M0(\u_RAM_Line_CS_TA/u_SR_LINE_TA/shift_reg_1 ), 
-    .LSR(\u_RAM_Line_CS_TA/u_SR_LINE_TA/shift_reg_15_N_117_0 ), 
-    .CLK(HI_FREQ_TIMING_CLK), .Q0(\u_RAM_Line_CS_TA/u_SR_LINE_TA/shift_reg_2 ), 
-    .Q1(\u_RAM_Line_CS_TA/RAM_LINE_TA_END ));
-  u_RAM_Line_CS_TA_u_SR_LINE_TA_SLICE_92 
-    \u_RAM_Line_CS_TA/u_SR_LINE_TA/SLICE_92 ( 
-    .M1(\u_RAM_Line_CS_TA/u_SR_LINE_TA/shift_reg_2 ), 
-    .M0(\u_RAM_Line_CS_TA/u_SR_LINE_TA/shift_reg_3 ), 
-    .LSR(\u_RAM_Line_CS_TA/u_SR_LINE_TA/shift_reg_15_N_117_0 ), 
-    .CLK(HI_FREQ_TIMING_CLK), .Q0(\u_RAM_Line_CS_TA/u_SR_LINE_TA/shift_reg_4 ), 
-    .Q1(\u_RAM_Line_CS_TA/u_SR_LINE_TA/shift_reg_3 ));
-  u_RAM_Line_CS_TA_u_SR_LINE_TA_SLICE_93 
-    \u_RAM_Line_CS_TA/u_SR_LINE_TA/SLICE_93 ( 
-    .M1(\u_RAM_Line_CS_TA/u_SR_LINE_TA/shift_reg_4 ), 
-    .M0(\u_RAM_Line_CS_TA/u_SR_LINE_TA/shift_reg_5 ), 
-    .LSR(\u_RAM_Line_CS_TA/u_SR_LINE_TA/shift_reg_15_N_117_0 ), 
-    .CLK(HI_FREQ_TIMING_CLK), .Q0(\u_RAM_Line_CS_TA/u_SR_LINE_TA/shift_reg_6 ), 
-    .Q1(\u_RAM_Line_CS_TA/u_SR_LINE_TA/shift_reg_5 ));
-  u_RAM_Line_CS_TA_u_SR_LINE_TA_SLICE_94 
-    \u_RAM_Line_CS_TA/u_SR_LINE_TA/SLICE_94 ( 
-    .M1(\u_RAM_Line_CS_TA/u_SR_LINE_TA/shift_reg_6 ), 
-    .M0(\u_RAM_Line_CS_TA/u_SR_LINE_TA/shift_reg_7 ), 
-    .LSR(\u_RAM_Line_CS_TA/u_SR_LINE_TA/shift_reg_15_N_117_0 ), 
-    .CLK(HI_FREQ_TIMING_CLK), .Q0(\u_RAM_Line_CS_TA/u_SR_LINE_TA/shift_reg_8 ), 
-    .Q1(\u_RAM_Line_CS_TA/u_SR_LINE_TA/shift_reg_7 ));
-  u_RAM_Line_CS_TA_u_SR_LINE_TA_SLICE_95 
-    \u_RAM_Line_CS_TA/u_SR_LINE_TA/SLICE_95 ( 
-    .M1(\u_RAM_Line_CS_TA/u_SR_LINE_TA/shift_reg_0 ), 
-    .M0(\u_RAM_Line_CS_TA/u_SR_LINE_TA/shift_reg_9 ), 
-    .LSR(\u_RAM_Line_CS_TA/u_SR_LINE_TA/shift_reg_15_N_117_0 ), 
-    .CLK(HI_FREQ_TIMING_CLK), 
-    .Q0(\u_RAM_Line_CS_TA/u_SR_LINE_TA/shift_reg_10 ), 
-    .Q1(\u_RAM_Line_CS_TA/u_SR_LINE_TA/shift_reg_1 ));
-  u_RAM_Line_CS_TA_u_SR_LINE_TA_SLICE_96 
-    \u_RAM_Line_CS_TA/u_SR_LINE_TA/SLICE_96 ( 
-    .M1(\u_RAM_Line_CS_TA/u_SR_LINE_TA/shift_reg_10 ), 
-    .M0(\u_RAM_Line_CS_TA/u_SR_LINE_TA/shift_reg_11 ), 
-    .LSR(\u_RAM_Line_CS_TA/u_SR_LINE_TA/shift_reg_15_N_117_0 ), 
-    .CLK(HI_FREQ_TIMING_CLK), 
-    .Q0(\u_RAM_Line_CS_TA/u_SR_LINE_TA/shift_reg_12 ), 
-    .Q1(\u_RAM_Line_CS_TA/u_SR_LINE_TA/shift_reg_11 ));
-  u_RAM_Line_CS_TA_u_SR_LINE_TA_SLICE_97 
-    \u_RAM_Line_CS_TA/u_SR_LINE_TA/SLICE_97 ( 
-    .M1(\u_RAM_Line_CS_TA/u_SR_LINE_TA/shift_reg_12 ), 
-    .M0(\u_RAM_Line_CS_TA/u_SR_LINE_TA/shift_reg_13 ), 
-    .LSR(\u_RAM_Line_CS_TA/u_SR_LINE_TA/shift_reg_15_N_117_0 ), 
-    .CLK(HI_FREQ_TIMING_CLK), 
-    .Q0(\u_RAM_Line_CS_TA/u_SR_LINE_TA/shift_reg_14 ), 
-    .Q1(\u_RAM_Line_CS_TA/u_SR_LINE_TA/shift_reg_13 ));
-  u_RAM_Line_CS_TA_u_SR_LINE_TA_SLICE_98 
-    \u_RAM_Line_CS_TA/u_SR_LINE_TA/SLICE_98 ( 
-    .M0(\u_RAM_Line_CS_TA/u_SR_LINE_TA/shift_reg_15_N_117_0 ), 
-    .CLK(HI_FREQ_TIMING_CLK), .Q0(\u_RAM_Line_CS_TA/u_SR_LINE_TA/shift_reg_0 ));
-  u_ROM_CS_TA_u_SR_TA_SLICE_104 \u_ROM_CS_TA/u_SR_TA/SLICE_104 ( 
-    .M0(\u_ROM_CS_TA/u_SR_TA/shift_reg_11 ), 
-    .LSR(\u_ROM_CS_TA/u_SR_TA/load_registered ), .CLK(HI_FREQ_ROM_TIMING_CLK), 
-    .Q0(\u_ROM_CS_TA/u_SR_TA/shift_reg_12 ));
-  A_28_ \A[28]_I ( .PADDI(A_c_28), .A28(A[28]));
-  A_29_ \A[29]_I ( .PADDI(A_c_29), .A29(A[29]));
-  A_30_ \A[30]_I ( .PADDI(A_c_30), .A30(A[30]));
-  ROM_CS_N ROM_CS_N_I( .PADDO(ROM_BUFFER_OE_N_c), .ROM_CS_N(ROM_CS_N));
-  RAM_OE_N RAM_OE_N_I( .PADDO(RAM_OE_N_c), .RAM_OE_N(RAM_OE_N));
-  RAM_CS_N RAM_CS_N_I( .PADDO(RAM_CS_N_c), .RAM_CS_N(RAM_CS_N));
-  CLA_N CLA_N_I( .PADDO(CLA_N_c), .CLA_N(CLA_N));
-  A_31_ \A[31]_I ( .PADDI(A_c_31), .A31(A[31]));
-  RST RST_I( .PADDI(RST_c), .RST(RST));
-  ROM_BUFFER_OE_N ROM_BUFFER_OE_N_I( .PADDO(ROM_BUFFER_OE_N_c), 
-    .ROM_BUFFER_OE_N(ROM_BUFFER_OE_N));
-  A_23_ \A[23]_I ( .PADDI(A_c_23), .A23(A[23]));
-  A_24_ \A[24]_I ( .PADDI(A_c_24), .A24(A[24]));
+  u_RAM_TIMING_SLICE_0 \u_RAM_TIMING/SLICE_0 ( .D0(\u_RAM_TIMING/n538 ), 
+    .A0(\u_RAM_TIMING/cs_8 ), .DI0(\u_RAM_TIMING/n89 ), 
+    .CE(\u_RAM_TIMING/HI_FREQ_TIMING_CLK_enable_13 ), 
+    .LSR(\u_RAM_TIMING/n347 ), .CLK(HI_FREQ_TIMING_CLK), 
+    .F0(\u_RAM_TIMING/n89 ), .Q0(RAM_CS_N_c));
+  u_RAM_TIMING_SLICE_1 \u_RAM_TIMING/SLICE_1 ( .D0(\u_RAM_TIMING/n538 ), 
+    .B0(\u_RAM_TIMING/oe_8 ), .DI0(\u_RAM_TIMING/n99 ), 
+    .CE(\u_RAM_TIMING/HI_FREQ_TIMING_CLK_enable_13 ), 
+    .LSR(\u_RAM_TIMING/n347 ), .CLK(HI_FREQ_TIMING_CLK), 
+    .F0(\u_RAM_TIMING/n99 ), .Q0(RAM_OE_N_c));
+  u_RAM_TIMING_SLICE_2 \u_RAM_TIMING/SLICE_2 ( .D0(\u_RAM_TIMING/n538 ), 
+    .C0(\u_RAM_TIMING/ta_8 ), .DI0(\u_RAM_TIMING/n109 ), 
+    .CE(\u_RAM_TIMING/HI_FREQ_TIMING_CLK_enable_13 ), 
+    .LSR(\u_RAM_TIMING/n347 ), .CLK(HI_FREQ_TIMING_CLK), 
+    .F0(\u_RAM_TIMING/n109 ), .Q0(TA_N_c));
+  SLICE_3 SLICE_3( .D1(A_c_25), .C1(A_c_29), .B1(A_c_26), .A1(A_c_28), 
+    .D0(\u_decode/n15 ), .C0(A_c_24), .B0(A_c_23), .A0(\u_decode/n14 ), 
+    .DI0(RAM_ADDR_N_4), .LSR(TS_N_c), .CLK(EARLY_CLK), .F0(RAM_ADDR_N_4), 
+    .Q0(startRAM), .F1(\u_decode/n15 ));
+  u_RAM_TIMING_SLICE_4 \u_RAM_TIMING/SLICE_4 ( .B0(startRAM), 
+    .A0(\u_RAM_TIMING/cs_7 ), .DI0(\u_RAM_TIMING/n344 ), 
+    .LSR(\u_RAM_TIMING/oe_8_N_66_6 ), .CLK(HI_FREQ_TIMING_CLK), 
+    .F0(\u_RAM_TIMING/n344 ), .Q0(\u_RAM_TIMING/cs_7 ));
+  u_RAM_TIMING_SLICE_5 \u_RAM_TIMING/SLICE_5 ( .C0(\u_RAM_TIMING/n538 ), 
+    .A0(\u_RAM_TIMING/cs_7 ), .DI0(\u_RAM_TIMING/n90 ), 
+    .CE(\u_RAM_TIMING/HI_FREQ_TIMING_CLK_enable_13 ), 
+    .LSR(\u_RAM_TIMING/n347 ), .CLK(HI_FREQ_TIMING_CLK), 
+    .F0(\u_RAM_TIMING/n90 ), .Q0(\u_RAM_TIMING/cs_8 ));
+  u_RAM_TIMING_SLICE_6 \u_RAM_TIMING/SLICE_6 ( .D0(startRAM), 
+    .A0(\u_RAM_TIMING/oe_6 ), .DI0(\u_RAM_TIMING/n342 ), 
+    .LSR(\u_RAM_TIMING/oe_8_N_66_6 ), .CLK(HI_FREQ_TIMING_CLK), 
+    .F0(\u_RAM_TIMING/n342 ), .Q0(\u_RAM_TIMING/oe_6 ));
+  u_RAM_TIMING_SLICE_7 \u_RAM_TIMING/SLICE_7 ( .D1(\u_RAM_TIMING/n538 ), 
+    .A1(\u_RAM_TIMING/oe_7 ), .D0(\u_RAM_TIMING/n538 ), 
+    .A0(\u_RAM_TIMING/oe_6 ), .DI1(\u_RAM_TIMING/n100 ), 
+    .DI0(\u_RAM_TIMING/n101 ), 
+    .CE(\u_RAM_TIMING/HI_FREQ_TIMING_CLK_enable_13 ), 
+    .LSR(\u_RAM_TIMING/n347 ), .CLK(HI_FREQ_TIMING_CLK), 
+    .F0(\u_RAM_TIMING/n101 ), .Q0(\u_RAM_TIMING/oe_7 ), 
+    .F1(\u_RAM_TIMING/n100 ), .Q1(\u_RAM_TIMING/oe_8 ));
+  u_RAM_TIMING_SLICE_8 \u_RAM_TIMING/SLICE_8 ( .D1(startRAM), 
+    .A1(\u_RAM_TIMING/oe_8_N_66_6 ), .D0(startRAM), .B0(\u_RAM_TIMING/n538 ), 
+    .A0(\u_RAM_TIMING/oe_8_N_66_6 ), .DI0(\u_RAM_TIMING/n291 ), 
+    .CLK(HI_FREQ_TIMING_CLK), .F0(\u_RAM_TIMING/n291 ), 
+    .Q0(\u_RAM_TIMING/oe_8_N_66_6 ), .F1(\u_RAM_TIMING/n347 ));
+  u_RAM_TIMING_SLICE_9 \u_RAM_TIMING/SLICE_9 ( .D0(\u_RAM_TIMING/oe_8_N_66_6 ), 
+    .A0(\u_RAM_TIMING/remaining_0 ), .DI0(\u_RAM_TIMING/remaining_3_N_52_0 ), 
+    .CE(\u_RAM_TIMING/HI_FREQ_TIMING_CLK_enable_13 ), .CLK(HI_FREQ_TIMING_CLK), 
+    .F0(\u_RAM_TIMING/remaining_3_N_52_0 ), .Q0(\u_RAM_TIMING/remaining_0 ));
+  SLICE_10 SLICE_10( .D0(\u_RAM_TIMING/remaining_0 ), 
+    .A0(\u_RAM_TIMING/remaining_1 ), .DI0(\u_RAM_TIMING/n45 ), 
+    .CE(\u_RAM_TIMING/HI_FREQ_TIMING_CLK_enable_13 ), 
+    .LSR(\u_RAM_TIMING/n347 ), .CLK(HI_FREQ_TIMING_CLK), 
+    .F0(\u_RAM_TIMING/n45 ), .Q0(\u_RAM_TIMING/remaining_1 ), .F1(GND_net));
+  u_RAM_TIMING_SLICE_11 \u_RAM_TIMING/SLICE_11 ( 
+    .D1(\u_RAM_TIMING/remaining_0 ), .B1(\u_RAM_TIMING/remaining_1 ), 
+    .D0(\u_RAM_TIMING/n538 ), .C0(\u_RAM_TIMING/n4 ), 
+    .B0(\u_RAM_TIMING/oe_8_N_66_6 ), .A0(\u_RAM_TIMING/remaining_2 ), 
+    .DI0(\u_RAM_TIMING/remaining_3_N_52_2 ), 
+    .CE(\u_RAM_TIMING/HI_FREQ_TIMING_CLK_enable_13 ), .CLK(HI_FREQ_TIMING_CLK), 
+    .F0(\u_RAM_TIMING/remaining_3_N_52_2 ), .Q0(\u_RAM_TIMING/remaining_2 ), 
+    .F1(\u_RAM_TIMING/n4 ));
+  u_RAM_TIMING_SLICE_12 \u_RAM_TIMING/SLICE_12 ( 
+    .D1(\u_RAM_TIMING/remaining_0 ), .C1(\u_RAM_TIMING/remaining_3 ), 
+    .B1(\u_RAM_TIMING/remaining_1 ), .A1(\u_RAM_TIMING/remaining_2 ), 
+    .D0(\u_RAM_TIMING/n4 ), .C0(\u_RAM_TIMING/remaining_3 ), 
+    .B0(\u_RAM_TIMING/n538 ), .A0(\u_RAM_TIMING/remaining_2 ), 
+    .DI0(\u_RAM_TIMING/n43 ), .CE(\u_RAM_TIMING/HI_FREQ_TIMING_CLK_enable_13 ), 
+    .LSR(\u_RAM_TIMING/n347 ), .CLK(HI_FREQ_TIMING_CLK), 
+    .F0(\u_RAM_TIMING/n43 ), .Q0(\u_RAM_TIMING/remaining_3 ), 
+    .F1(\u_RAM_TIMING/n538 ));
+  u_RAM_TIMING_SLICE_13 \u_RAM_TIMING/SLICE_13 ( .D1(startRAM), 
+    .C1(\u_RAM_TIMING/oe_8_N_66_6 ), .D0(startRAM), .A0(\u_RAM_TIMING/ta_5 ), 
+    .DI0(\u_RAM_TIMING/n340 ), .LSR(\u_RAM_TIMING/oe_8_N_66_6 ), 
+    .CLK(HI_FREQ_TIMING_CLK), .F0(\u_RAM_TIMING/n340 ), 
+    .Q0(\u_RAM_TIMING/ta_5 ), .F1(\u_RAM_TIMING/HI_FREQ_TIMING_CLK_enable_13 ));
+  u_RAM_TIMING_SLICE_14 \u_RAM_TIMING/SLICE_14 ( .B1(\u_RAM_TIMING/n538 ), 
+    .A1(\u_RAM_TIMING/ta_6 ), .C0(\u_RAM_TIMING/ta_5 ), 
+    .B0(\u_RAM_TIMING/n538 ), .DI1(\u_RAM_TIMING/n111 ), 
+    .DI0(\u_RAM_TIMING/n112 ), 
+    .CE(\u_RAM_TIMING/HI_FREQ_TIMING_CLK_enable_13 ), 
+    .LSR(\u_RAM_TIMING/n347 ), .CLK(HI_FREQ_TIMING_CLK), 
+    .F0(\u_RAM_TIMING/n112 ), .Q0(\u_RAM_TIMING/ta_6 ), 
+    .F1(\u_RAM_TIMING/n111 ), .Q1(\u_RAM_TIMING/ta_7 ));
+  SLICE_15 SLICE_15( .C1(A_c_27), .B1(A_c_30), .A1(A_c_31), 
+    .D0(\u_RAM_TIMING/n538 ), .B0(\u_RAM_TIMING/ta_7 ), 
+    .DI0(\u_RAM_TIMING/n110 ), 
+    .CE(\u_RAM_TIMING/HI_FREQ_TIMING_CLK_enable_13 ), 
+    .LSR(\u_RAM_TIMING/n347 ), .CLK(HI_FREQ_TIMING_CLK), 
+    .F0(\u_RAM_TIMING/n110 ), .Q0(\u_RAM_TIMING/ta_8 ), .F1(\u_decode/n14 ));
   A_25_ \A[25]_I ( .PADDI(A_c_25), .A25(A[25]));
   A_26_ \A[26]_I ( .PADDI(A_c_26), .A26(A[26]));
-  TA_N TA_N_I( .PADDO(TA_N_c), .TA_N(TA_N));
-  A_27_ \A[27]_I ( .PADDI(A_c_27), .A27(A[27]));
-  RW_OUT RW_OUT_I( .PADDO(RW_OUT_c_c), .RW_OUT(RW_OUT));
-  ROM_OE_N ROM_OE_N_I( .PADDO(ROM_OE_N_c), .ROM_OE_N(ROM_OE_N));
-  LOCK LOCK_I( .PADDO(LOCK_c), .LOCK(LOCK));
-  SIZ1 SIZ1_I( .PADDI(SIZ1_c), .SIZ1(SIZ1));
-  SIZ0 SIZ0_I( .PADDI(SIZ0_c), .SIZ0(SIZ0));
+  A_28_ \A[28]_I ( .PADDI(A_c_28), .A28(A[28]));
   RW_IN RW_IN_I( .PADDI(RW_OUT_c_c), .RW_IN(RW_IN));
   TS_N TS_N_I( .PADDI(TS_N_c), .TS_N(TS_N));
   CLK CLK_I( .PADDI(CLK_c), .CLK(CLK));
+  A_23_ \A[23]_I ( .PADDI(A_c_23), .A23(A[23]));
+  A_24_ \A[24]_I ( .PADDI(A_c_24), .A24(A[24]));
+  CLA_N CLA_N_I( .PADDO(GND_net), .CLA_N(CLA_N));
+  A_27_ \A[27]_I ( .PADDI(A_c_27), .A27(A[27]));
+  TA_N TA_N_I( .PADDO(TA_N_c), .TA_N(TA_N));
+  ROM_CS_N ROM_CS_N_I( .PADDO(GND_net), .ROM_CS_N(ROM_CS_N));
+  A_29_ \A[29]_I ( .PADDI(A_c_29), .A29(A[29]));
+  A_30_ \A[30]_I ( .PADDI(A_c_30), .A30(A[30]));
+  A_31_ \A[31]_I ( .PADDI(A_c_31), .A31(A[31]));
+  RAM_OE_N RAM_OE_N_I( .PADDO(RAM_OE_N_c), .RAM_OE_N(RAM_OE_N));
+  RST RST_I( .PADDI(RST_c), .RST(RST));
+  RAM_CS_N RAM_CS_N_I( .PADDO(RAM_CS_N_c), .RAM_CS_N(RAM_CS_N));
+  ROM_BUFFER_OE_N ROM_BUFFER_OE_N_I( .PADDO(GND_net), 
+    .ROM_BUFFER_OE_N(ROM_BUFFER_OE_N));
+  ROM_OE_N ROM_OE_N_I( .PADDO(GND_net), .ROM_OE_N(ROM_OE_N));
+  RW_OUT RW_OUT_I( .PADDO(RW_OUT_c_c), .RW_OUT(RW_OUT));
+  LOCK LOCK_I( .PADDO(LOCK_c), .LOCK(LOCK));
   u_ZenPLL_PLLInst_0 \u_ZenPLL/PLLInst_0 ( .CLKI(CLK_c), 
     .CLKFB(\u_ZenPLL/CLKOP ), .RST(RST_c), .LOCK(LOCK_c), 
-    .CLKOS3(HI_FREQ_TIMING_CLK), .CLKOS2(HI_FREQ_ROM_TIMING_CLK), 
-    .CLKOS(EARLY_CLK), .CLKOP(\u_ZenPLL/CLKOP ));
+    .CLKOS3(HI_FREQ_TIMING_CLK), .CLKOS(EARLY_CLK), .CLKOP(\u_ZenPLL/CLKOP ));
   VHI VHI_INST( .Z(VCCI));
   PUR PUR_INST( .PUR(VCCI));
   GSR GSR_INST( .GSR(VCCI));
 endmodule
 
-module SLICE_0 ( input D1, C1, A1, D0, C0, B0, A0, DI0, M1, CLK, output F0, Q0, 
-    F1, Q1 );
-  wire   GNDI, VCCI, DI0_dly, CLK_dly, M1_dly;
-
-  lut4 \u_RAM_Line_CS_TA/state_1__bdd_3_lut ( .A(A1), .B(GNDI), .C(C1), .D(D1), 
-    .Z(F1));
-  gnd DRIVEGND( .PWR0(GNDI));
-  lut40001 \u_RAM_Line_CS_TA/int_CLA_N_keep_I_0_62_4_lut ( .A(A0), .B(B0), 
-    .C(C0), .D(D0), .Z(F0));
-  vmuxregsre \u_ROM_CS_TA/loadCS_30 ( .D0(M1_dly), .D1(VCCI), .SD(GNDI), 
-    .SP(VCCI), .CK(CLK_dly), .LSR(GNDI), .Q(Q1));
-  vcc DRIVEVCC( .PWR1(VCCI));
-  vmuxregsre \u_RAM_Line_CS_TA/int_CLA_N_47 ( .D0(VCCI), .D1(DI0_dly), 
-    .SD(VCCI), .SP(VCCI), .CK(CLK_dly), .LSR(GNDI), .Q(Q0));
-
-  specify
-    (D1 => F1) = (0:0:0,0:0:0);
-    (C1 => F1) = (0:0:0,0:0:0);
-    (A1 => F1) = (0:0:0,0:0:0);
-    (D0 => F0) = (0:0:0,0:0:0);
-    (C0 => F0) = (0:0:0,0:0:0);
-    (B0 => F0) = (0:0:0,0:0:0);
-    (A0 => F0) = (0:0:0,0:0:0);
-    (CLK => Q0) = (0:0:0,0:0:0);
-    (CLK => Q1) = (0:0:0,0:0:0);
-    $setuphold (posedge CLK, DI0, 0:0:0, 0:0:0,,,, CLK_dly, DI0_dly);
-    $setuphold (posedge CLK, M1, 0:0:0, 0:0:0,,,, CLK_dly, M1_dly);
-    $width (posedge CLK, 0:0:0);
-    $width (negedge CLK, 0:0:0);
-  endspecify
-
-endmodule
-
-module lut4 ( input A, B, C, D, output Z );
-
-  ROM16X1A #(16'hAFFF) INST10( .AD0(A), .AD1(B), .AD2(C), .AD3(D), .DO0(Z));
-endmodule
-
-module gnd ( output PWR0 );
-
-  VLO INST1( .Z(PWR0));
-endmodule
-
-module lut40001 ( input A, B, C, D, output Z );
-
-  ROM16X1A #(16'h8CAA) INST10( .AD0(A), .AD1(B), .AD2(C), .AD3(D), .DO0(Z));
-endmodule
-
-module vmuxregsre ( input D0, D1, SD, SP, CK, LSR, output Q );
-
-  FL1P3DX INST01( .D0(D0), .D1(D1), .SP(SP), .CK(CK), .SD(SD), .CD(LSR), .Q(Q));
-  defparam INST01.GSR = "DISABLED";
-endmodule
-
-module vcc ( output PWR1 );
-
-  VHI INST1( .Z(PWR1));
-endmodule
-
-module u_RAM_CS_TA_u_SR_TA_SLICE_3 ( input M0, LSR, CLK, output Q0 );
-  wire   VCCI, GNDI, M0_dly, CLK_dly, LSR_dly;
-
-  vmuxregsre0002 \u_RAM_CS_TA/u_SR_TA/shift_reg_i7 ( .D0(M0_dly), .D1(VCCI), 
-    .SD(GNDI), .SP(VCCI), .CK(CLK_dly), .LSR(LSR_dly), .Q(Q0));
-  vcc DRIVEVCC( .PWR1(VCCI));
-  gnd DRIVEGND( .PWR0(GNDI));
-
-  specify
-    (CLK => Q0) = (0:0:0,0:0:0);
-    $setuphold (posedge CLK, M0, 0:0:0, 0:0:0,,,, CLK_dly, M0_dly);
-    $setuphold (posedge CLK, LSR, 0:0:0, 0:0:0,,,, CLK_dly, LSR_dly);
-    $width (posedge LSR, 0:0:0);
-    $width (negedge LSR, 0:0:0);
-    $width (posedge CLK, 0:0:0);
-    $width (negedge CLK, 0:0:0);
-  endspecify
-
-endmodule
-
-module vmuxregsre0002 ( input D0, D1, SD, SP, CK, LSR, output Q );
-
-  FL1P3IY INST01( .D0(D0), .D1(D1), .SP(SP), .CK(CK), .SD(SD), .CD(LSR), .Q(Q));
-  defparam INST01.GSR = "DISABLED";
-endmodule
-
-module SLICE_6 ( input D1, C1, B1, A1, D0, C0, B0, A0, DI0, M1, CLK, output F0, 
-    Q0, F1, Q1 );
-  wire   VCCI, GNDI, DI0_dly, CLK_dly, M1_dly;
-
-  lut40003 i151_2_lut_3_lut_4_lut( .A(A1), .B(B1), .C(C1), .D(D1), .Z(F1));
-  lut40004 i2_3_lut_rep_16_4_lut( .A(A0), .B(B0), .C(C0), .D(D0), .Z(F0));
-  vmuxregsre \u_RAM_CS_TA/loadTA_19 ( .D0(M1_dly), .D1(VCCI), .SD(GNDI), 
-    .SP(VCCI), .CK(CLK_dly), .LSR(GNDI), .Q(Q1));
-  vcc DRIVEVCC( .PWR1(VCCI));
-  gnd DRIVEGND( .PWR0(GNDI));
-  vmuxregsre0005 \u_RAM_CS_TA/int_RAM_CS_N_20 ( .D0(VCCI), .D1(DI0_dly), 
-    .SD(VCCI), .SP(VCCI), .CK(CLK_dly), .LSR(GNDI), .Q(Q0));
-
-  specify
-    (D1 => F1) = (0:0:0,0:0:0);
-    (C1 => F1) = (0:0:0,0:0:0);
-    (B1 => F1) = (0:0:0,0:0:0);
-    (A1 => F1) = (0:0:0,0:0:0);
-    (D0 => F0) = (0:0:0,0:0:0);
-    (C0 => F0) = (0:0:0,0:0:0);
-    (B0 => F0) = (0:0:0,0:0:0);
-    (A0 => F0) = (0:0:0,0:0:0);
-    (CLK => Q0) = (0:0:0,0:0:0);
-    (CLK => Q1) = (0:0:0,0:0:0);
-    $setuphold (posedge CLK, DI0, 0:0:0, 0:0:0,,,, CLK_dly, DI0_dly);
-    $setuphold (posedge CLK, M1, 0:0:0, 0:0:0,,,, CLK_dly, M1_dly);
-    $width (posedge CLK, 0:0:0);
-    $width (negedge CLK, 0:0:0);
-  endspecify
-
-endmodule
-
-module lut40003 ( input A, B, C, D, output Z );
-
-  ROM16X1A #(16'h0008) INST10( .AD0(A), .AD1(B), .AD2(C), .AD3(D), .DO0(Z));
-endmodule
-
-module lut40004 ( input A, B, C, D, output Z );
-
-  ROM16X1A #(16'hFFF8) INST10( .AD0(A), .AD1(B), .AD2(C), .AD3(D), .DO0(Z));
-endmodule
-
-module vmuxregsre0005 ( input D0, D1, SD, SP, CK, LSR, output Q );
-
-  FL1P3BX INST01( .D0(D0), .D1(D1), .SP(SP), .CK(CK), .SD(SD), .PD(LSR), .Q(Q));
-  defparam INST01.GSR = "DISABLED";
-endmodule
-
-module SLICE_7 ( input DI0, CE, LSR, CLK, output F0, Q0 );
+module u_RAM_TIMING_SLICE_0 ( input D0, A0, DI0, CE, LSR, CLK, output F0, Q0 );
   wire   GNDI, VCCI, DI0_dly, CLK_dly, CE_dly, LSR_dly;
 
-  lut40006 m1_lut( .A(GNDI), .B(GNDI), .C(GNDI), .D(GNDI), .Z(F0));
+  lut4 \u_RAM_TIMING/i370_2_lut ( .A(A0), .B(GNDI), .C(GNDI), .D(D0), .Z(F0));
   gnd DRIVEGND( .PWR0(GNDI));
-  vmuxregsre0002 \u_RAM_Line_CS_TA/int_RAM_LINE_CS_N_46 ( .D0(VCCI), 
-    .D1(DI0_dly), .SD(VCCI), .SP(CE_dly), .CK(CLK_dly), .LSR(LSR_dly), .Q(Q0));
+  vmuxregsre \u_RAM_TIMING/cs_i9 ( .D0(VCCI), .D1(DI0_dly), .SD(VCCI), 
+    .SP(CE_dly), .CK(CLK_dly), .LSR(LSR_dly), .Q(Q0));
   vcc DRIVEVCC( .PWR1(VCCI));
 
   specify
+    (D0 => F0) = (0:0:0,0:0:0);
+    (A0 => F0) = (0:0:0,0:0:0);
     (CLK => Q0) = (0:0:0,0:0:0);
     $setuphold (posedge CLK, DI0, 0:0:0, 0:0:0,,,, CLK_dly, DI0_dly);
     $setuphold (posedge CLK, CE, 0:0:0, 0:0:0,,,, CLK_dly, CE_dly);
@@ -647,22 +182,104 @@ module SLICE_7 ( input DI0, CE, LSR, CLK, output F0, Q0 );
 
 endmodule
 
-module lut40006 ( input A, B, C, D, output Z );
+module lut4 ( input A, B, C, D, output Z );
 
-  ROM16X1A #(16'hFFFF) INST10( .AD0(A), .AD1(B), .AD2(C), .AD3(D), .DO0(Z));
+  ROM16X1A #(16'hAAFF) INST10( .AD0(A), .AD1(B), .AD2(C), .AD3(D), .DO0(Z));
 endmodule
 
-module u_ROM_CS_TA_SLICE_8 ( input D0, B0, A0, DI0, LSR, CLK, output F0, Q0 );
-  wire   GNDI, VCCI, DI0_dly, CLK_dly, LSR_dly;
+module gnd ( output PWR0 );
 
-  lut40007 \u_ROM_CS_TA/i341_3_lut ( .A(A0), .B(B0), .C(GNDI), .D(D0), .Z(F0));
+  VLO INST1( .Z(PWR0));
+endmodule
+
+module vmuxregsre ( input D0, D1, SD, SP, CK, LSR, output Q );
+
+  FL1P3IY INST01( .D0(D0), .D1(D1), .SP(SP), .CK(CK), .SD(SD), .CD(LSR), .Q(Q));
+  defparam INST01.GSR = "DISABLED";
+endmodule
+
+module vcc ( output PWR1 );
+
+  VHI INST1( .Z(PWR1));
+endmodule
+
+module u_RAM_TIMING_SLICE_1 ( input D0, B0, DI0, CE, LSR, CLK, output F0, Q0 );
+  wire   GNDI, VCCI, DI0_dly, CLK_dly, CE_dly, LSR_dly;
+
+  lut40001 \u_RAM_TIMING/i360_2_lut ( .A(GNDI), .B(B0), .C(GNDI), .D(D0), 
+    .Z(F0));
   gnd DRIVEGND( .PWR0(GNDI));
-  vmuxregsre0002 \u_ROM_CS_TA/state_29 ( .D0(VCCI), .D1(DI0_dly), .SD(VCCI), 
-    .SP(VCCI), .CK(CLK_dly), .LSR(LSR_dly), .Q(Q0));
+  vmuxregsre \u_RAM_TIMING/oe_i9 ( .D0(VCCI), .D1(DI0_dly), .SD(VCCI), 
+    .SP(CE_dly), .CK(CLK_dly), .LSR(LSR_dly), .Q(Q0));
   vcc DRIVEVCC( .PWR1(VCCI));
 
   specify
     (D0 => F0) = (0:0:0,0:0:0);
+    (B0 => F0) = (0:0:0,0:0:0);
+    (CLK => Q0) = (0:0:0,0:0:0);
+    $setuphold (posedge CLK, DI0, 0:0:0, 0:0:0,,,, CLK_dly, DI0_dly);
+    $setuphold (posedge CLK, CE, 0:0:0, 0:0:0,,,, CLK_dly, CE_dly);
+    $setuphold (posedge CLK, LSR, 0:0:0, 0:0:0,,,, CLK_dly, LSR_dly);
+    $width (posedge LSR, 0:0:0);
+    $width (negedge LSR, 0:0:0);
+    $width (posedge CLK, 0:0:0);
+    $width (negedge CLK, 0:0:0);
+  endspecify
+
+endmodule
+
+module lut40001 ( input A, B, C, D, output Z );
+
+  ROM16X1A #(16'hCCFF) INST10( .AD0(A), .AD1(B), .AD2(C), .AD3(D), .DO0(Z));
+endmodule
+
+module u_RAM_TIMING_SLICE_2 ( input D0, C0, DI0, CE, LSR, CLK, output F0, Q0 );
+  wire   GNDI, VCCI, DI0_dly, CLK_dly, CE_dly, LSR_dly;
+
+  lut40002 \u_RAM_TIMING/i356_2_lut ( .A(GNDI), .B(GNDI), .C(C0), .D(D0), 
+    .Z(F0));
+  gnd DRIVEGND( .PWR0(GNDI));
+  vmuxregsre \u_RAM_TIMING/ta_i9 ( .D0(VCCI), .D1(DI0_dly), .SD(VCCI), 
+    .SP(CE_dly), .CK(CLK_dly), .LSR(LSR_dly), .Q(Q0));
+  vcc DRIVEVCC( .PWR1(VCCI));
+
+  specify
+    (D0 => F0) = (0:0:0,0:0:0);
+    (C0 => F0) = (0:0:0,0:0:0);
+    (CLK => Q0) = (0:0:0,0:0:0);
+    $setuphold (posedge CLK, DI0, 0:0:0, 0:0:0,,,, CLK_dly, DI0_dly);
+    $setuphold (posedge CLK, CE, 0:0:0, 0:0:0,,,, CLK_dly, CE_dly);
+    $setuphold (posedge CLK, LSR, 0:0:0, 0:0:0,,,, CLK_dly, LSR_dly);
+    $width (posedge LSR, 0:0:0);
+    $width (negedge LSR, 0:0:0);
+    $width (posedge CLK, 0:0:0);
+    $width (negedge CLK, 0:0:0);
+  endspecify
+
+endmodule
+
+module lut40002 ( input A, B, C, D, output Z );
+
+  ROM16X1A #(16'hF0FF) INST10( .AD0(A), .AD1(B), .AD2(C), .AD3(D), .DO0(Z));
+endmodule
+
+module SLICE_3 ( input D1, C1, B1, A1, D0, C0, B0, A0, DI0, LSR, CLK, output 
+    F0, Q0, F1 );
+  wire   VCCI, DI0_dly, CLK_dly, LSR_dly;
+
+  lut40003 \u_decode/i6_4_lut ( .A(A1), .B(B1), .C(C1), .D(D1), .Z(F1));
+  lut40004 \u_decode/i452_4_lut ( .A(A0), .B(B0), .C(C0), .D(D0), .Z(F0));
+  vmuxregsre startRAM_12( .D0(VCCI), .D1(DI0_dly), .SD(VCCI), .SP(VCCI), 
+    .CK(CLK_dly), .LSR(LSR_dly), .Q(Q0));
+  vcc DRIVEVCC( .PWR1(VCCI));
+
+  specify
+    (D1 => F1) = (0:0:0,0:0:0);
+    (C1 => F1) = (0:0:0,0:0:0);
+    (B1 => F1) = (0:0:0,0:0:0);
+    (A1 => F1) = (0:0:0,0:0:0);
+    (D0 => F0) = (0:0:0,0:0:0);
+    (C0 => F0) = (0:0:0,0:0:0);
     (B0 => F0) = (0:0:0,0:0:0);
     (A0 => F0) = (0:0:0,0:0:0);
     (CLK => Q0) = (0:0:0,0:0:0);
@@ -676,32 +293,99 @@ module u_ROM_CS_TA_SLICE_8 ( input D0, B0, A0, DI0, LSR, CLK, output F0, Q0 );
 
 endmodule
 
-module lut40007 ( input A, B, C, D, output Z );
+module lut40003 ( input A, B, C, D, output Z );
 
-  ROM16X1A #(16'h33BB) INST10( .AD0(A), .AD1(B), .AD2(C), .AD3(D), .DO0(Z));
+  ROM16X1A #(16'hFFFE) INST10( .AD0(A), .AD1(B), .AD2(C), .AD3(D), .DO0(Z));
 endmodule
 
-module u_RAM_CS_TA_u_SR_RAMS_CS_SLICE_16 ( input D0, C0, A0, DI0, M1, CLK, 
-    output F0, Q0, Q1 );
-  wire   GNDI, VCCI, DI0_dly, CLK_dly, M1_dly;
+module lut40004 ( input A, B, C, D, output Z );
 
-  lut40008 \u_RAM_CS_TA/u_SR_RAMS_CS/mux_8_i7_3_lut ( .A(A0), .B(GNDI), .C(C0), 
-    .D(D0), .Z(F0));
+  ROM16X1A #(16'h0001) INST10( .AD0(A), .AD1(B), .AD2(C), .AD3(D), .DO0(Z));
+endmodule
+
+module u_RAM_TIMING_SLICE_4 ( input B0, A0, DI0, LSR, CLK, output F0, Q0 );
+  wire   GNDI, VCCI, DI0_dly, CLK_dly, LSR_dly;
+
+  lut40005 \u_RAM_TIMING/i292_2_lut ( .A(A0), .B(B0), .C(GNDI), .D(GNDI), 
+    .Z(F0));
   gnd DRIVEGND( .PWR0(GNDI));
-  vmuxregsre0005 \u_RAM_CS_TA/u_SR_RAMS_CS/load_registered_14 ( .D0(M1_dly), 
-    .D1(VCCI), .SD(GNDI), .SP(VCCI), .CK(CLK_dly), .LSR(GNDI), .Q(Q1));
+  vmuxregsre0006 \u_RAM_TIMING/cs_i7 ( .D0(VCCI), .D1(DI0_dly), .SD(VCCI), 
+    .SP(VCCI), .CK(CLK_dly), .LSR(LSR_dly), .Q(Q0));
   vcc DRIVEVCC( .PWR1(VCCI));
-  vmuxregsre \u_RAM_CS_TA/u_SR_RAMS_CS/shift_reg_i6 ( .D0(VCCI), .D1(DI0_dly), 
-    .SD(VCCI), .SP(VCCI), .CK(CLK_dly), .LSR(GNDI), .Q(Q0));
 
   specify
-    (D0 => F0) = (0:0:0,0:0:0);
+    (B0 => F0) = (0:0:0,0:0:0);
+    (A0 => F0) = (0:0:0,0:0:0);
+    (CLK => Q0) = (0:0:0,0:0:0);
+    $setuphold (posedge CLK, DI0, 0:0:0, 0:0:0,,,, CLK_dly, DI0_dly);
+    $setuphold (posedge CLK, LSR, 0:0:0, 0:0:0,,,, CLK_dly, LSR_dly);
+    $width (posedge LSR, 0:0:0);
+    $width (negedge LSR, 0:0:0);
+    $width (posedge CLK, 0:0:0);
+    $width (negedge CLK, 0:0:0);
+  endspecify
+
+endmodule
+
+module lut40005 ( input A, B, C, D, output Z );
+
+  ROM16X1A #(16'h2222) INST10( .AD0(A), .AD1(B), .AD2(C), .AD3(D), .DO0(Z));
+endmodule
+
+module vmuxregsre0006 ( input D0, D1, SD, SP, CK, LSR, output Q );
+
+  FL1P3JY INST01( .D0(D0), .D1(D1), .SP(SP), .CK(CK), .SD(SD), .PD(LSR), .Q(Q));
+  defparam INST01.GSR = "DISABLED";
+endmodule
+
+module u_RAM_TIMING_SLICE_5 ( input C0, A0, DI0, CE, LSR, CLK, output F0, Q0 );
+  wire   GNDI, VCCI, DI0_dly, CLK_dly, CE_dly, LSR_dly;
+
+  lut40007 \u_RAM_TIMING/i369_2_lut ( .A(A0), .B(GNDI), .C(C0), .D(GNDI), 
+    .Z(F0));
+  gnd DRIVEGND( .PWR0(GNDI));
+  vmuxregsre \u_RAM_TIMING/cs_i8 ( .D0(VCCI), .D1(DI0_dly), .SD(VCCI), 
+    .SP(CE_dly), .CK(CLK_dly), .LSR(LSR_dly), .Q(Q0));
+  vcc DRIVEVCC( .PWR1(VCCI));
+
+  specify
     (C0 => F0) = (0:0:0,0:0:0);
     (A0 => F0) = (0:0:0,0:0:0);
     (CLK => Q0) = (0:0:0,0:0:0);
-    (CLK => Q1) = (0:0:0,0:0:0);
     $setuphold (posedge CLK, DI0, 0:0:0, 0:0:0,,,, CLK_dly, DI0_dly);
-    $setuphold (posedge CLK, M1, 0:0:0, 0:0:0,,,, CLK_dly, M1_dly);
+    $setuphold (posedge CLK, CE, 0:0:0, 0:0:0,,,, CLK_dly, CE_dly);
+    $setuphold (posedge CLK, LSR, 0:0:0, 0:0:0,,,, CLK_dly, LSR_dly);
+    $width (posedge LSR, 0:0:0);
+    $width (negedge LSR, 0:0:0);
+    $width (posedge CLK, 0:0:0);
+    $width (negedge CLK, 0:0:0);
+  endspecify
+
+endmodule
+
+module lut40007 ( input A, B, C, D, output Z );
+
+  ROM16X1A #(16'hAFAF) INST10( .AD0(A), .AD1(B), .AD2(C), .AD3(D), .DO0(Z));
+endmodule
+
+module u_RAM_TIMING_SLICE_6 ( input D0, A0, DI0, LSR, CLK, output F0, Q0 );
+  wire   GNDI, VCCI, DI0_dly, CLK_dly, LSR_dly;
+
+  lut40008 \u_RAM_TIMING/i290_2_lut ( .A(A0), .B(GNDI), .C(GNDI), .D(D0), 
+    .Z(F0));
+  gnd DRIVEGND( .PWR0(GNDI));
+  vmuxregsre0006 \u_RAM_TIMING/oe_i6 ( .D0(VCCI), .D1(DI0_dly), .SD(VCCI), 
+    .SP(VCCI), .CK(CLK_dly), .LSR(LSR_dly), .Q(Q0));
+  vcc DRIVEVCC( .PWR1(VCCI));
+
+  specify
+    (D0 => F0) = (0:0:0,0:0:0);
+    (A0 => F0) = (0:0:0,0:0:0);
+    (CLK => Q0) = (0:0:0,0:0:0);
+    $setuphold (posedge CLK, DI0, 0:0:0, 0:0:0,,,, CLK_dly, DI0_dly);
+    $setuphold (posedge CLK, LSR, 0:0:0, 0:0:0,,,, CLK_dly, LSR_dly);
+    $width (posedge LSR, 0:0:0);
+    $width (negedge LSR, 0:0:0);
     $width (posedge CLK, 0:0:0);
     $width (negedge CLK, 0:0:0);
   endspecify
@@ -710,28 +394,58 @@ endmodule
 
 module lut40008 ( input A, B, C, D, output Z );
 
-  ROM16X1A #(16'h0FAA) INST10( .AD0(A), .AD1(B), .AD2(C), .AD3(D), .DO0(Z));
+  ROM16X1A #(16'h00AA) INST10( .AD0(A), .AD1(B), .AD2(C), .AD3(D), .DO0(Z));
 endmodule
 
-module u_RAM_Line_CS_TA_SLICE_25 ( input D1, C1, A1, D0, C0, B0, A0, DI0, CLK, 
-    output F0, Q0, F1 );
+module u_RAM_TIMING_SLICE_7 ( input D1, A1, D0, A0, DI1, DI0, CE, LSR, CLK, 
+    output F0, Q0, F1, Q1 );
+  wire   GNDI, VCCI, DI1_dly, CLK_dly, DI0_dly, CE_dly, LSR_dly;
+
+  lut4 \u_RAM_TIMING/i361_2_lut ( .A(A1), .B(GNDI), .C(GNDI), .D(D1), .Z(F1));
+  gnd DRIVEGND( .PWR0(GNDI));
+  lut4 \u_RAM_TIMING/i362_2_lut ( .A(A0), .B(GNDI), .C(GNDI), .D(D0), .Z(F0));
+  vmuxregsre \u_RAM_TIMING/oe_i8 ( .D0(VCCI), .D1(DI1_dly), .SD(VCCI), 
+    .SP(CE_dly), .CK(CLK_dly), .LSR(LSR_dly), .Q(Q1));
+  vcc DRIVEVCC( .PWR1(VCCI));
+  vmuxregsre \u_RAM_TIMING/oe_i7 ( .D0(VCCI), .D1(DI0_dly), .SD(VCCI), 
+    .SP(CE_dly), .CK(CLK_dly), .LSR(LSR_dly), .Q(Q0));
+
+  specify
+    (D1 => F1) = (0:0:0,0:0:0);
+    (A1 => F1) = (0:0:0,0:0:0);
+    (D0 => F0) = (0:0:0,0:0:0);
+    (A0 => F0) = (0:0:0,0:0:0);
+    (CLK => Q0) = (0:0:0,0:0:0);
+    (CLK => Q1) = (0:0:0,0:0:0);
+    $setuphold (posedge CLK, DI1, 0:0:0, 0:0:0,,,, CLK_dly, DI1_dly);
+    $setuphold (posedge CLK, DI0, 0:0:0, 0:0:0,,,, CLK_dly, DI0_dly);
+    $setuphold (posedge CLK, CE, 0:0:0, 0:0:0,,,, CLK_dly, CE_dly);
+    $setuphold (posedge CLK, LSR, 0:0:0, 0:0:0,,,, CLK_dly, LSR_dly);
+    $width (posedge LSR, 0:0:0);
+    $width (negedge LSR, 0:0:0);
+    $width (posedge CLK, 0:0:0);
+    $width (negedge CLK, 0:0:0);
+  endspecify
+
+endmodule
+
+module u_RAM_TIMING_SLICE_8 ( input D1, A1, D0, B0, A0, DI0, CLK, output F0, 
+    Q0, F1 );
   wire   GNDI, VCCI, DI0_dly, CLK_dly;
 
-  lut40009 \u_RAM_Line_CS_TA/i1_2_lut_rep_19_3_lut ( .A(A1), .B(GNDI), .C(C1), 
-    .D(D1), .Z(F1));
+  lut40009 \u_RAM_TIMING/i295_2_lut ( .A(A1), .B(GNDI), .C(GNDI), .D(D1), 
+    .Z(F1));
   gnd DRIVEGND( .PWR0(GNDI));
-  lut40010 \u_RAM_Line_CS_TA/loadCS_keep_I_0_58_3_lut_4_lut ( .A(A0), .B(B0), 
-    .C(C0), .D(D0), .Z(F0));
-  vmuxregsre \u_RAM_Line_CS_TA/loadCS_44 ( .D0(VCCI), .D1(DI0_dly), .SD(VCCI), 
+  lut40010 \u_RAM_TIMING/i284_3_lut_3_lut ( .A(A0), .B(B0), .C(GNDI), .D(D0), 
+    .Z(F0));
+  vmuxregsre0011 \u_RAM_TIMING/BUSY_34 ( .D0(VCCI), .D1(DI0_dly), .SD(VCCI), 
     .SP(VCCI), .CK(CLK_dly), .LSR(GNDI), .Q(Q0));
   vcc DRIVEVCC( .PWR1(VCCI));
 
   specify
     (D1 => F1) = (0:0:0,0:0:0);
-    (C1 => F1) = (0:0:0,0:0:0);
     (A1 => F1) = (0:0:0,0:0:0);
     (D0 => F0) = (0:0:0,0:0:0);
-    (C0 => F0) = (0:0:0,0:0:0);
     (B0 => F0) = (0:0:0,0:0:0);
     (A0 => F0) = (0:0:0,0:0:0);
     (CLK => Q0) = (0:0:0,0:0:0);
@@ -744,98 +458,66 @@ endmodule
 
 module lut40009 ( input A, B, C, D, output Z );
 
-  ROM16X1A #(16'hFFAF) INST10( .AD0(A), .AD1(B), .AD2(C), .AD3(D), .DO0(Z));
+  ROM16X1A #(16'h5500) INST10( .AD0(A), .AD1(B), .AD2(C), .AD3(D), .DO0(Z));
 endmodule
 
 module lut40010 ( input A, B, C, D, output Z );
 
-  ROM16X1A #(16'hA0AC) INST10( .AD0(A), .AD1(B), .AD2(C), .AD3(D), .DO0(Z));
+  ROM16X1A #(16'hDD88) INST10( .AD0(A), .AD1(B), .AD2(C), .AD3(D), .DO0(Z));
 endmodule
 
-module SLICE_26 ( input D1, C1, B1, A1, D0, C0, B0, A0, DI0, CLK, output F0, 
-    Q0, F1 );
-  wire   VCCI, GNDI, DI0_dly, CLK_dly;
+module vmuxregsre0011 ( input D0, D1, SD, SP, CK, LSR, output Q );
 
-  lut40011 i271_3_lut_4_lut( .A(A1), .B(B1), .C(C1), .D(D1), .Z(F1));
-  lut40012 \u_RAM_Line_CS_TA/loadTA_keep_I_0_56_3_lut_4_lut ( .A(A0), .B(B0), 
-    .C(C0), .D(D0), .Z(F0));
-  vmuxregsre \u_RAM_Line_CS_TA/loadTA_45 ( .D0(VCCI), .D1(DI0_dly), .SD(VCCI), 
-    .SP(VCCI), .CK(CLK_dly), .LSR(GNDI), .Q(Q0));
-  vcc DRIVEVCC( .PWR1(VCCI));
+  FL1P3DX INST01( .D0(D0), .D1(D1), .SP(SP), .CK(CK), .SD(SD), .CD(LSR), .Q(Q));
+  defparam INST01.GSR = "DISABLED";
+endmodule
+
+module u_RAM_TIMING_SLICE_9 ( input D0, A0, DI0, CE, CLK, output F0, Q0 );
+  wire   GNDI, VCCI, DI0_dly, CLK_dly, CE_dly;
+
+  lut40012 \u_RAM_TIMING/i1_2_lut ( .A(A0), .B(GNDI), .C(GNDI), .D(D0), .Z(F0));
   gnd DRIVEGND( .PWR0(GNDI));
+  vmuxregsre0011 \u_RAM_TIMING/remaining_i0 ( .D0(VCCI), .D1(DI0_dly), 
+    .SD(VCCI), .SP(CE_dly), .CK(CLK_dly), .LSR(GNDI), .Q(Q0));
+  vcc DRIVEVCC( .PWR1(VCCI));
 
   specify
-    (D1 => F1) = (0:0:0,0:0:0);
-    (C1 => F1) = (0:0:0,0:0:0);
-    (B1 => F1) = (0:0:0,0:0:0);
-    (A1 => F1) = (0:0:0,0:0:0);
     (D0 => F0) = (0:0:0,0:0:0);
-    (C0 => F0) = (0:0:0,0:0:0);
-    (B0 => F0) = (0:0:0,0:0:0);
     (A0 => F0) = (0:0:0,0:0:0);
     (CLK => Q0) = (0:0:0,0:0:0);
     $setuphold (posedge CLK, DI0, 0:0:0, 0:0:0,,,, CLK_dly, DI0_dly);
+    $setuphold (posedge CLK, CE, 0:0:0, 0:0:0,,,, CLK_dly, CE_dly);
     $width (posedge CLK, 0:0:0);
     $width (negedge CLK, 0:0:0);
   endspecify
 
-endmodule
-
-module lut40011 ( input A, B, C, D, output Z );
-
-  ROM16X1A #(16'hFBBB) INST10( .AD0(A), .AD1(B), .AD2(C), .AD3(D), .DO0(Z));
 endmodule
 
 module lut40012 ( input A, B, C, D, output Z );
 
-  ROM16X1A #(16'hA3A0) INST10( .AD0(A), .AD1(B), .AD2(C), .AD3(D), .DO0(Z));
+  ROM16X1A #(16'h5500) INST10( .AD0(A), .AD1(B), .AD2(C), .AD3(D), .DO0(Z));
 endmodule
 
-module u_RAM_Line_CS_TA_SLICE_27 ( input M0, CE, CLK, output Q0 );
-  wire   VCCI, GNDI, M0_dly, CLK_dly, CE_dly;
+module SLICE_10 ( input D0, A0, DI0, CE, LSR, CLK, output F0, Q0, F1 );
+  wire   GNDI, VCCI, DI0_dly, CLK_dly, CE_dly, LSR_dly;
 
-  vmuxregsre0005 \u_RAM_Line_CS_TA/sampledRW_48 ( .D0(M0_dly), .D1(VCCI), 
-    .SD(GNDI), .SP(CE_dly), .CK(CLK_dly), .LSR(GNDI), .Q(Q0));
-  vcc DRIVEVCC( .PWR1(VCCI));
+  lut40013 i1( .A(GNDI), .B(GNDI), .C(GNDI), .D(GNDI), .Z(F1));
   gnd DRIVEGND( .PWR0(GNDI));
-
-  specify
-    (CLK => Q0) = (0:0:0,0:0:0);
-    $setuphold (posedge CLK, M0, 0:0:0, 0:0:0,,,, CLK_dly, M0_dly);
-    $setuphold (posedge CLK, CE, 0:0:0, 0:0:0,,,, CLK_dly, CE_dly);
-    $width (posedge CLK, 0:0:0);
-    $width (negedge CLK, 0:0:0);
-  endspecify
-
-endmodule
-
-module u_RAM_Line_CS_TA_SLICE_28 ( input D1, B1, A1, D0, B0, A0, DI1, DI0, CE, 
-    CLK, output F0, Q0, F1, Q1 );
-  wire   GNDI, VCCI, DI1_dly, CLK_dly, DI0_dly, CE_dly;
-
-  lut40013 \u_RAM_Line_CS_TA/i2_4_lut_3_lut ( .A(A1), .B(B1), .C(GNDI), .D(D1), 
-    .Z(F1));
-  gnd DRIVEGND( .PWR0(GNDI));
-  lut40014 \u_RAM_Line_CS_TA/i1_3_lut ( .A(A0), .B(B0), .C(GNDI), .D(D0), 
+  lut40014 \u_RAM_TIMING/i364_3_lut_2_lut ( .A(A0), .B(GNDI), .C(GNDI), .D(D0), 
     .Z(F0));
-  vmuxregsre \u_RAM_Line_CS_TA/state_i0_i1 ( .D0(VCCI), .D1(DI1_dly), 
-    .SD(VCCI), .SP(CE_dly), .CK(CLK_dly), .LSR(GNDI), .Q(Q1));
+  vmuxregsre0006 \u_RAM_TIMING/remaining_i1 ( .D0(VCCI), .D1(DI0_dly), 
+    .SD(VCCI), .SP(CE_dly), .CK(CLK_dly), .LSR(LSR_dly), .Q(Q0));
   vcc DRIVEVCC( .PWR1(VCCI));
-  vmuxregsre \u_RAM_Line_CS_TA/state_i0_i0 ( .D0(VCCI), .D1(DI0_dly), 
-    .SD(VCCI), .SP(CE_dly), .CK(CLK_dly), .LSR(GNDI), .Q(Q0));
 
   specify
-    (D1 => F1) = (0:0:0,0:0:0);
-    (B1 => F1) = (0:0:0,0:0:0);
-    (A1 => F1) = (0:0:0,0:0:0);
     (D0 => F0) = (0:0:0,0:0:0);
-    (B0 => F0) = (0:0:0,0:0:0);
     (A0 => F0) = (0:0:0,0:0:0);
     (CLK => Q0) = (0:0:0,0:0:0);
-    (CLK => Q1) = (0:0:0,0:0:0);
-    $setuphold (posedge CLK, DI1, 0:0:0, 0:0:0,,,, CLK_dly, DI1_dly);
     $setuphold (posedge CLK, DI0, 0:0:0, 0:0:0,,,, CLK_dly, DI0_dly);
     $setuphold (posedge CLK, CE, 0:0:0, 0:0:0,,,, CLK_dly, CE_dly);
+    $setuphold (posedge CLK, LSR, 0:0:0, 0:0:0,,,, CLK_dly, LSR_dly);
+    $width (posedge LSR, 0:0:0);
+    $width (negedge LSR, 0:0:0);
     $width (posedge CLK, 0:0:0);
     $width (negedge CLK, 0:0:0);
   endspecify
@@ -844,30 +526,28 @@ endmodule
 
 module lut40013 ( input A, B, C, D, output Z );
 
-  ROM16X1A #(16'h4488) INST10( .AD0(A), .AD1(B), .AD2(C), .AD3(D), .DO0(Z));
+  ROM16X1A #(16'h0000) INST10( .AD0(A), .AD1(B), .AD2(C), .AD3(D), .DO0(Z));
 endmodule
 
 module lut40014 ( input A, B, C, D, output Z );
 
-  ROM16X1A #(16'h7733) INST10( .AD0(A), .AD1(B), .AD2(C), .AD3(D), .DO0(Z));
+  ROM16X1A #(16'hAA55) INST10( .AD0(A), .AD1(B), .AD2(C), .AD3(D), .DO0(Z));
 endmodule
 
-module u_RAM_Line_CS_TA_SLICE_29 ( input D1, C1, B1, D0, C0, B0, A0, DI0, CE, 
-    CLK, output F0, Q0, F1 );
+module u_RAM_TIMING_SLICE_11 ( input D1, B1, D0, C0, B0, A0, DI0, CE, CLK, 
+    output F0, Q0, F1 );
   wire   GNDI, VCCI, DI0_dly, CLK_dly, CE_dly;
 
-  lut40015 \u_RAM_Line_CS_TA/i1_2_lut_3_lut ( .A(GNDI), .B(B1), .C(C1), .D(D1), 
+  lut40015 \u_RAM_TIMING/i150_2_lut ( .A(GNDI), .B(B1), .C(GNDI), .D(D1), 
     .Z(F1));
   gnd DRIVEGND( .PWR0(GNDI));
-  lut40016 \u_RAM_Line_CS_TA/TS_N_c_bdd_4_lut ( .A(A0), .B(B0), .C(C0), .D(D0), 
-    .Z(F0));
-  vmuxregsre \u_RAM_Line_CS_TA/state_i0_i2 ( .D0(VCCI), .D1(DI0_dly), 
+  lut40016 \u_RAM_TIMING/i2_4_lut ( .A(A0), .B(B0), .C(C0), .D(D0), .Z(F0));
+  vmuxregsre0011 \u_RAM_TIMING/remaining_i2 ( .D0(VCCI), .D1(DI0_dly), 
     .SD(VCCI), .SP(CE_dly), .CK(CLK_dly), .LSR(GNDI), .Q(Q0));
   vcc DRIVEVCC( .PWR1(VCCI));
 
   specify
     (D1 => F1) = (0:0:0,0:0:0);
-    (C1 => F1) = (0:0:0,0:0:0);
     (B1 => F1) = (0:0:0,0:0:0);
     (D0 => F0) = (0:0:0,0:0:0);
     (C0 => F0) = (0:0:0,0:0:0);
@@ -884,34 +564,40 @@ endmodule
 
 module lut40015 ( input A, B, C, D, output Z );
 
-  ROM16X1A #(16'hFFFC) INST10( .AD0(A), .AD1(B), .AD2(C), .AD3(D), .DO0(Z));
+  ROM16X1A #(16'hFFCC) INST10( .AD0(A), .AD1(B), .AD2(C), .AD3(D), .DO0(Z));
 endmodule
 
 module lut40016 ( input A, B, C, D, output Z );
 
-  ROM16X1A #(16'h2880) INST10( .AD0(A), .AD1(B), .AD2(C), .AD3(D), .DO0(Z));
+  ROM16X1A #(16'h8400) INST10( .AD0(A), .AD1(B), .AD2(C), .AD3(D), .DO0(Z));
 endmodule
 
-module SLICE_33 ( input C0, B0, A0, DI0, M1, CLK, output F0, Q0, Q1 );
-  wire   GNDI, VCCI, DI0_dly, CLK_dly, M1_dly;
+module u_RAM_TIMING_SLICE_12 ( input D1, C1, B1, A1, D0, C0, B0, A0, DI0, CE, 
+    LSR, CLK, output F0, Q0, F1 );
+  wire   VCCI, DI0_dly, CLK_dly, CE_dly, LSR_dly;
 
-  lut40017 \u_RAM_Line_CS_TA/u_SR_LINE_RAMS_CS/mux_8_i3_3_lut ( .A(A0), .B(B0), 
-    .C(C0), .D(GNDI), .Z(F0));
-  gnd DRIVEGND( .PWR0(GNDI));
-  vmuxregsre \u_RAM_CS_TA/u_SR_TA/shift_reg_i0 ( .D0(M1_dly), .D1(VCCI), 
-    .SD(GNDI), .SP(VCCI), .CK(CLK_dly), .LSR(GNDI), .Q(Q1));
+  lut40017 \u_RAM_TIMING/i3_4_lut_rep_13 ( .A(A1), .B(B1), .C(C1), .D(D1), 
+    .Z(F1));
+  lut40018 \u_RAM_TIMING/i363_4_lut ( .A(A0), .B(B0), .C(C0), .D(D0), .Z(F0));
+  vmuxregsre0006 \u_RAM_TIMING/remaining_i3 ( .D0(VCCI), .D1(DI0_dly), 
+    .SD(VCCI), .SP(CE_dly), .CK(CLK_dly), .LSR(LSR_dly), .Q(Q0));
   vcc DRIVEVCC( .PWR1(VCCI));
-  vmuxregsre \u_RAM_Line_CS_TA/u_SR_LINE_RAMS_CS/shift_reg_i2 ( .D0(VCCI), 
-    .D1(DI0_dly), .SD(VCCI), .SP(VCCI), .CK(CLK_dly), .LSR(GNDI), .Q(Q0));
 
   specify
+    (D1 => F1) = (0:0:0,0:0:0);
+    (C1 => F1) = (0:0:0,0:0:0);
+    (B1 => F1) = (0:0:0,0:0:0);
+    (A1 => F1) = (0:0:0,0:0:0);
+    (D0 => F0) = (0:0:0,0:0:0);
     (C0 => F0) = (0:0:0,0:0:0);
     (B0 => F0) = (0:0:0,0:0:0);
     (A0 => F0) = (0:0:0,0:0:0);
     (CLK => Q0) = (0:0:0,0:0:0);
-    (CLK => Q1) = (0:0:0,0:0:0);
     $setuphold (posedge CLK, DI0, 0:0:0, 0:0:0,,,, CLK_dly, DI0_dly);
-    $setuphold (posedge CLK, M1, 0:0:0, 0:0:0,,,, CLK_dly, M1_dly);
+    $setuphold (posedge CLK, CE, 0:0:0, 0:0:0,,,, CLK_dly, CE_dly);
+    $setuphold (posedge CLK, LSR, 0:0:0, 0:0:0,,,, CLK_dly, LSR_dly);
+    $width (posedge LSR, 0:0:0);
+    $width (negedge LSR, 0:0:0);
     $width (posedge CLK, 0:0:0);
     $width (negedge CLK, 0:0:0);
   endspecify
@@ -920,138 +606,37 @@ endmodule
 
 module lut40017 ( input A, B, C, D, output Z );
 
-  ROM16X1A #(16'h4E4E) INST10( .AD0(A), .AD1(B), .AD2(C), .AD3(D), .DO0(Z));
-endmodule
-
-module u_RAM_Line_CS_TA_u_SR_LINE_RAMS_CS_SLICE_34 ( input M1, M0, LSR, CLK, 
-    output Q0, Q1 );
-  wire   VCCI, GNDI, M1_dly, CLK_dly, M0_dly, LSR_dly;
-
-  vmuxregsre0002 \u_RAM_Line_CS_TA/u_SR_LINE_RAMS_CS/shift_reg_i15 ( 
-    .D0(M1_dly), .D1(VCCI), .SD(GNDI), .SP(VCCI), .CK(CLK_dly), .LSR(LSR_dly), 
-    .Q(Q1));
-  vcc DRIVEVCC( .PWR1(VCCI));
-  gnd DRIVEGND( .PWR0(GNDI));
-  vmuxregsre0002 \u_RAM_Line_CS_TA/u_SR_LINE_RAMS_CS/shift_reg_i3 ( 
-    .D0(M0_dly), .D1(VCCI), .SD(GNDI), .SP(VCCI), .CK(CLK_dly), .LSR(LSR_dly), 
-    .Q(Q0));
-
-  specify
-    (CLK => Q0) = (0:0:0,0:0:0);
-    (CLK => Q1) = (0:0:0,0:0:0);
-    $setuphold (posedge CLK, M1, 0:0:0, 0:0:0,,,, CLK_dly, M1_dly);
-    $setuphold (posedge CLK, M0, 0:0:0, 0:0:0,,,, CLK_dly, M0_dly);
-    $setuphold (posedge CLK, LSR, 0:0:0, 0:0:0,,,, CLK_dly, LSR_dly);
-    $width (posedge LSR, 0:0:0);
-    $width (negedge LSR, 0:0:0);
-    $width (posedge CLK, 0:0:0);
-    $width (negedge CLK, 0:0:0);
-  endspecify
-
-endmodule
-
-module u_RAM_Line_CS_TA_u_SR_LINE_RAMS_CS_SLICE_35 ( input M1, M0, LSR, CLK, 
-    output Q0, Q1 );
-  wire   VCCI, GNDI, M1_dly, CLK_dly, M0_dly, LSR_dly;
-
-  vmuxregsre0002 \u_RAM_Line_CS_TA/u_SR_LINE_RAMS_CS/shift_reg_i4 ( 
-    .D0(M1_dly), .D1(VCCI), .SD(GNDI), .SP(VCCI), .CK(CLK_dly), .LSR(LSR_dly), 
-    .Q(Q1));
-  vcc DRIVEVCC( .PWR1(VCCI));
-  gnd DRIVEGND( .PWR0(GNDI));
-  vmuxregsre0002 \u_RAM_Line_CS_TA/u_SR_LINE_RAMS_CS/shift_reg_i5 ( 
-    .D0(M0_dly), .D1(VCCI), .SD(GNDI), .SP(VCCI), .CK(CLK_dly), .LSR(LSR_dly), 
-    .Q(Q0));
-
-  specify
-    (CLK => Q0) = (0:0:0,0:0:0);
-    (CLK => Q1) = (0:0:0,0:0:0);
-    $setuphold (posedge CLK, M1, 0:0:0, 0:0:0,,,, CLK_dly, M1_dly);
-    $setuphold (posedge CLK, M0, 0:0:0, 0:0:0,,,, CLK_dly, M0_dly);
-    $setuphold (posedge CLK, LSR, 0:0:0, 0:0:0,,,, CLK_dly, LSR_dly);
-    $width (posedge LSR, 0:0:0);
-    $width (negedge LSR, 0:0:0);
-    $width (posedge CLK, 0:0:0);
-    $width (negedge CLK, 0:0:0);
-  endspecify
-
-endmodule
-
-module u_RAM_Line_CS_TA_u_SR_LINE_RAMS_CS_SLICE_36 ( input C0, B0, A0, DI0, M1, 
-    CLK, output F0, Q0, Q1 );
-  wire   GNDI, VCCI, DI0_dly, CLK_dly, M1_dly;
-
-  lut40018 \u_RAM_Line_CS_TA/u_SR_LINE_RAMS_CS/mux_8_i7_3_lut ( .A(A0), .B(B0), 
-    .C(C0), .D(GNDI), .Z(F0));
-  gnd DRIVEGND( .PWR0(GNDI));
-  vmuxregsre0005 \u_RAM_Line_CS_TA/u_SR_LINE_RAMS_CS/load_registered_14 ( 
-    .D0(M1_dly), .D1(VCCI), .SD(GNDI), .SP(VCCI), .CK(CLK_dly), .LSR(GNDI), 
-    .Q(Q1));
-  vcc DRIVEVCC( .PWR1(VCCI));
-  vmuxregsre \u_RAM_Line_CS_TA/u_SR_LINE_RAMS_CS/shift_reg_i6 ( .D0(VCCI), 
-    .D1(DI0_dly), .SD(VCCI), .SP(VCCI), .CK(CLK_dly), .LSR(GNDI), .Q(Q0));
-
-  specify
-    (C0 => F0) = (0:0:0,0:0:0);
-    (B0 => F0) = (0:0:0,0:0:0);
-    (A0 => F0) = (0:0:0,0:0:0);
-    (CLK => Q0) = (0:0:0,0:0:0);
-    (CLK => Q1) = (0:0:0,0:0:0);
-    $setuphold (posedge CLK, DI0, 0:0:0, 0:0:0,,,, CLK_dly, DI0_dly);
-    $setuphold (posedge CLK, M1, 0:0:0, 0:0:0,,,, CLK_dly, M1_dly);
-    $width (posedge CLK, 0:0:0);
-    $width (negedge CLK, 0:0:0);
-  endspecify
-
+  ROM16X1A #(16'hFEFF) INST10( .AD0(A), .AD1(B), .AD2(C), .AD3(D), .DO0(Z));
 endmodule
 
 module lut40018 ( input A, B, C, D, output Z );
 
-  ROM16X1A #(16'h5C5C) INST10( .AD0(A), .AD1(B), .AD2(C), .AD3(D), .DO0(Z));
+  ROM16X1A #(16'hC084) INST10( .AD0(A), .AD1(B), .AD2(C), .AD3(D), .DO0(Z));
 endmodule
 
-module u_RAM_Line_CS_TA_u_SR_LINE_RAMS_CS_SLICE_38 ( input M0, LSR, CLK, 
-    output Q0 );
-  wire   VCCI, GNDI, M0_dly, CLK_dly, LSR_dly;
+module u_RAM_TIMING_SLICE_13 ( input D1, C1, D0, A0, DI0, LSR, CLK, output F0, 
+    Q0, F1 );
+  wire   GNDI, VCCI, DI0_dly, CLK_dly, LSR_dly;
 
-  vmuxregsre0002 \u_RAM_Line_CS_TA/u_SR_LINE_RAMS_CS/shift_reg_i9 ( 
-    .D0(M0_dly), .D1(VCCI), .SD(GNDI), .SP(VCCI), .CK(CLK_dly), .LSR(LSR_dly), 
-    .Q(Q0));
-  vcc DRIVEVCC( .PWR1(VCCI));
+  lut40019 \u_RAM_TIMING/i1_2_lut_rep_12 ( .A(GNDI), .B(GNDI), .C(C1), .D(D1), 
+    .Z(F1));
   gnd DRIVEGND( .PWR0(GNDI));
+  lut40008 \u_RAM_TIMING/i288_2_lut ( .A(A0), .B(GNDI), .C(GNDI), .D(D0), 
+    .Z(F0));
+  vmuxregsre0006 \u_RAM_TIMING/ta_i5 ( .D0(VCCI), .D1(DI0_dly), .SD(VCCI), 
+    .SP(VCCI), .CK(CLK_dly), .LSR(LSR_dly), .Q(Q0));
+  vcc DRIVEVCC( .PWR1(VCCI));
 
   specify
+    (D1 => F1) = (0:0:0,0:0:0);
+    (C1 => F1) = (0:0:0,0:0:0);
+    (D0 => F0) = (0:0:0,0:0:0);
+    (A0 => F0) = (0:0:0,0:0:0);
     (CLK => Q0) = (0:0:0,0:0:0);
-    $setuphold (posedge CLK, M0, 0:0:0, 0:0:0,,,, CLK_dly, M0_dly);
+    $setuphold (posedge CLK, DI0, 0:0:0, 0:0:0,,,, CLK_dly, DI0_dly);
     $setuphold (posedge CLK, LSR, 0:0:0, 0:0:0,,,, CLK_dly, LSR_dly);
     $width (posedge LSR, 0:0:0);
     $width (negedge LSR, 0:0:0);
-    $width (posedge CLK, 0:0:0);
-    $width (negedge CLK, 0:0:0);
-  endspecify
-
-endmodule
-
-module SLICE_39 ( input D0, C0, B0, DI0, M1, CLK, output F0, Q0, Q1 );
-  wire   GNDI, VCCI, DI0_dly, CLK_dly, M1_dly;
-
-  lut40019 \u_RAM_Line_CS_TA/u_SR_LINE_RAMS_CS/mux_8_i11_3_lut ( .A(GNDI), 
-    .B(B0), .C(C0), .D(D0), .Z(F0));
-  gnd DRIVEGND( .PWR0(GNDI));
-  vmuxregsre \u_RAM_CS_TA/u_SR_RAMS_CS/shift_reg_i0 ( .D0(M1_dly), .D1(VCCI), 
-    .SD(GNDI), .SP(VCCI), .CK(CLK_dly), .LSR(GNDI), .Q(Q1));
-  vcc DRIVEVCC( .PWR1(VCCI));
-  vmuxregsre \u_RAM_Line_CS_TA/u_SR_LINE_RAMS_CS/shift_reg_i10 ( .D0(VCCI), 
-    .D1(DI0_dly), .SD(VCCI), .SP(VCCI), .CK(CLK_dly), .LSR(GNDI), .Q(Q0));
-
-  specify
-    (D0 => F0) = (0:0:0,0:0:0);
-    (C0 => F0) = (0:0:0,0:0:0);
-    (B0 => F0) = (0:0:0,0:0:0);
-    (CLK => Q0) = (0:0:0,0:0:0);
-    (CLK => Q1) = (0:0:0,0:0:0);
-    $setuphold (posedge CLK, DI0, 0:0:0, 0:0:0,,,, CLK_dly, DI0_dly);
-    $setuphold (posedge CLK, M1, 0:0:0, 0:0:0,,,, CLK_dly, M1_dly);
     $width (posedge CLK, 0:0:0);
     $width (negedge CLK, 0:0:0);
   endspecify
@@ -1060,192 +645,77 @@ endmodule
 
 module lut40019 ( input A, B, C, D, output Z );
 
-  ROM16X1A #(16'h0FCC) INST10( .AD0(A), .AD1(B), .AD2(C), .AD3(D), .DO0(Z));
+  ROM16X1A #(16'hFFF0) INST10( .AD0(A), .AD1(B), .AD2(C), .AD3(D), .DO0(Z));
 endmodule
 
-module u_RAM_Line_CS_TA_u_SR_LINE_RAMS_CS_SLICE_40 ( input M1, M0, LSR, CLK, 
-    output Q0, Q1 );
-  wire   VCCI, GNDI, M1_dly, CLK_dly, M0_dly, LSR_dly;
+module u_RAM_TIMING_SLICE_14 ( input B1, A1, C0, B0, DI1, DI0, CE, LSR, CLK, 
+    output F0, Q0, F1, Q1 );
+  wire   GNDI, VCCI, DI1_dly, CLK_dly, DI0_dly, CE_dly, LSR_dly;
 
-  vmuxregsre0020 \u_RAM_Line_CS_TA/u_SR_LINE_RAMS_CS/shift_reg_i1 ( 
-    .D0(M1_dly), .D1(VCCI), .SD(GNDI), .SP(VCCI), .CK(CLK_dly), .LSR(LSR_dly), 
-    .Q(Q1));
-  vcc DRIVEVCC( .PWR1(VCCI));
+  lut40020 \u_RAM_TIMING/i358_2_lut ( .A(A1), .B(B1), .C(GNDI), .D(GNDI), 
+    .Z(F1));
   gnd DRIVEGND( .PWR0(GNDI));
-  vmuxregsre0002 \u_RAM_Line_CS_TA/u_SR_LINE_RAMS_CS/shift_reg_i11 ( 
-    .D0(M0_dly), .D1(VCCI), .SD(GNDI), .SP(VCCI), .CK(CLK_dly), .LSR(LSR_dly), 
-    .Q(Q0));
+  lut40021 \u_RAM_TIMING/i359_2_lut ( .A(GNDI), .B(B0), .C(C0), .D(GNDI), 
+    .Z(F0));
+  vmuxregsre \u_RAM_TIMING/ta_i7 ( .D0(VCCI), .D1(DI1_dly), .SD(VCCI), 
+    .SP(CE_dly), .CK(CLK_dly), .LSR(LSR_dly), .Q(Q1));
+  vcc DRIVEVCC( .PWR1(VCCI));
+  vmuxregsre \u_RAM_TIMING/ta_i6 ( .D0(VCCI), .D1(DI0_dly), .SD(VCCI), 
+    .SP(CE_dly), .CK(CLK_dly), .LSR(LSR_dly), .Q(Q0));
 
   specify
-    (CLK => Q0) = (0:0:0,0:0:0);
-    (CLK => Q1) = (0:0:0,0:0:0);
-    $setuphold (posedge CLK, M1, 0:0:0, 0:0:0,,,, CLK_dly, M1_dly);
-    $setuphold (posedge CLK, M0, 0:0:0, 0:0:0,,,, CLK_dly, M0_dly);
-    $setuphold (posedge CLK, LSR, 0:0:0, 0:0:0,,,, CLK_dly, LSR_dly);
-    $width (posedge LSR, 0:0:0);
-    $width (negedge LSR, 0:0:0);
-    $width (posedge CLK, 0:0:0);
-    $width (negedge CLK, 0:0:0);
-  endspecify
-
-endmodule
-
-module vmuxregsre0020 ( input D0, D1, SD, SP, CK, LSR, output Q );
-
-  FL1P3JY INST01( .D0(D0), .D1(D1), .SP(SP), .CK(CK), .SD(SD), .PD(LSR), .Q(Q));
-  defparam INST01.GSR = "DISABLED";
-endmodule
-
-module u_RAM_Line_CS_TA_u_SR_LINE_RAMS_CS_SLICE_41 ( input M1, M0, LSR, CLK, 
-    output Q0, Q1 );
-  wire   VCCI, GNDI, M1_dly, CLK_dly, M0_dly, LSR_dly;
-
-  vmuxregsre0002 \u_RAM_Line_CS_TA/u_SR_LINE_RAMS_CS/shift_reg_i12 ( 
-    .D0(M1_dly), .D1(VCCI), .SD(GNDI), .SP(VCCI), .CK(CLK_dly), .LSR(LSR_dly), 
-    .Q(Q1));
-  vcc DRIVEVCC( .PWR1(VCCI));
-  gnd DRIVEGND( .PWR0(GNDI));
-  vmuxregsre0002 \u_RAM_Line_CS_TA/u_SR_LINE_RAMS_CS/shift_reg_i13 ( 
-    .D0(M0_dly), .D1(VCCI), .SD(GNDI), .SP(VCCI), .CK(CLK_dly), .LSR(LSR_dly), 
-    .Q(Q0));
-
-  specify
-    (CLK => Q0) = (0:0:0,0:0:0);
-    (CLK => Q1) = (0:0:0,0:0:0);
-    $setuphold (posedge CLK, M1, 0:0:0, 0:0:0,,,, CLK_dly, M1_dly);
-    $setuphold (posedge CLK, M0, 0:0:0, 0:0:0,,,, CLK_dly, M0_dly);
-    $setuphold (posedge CLK, LSR, 0:0:0, 0:0:0,,,, CLK_dly, LSR_dly);
-    $width (posedge LSR, 0:0:0);
-    $width (negedge LSR, 0:0:0);
-    $width (posedge CLK, 0:0:0);
-    $width (negedge CLK, 0:0:0);
-  endspecify
-
-endmodule
-
-module SLICE_42 ( input D0, B0, A0, DI0, M1, CLK, output F0, Q0, Q1 );
-  wire   GNDI, VCCI, DI0_dly, CLK_dly, M1_dly;
-
-  lut40021 \u_RAM_Line_CS_TA/u_SR_LINE_RAMS_CS/mux_8_i15_3_lut ( .A(A0), 
-    .B(B0), .C(GNDI), .D(D0), .Z(F0));
-  gnd DRIVEGND( .PWR0(GNDI));
-  vmuxregsre0005 \u_RAM_CS_TA/u_SR_TA/load_registered_14 ( .D0(M1_dly), 
-    .D1(VCCI), .SD(GNDI), .SP(VCCI), .CK(CLK_dly), .LSR(GNDI), .Q(Q1));
-  vcc DRIVEVCC( .PWR1(VCCI));
-  vmuxregsre \u_RAM_Line_CS_TA/u_SR_LINE_RAMS_CS/shift_reg_i14 ( .D0(VCCI), 
-    .D1(DI0_dly), .SD(VCCI), .SP(VCCI), .CK(CLK_dly), .LSR(GNDI), .Q(Q0));
-
-  specify
-    (D0 => F0) = (0:0:0,0:0:0);
+    (B1 => F1) = (0:0:0,0:0:0);
+    (A1 => F1) = (0:0:0,0:0:0);
+    (C0 => F0) = (0:0:0,0:0:0);
     (B0 => F0) = (0:0:0,0:0:0);
-    (A0 => F0) = (0:0:0,0:0:0);
     (CLK => Q0) = (0:0:0,0:0:0);
     (CLK => Q1) = (0:0:0,0:0:0);
+    $setuphold (posedge CLK, DI1, 0:0:0, 0:0:0,,,, CLK_dly, DI1_dly);
     $setuphold (posedge CLK, DI0, 0:0:0, 0:0:0,,,, CLK_dly, DI0_dly);
-    $setuphold (posedge CLK, M1, 0:0:0, 0:0:0,,,, CLK_dly, M1_dly);
+    $setuphold (posedge CLK, CE, 0:0:0, 0:0:0,,,, CLK_dly, CE_dly);
+    $setuphold (posedge CLK, LSR, 0:0:0, 0:0:0,,,, CLK_dly, LSR_dly);
+    $width (posedge LSR, 0:0:0);
+    $width (negedge LSR, 0:0:0);
     $width (posedge CLK, 0:0:0);
     $width (negedge CLK, 0:0:0);
   endspecify
 
+endmodule
+
+module lut40020 ( input A, B, C, D, output Z );
+
+  ROM16X1A #(16'hBBBB) INST10( .AD0(A), .AD1(B), .AD2(C), .AD3(D), .DO0(Z));
 endmodule
 
 module lut40021 ( input A, B, C, D, output Z );
 
-  ROM16X1A #(16'h22EE) INST10( .AD0(A), .AD1(B), .AD2(C), .AD3(D), .DO0(Z));
+  ROM16X1A #(16'hF3F3) INST10( .AD0(A), .AD1(B), .AD2(C), .AD3(D), .DO0(Z));
 endmodule
 
-module u_RAM_Line_CS_TA_SLICE_44 ( input M1, M0, CLK, output Q0, Q1 );
-  wire   VCCI, GNDI, CLK_NOTIN, M1_dly, CLK_dly, M0_dly;
+module SLICE_15 ( input C1, B1, A1, D0, B0, DI0, CE, LSR, CLK, output F0, Q0, 
+    F1 );
+  wire   GNDI, VCCI, DI0_dly, CLK_dly, CE_dly, LSR_dly;
 
-  vmuxregsre0005 \u_RAM_Line_CS_TA/u_SR_LINE_RAMS_CS/load_half_13 ( 
-    .D0(M1_dly), .D1(VCCI), .SD(GNDI), .SP(VCCI), .CK(CLK_NOTIN), .LSR(GNDI), 
-    .Q(Q1));
-  vcc DRIVEVCC( .PWR1(VCCI));
+  lut40022 \u_decode/i5_3_lut ( .A(A1), .B(B1), .C(C1), .D(GNDI), .Z(F1));
   gnd DRIVEGND( .PWR0(GNDI));
-  inverter CLK_INVERTERIN( .I(CLK_dly), .Z(CLK_NOTIN));
-  vmuxregsre0005 \u_RAM_Line_CS_TA/u_SR_LINE_TA/load_half_13 ( .D0(M0_dly), 
-    .D1(VCCI), .SD(GNDI), .SP(VCCI), .CK(CLK_NOTIN), .LSR(GNDI), .Q(Q0));
+  lut40001 \u_RAM_TIMING/i357_2_lut ( .A(GNDI), .B(B0), .C(GNDI), .D(D0), 
+    .Z(F0));
+  vmuxregsre \u_RAM_TIMING/ta_i8 ( .D0(VCCI), .D1(DI0_dly), .SD(VCCI), 
+    .SP(CE_dly), .CK(CLK_dly), .LSR(LSR_dly), .Q(Q0));
+  vcc DRIVEVCC( .PWR1(VCCI));
 
   specify
+    (C1 => F1) = (0:0:0,0:0:0);
+    (B1 => F1) = (0:0:0,0:0:0);
+    (A1 => F1) = (0:0:0,0:0:0);
+    (D0 => F0) = (0:0:0,0:0:0);
+    (B0 => F0) = (0:0:0,0:0:0);
     (CLK => Q0) = (0:0:0,0:0:0);
-    (CLK => Q1) = (0:0:0,0:0:0);
-    $width (posedge CLK, 0:0:0);
-    $width (negedge CLK, 0:0:0);
-    $setuphold (negedge CLK, M1, 0:0:0, 0:0:0,,,, CLK_dly, M1_dly);
-    $setuphold (negedge CLK, M0, 0:0:0, 0:0:0,,,, CLK_dly, M0_dly);
-  endspecify
-
-endmodule
-
-module inverter ( input I, output Z );
-
-  INV INST1( .A(I), .Z(Z));
-endmodule
-
-module u_RAM_Line_CS_TA_u_SR_LINE_TA_SLICE_50 ( input M0, LSR, CLK, output Q0 );
-  wire   VCCI, GNDI, M0_dly, CLK_dly, LSR_dly;
-
-  vmuxregsre0002 \u_RAM_Line_CS_TA/u_SR_LINE_TA/shift_reg_i9 ( .D0(M0_dly), 
-    .D1(VCCI), .SD(GNDI), .SP(VCCI), .CK(CLK_dly), .LSR(LSR_dly), .Q(Q0));
-  vcc DRIVEVCC( .PWR1(VCCI));
-  gnd DRIVEGND( .PWR0(GNDI));
-
-  specify
-    (CLK => Q0) = (0:0:0,0:0:0);
-    $setuphold (posedge CLK, M0, 0:0:0, 0:0:0,,,, CLK_dly, M0_dly);
+    $setuphold (posedge CLK, DI0, 0:0:0, 0:0:0,,,, CLK_dly, DI0_dly);
+    $setuphold (posedge CLK, CE, 0:0:0, 0:0:0,,,, CLK_dly, CE_dly);
     $setuphold (posedge CLK, LSR, 0:0:0, 0:0:0,,,, CLK_dly, LSR_dly);
     $width (posedge LSR, 0:0:0);
     $width (negedge LSR, 0:0:0);
-    $width (posedge CLK, 0:0:0);
-    $width (negedge CLK, 0:0:0);
-  endspecify
-
-endmodule
-
-module u_RAM_Line_CS_TA_SLICE_53 ( input M1, M0, CLK, output Q0, Q1 );
-  wire   VCCI, GNDI, M1_dly, CLK_dly, M0_dly;
-
-  vmuxregsre \u_RAM_Line_CS_TA/u_SR_LINE_RAMS_CS/shift_reg_i0 ( .D0(M1_dly), 
-    .D1(VCCI), .SD(GNDI), .SP(VCCI), .CK(CLK_dly), .LSR(GNDI), .Q(Q1));
-  vcc DRIVEVCC( .PWR1(VCCI));
-  gnd DRIVEGND( .PWR0(GNDI));
-  vmuxregsre0005 \u_RAM_Line_CS_TA/u_SR_LINE_TA/load_registered_14 ( 
-    .D0(M0_dly), .D1(VCCI), .SD(GNDI), .SP(VCCI), .CK(CLK_dly), .LSR(GNDI), 
-    .Q(Q0));
-
-  specify
-    (CLK => Q0) = (0:0:0,0:0:0);
-    (CLK => Q1) = (0:0:0,0:0:0);
-    $setuphold (posedge CLK, M1, 0:0:0, 0:0:0,,,, CLK_dly, M1_dly);
-    $setuphold (posedge CLK, M0, 0:0:0, 0:0:0,,,, CLK_dly, M0_dly);
-    $width (posedge CLK, 0:0:0);
-    $width (negedge CLK, 0:0:0);
-  endspecify
-
-endmodule
-
-module SLICE_54 ( input D1, C1, A1, D0, C0, B0, A0, DI0, CLK, output F0, Q0, 
-    F1 );
-  wire   GNDI, VCCI, DI0_dly, CLK_dly;
-
-  lut40022 \u_decode/i2_3_lut_rep_18 ( .A(A1), .B(GNDI), .C(C1), .D(D1), 
-    .Z(F1));
-  gnd DRIVEGND( .PWR0(GNDI));
-  lut40023 \u_decode/i1_4_lut ( .A(A0), .B(B0), .C(C0), .D(D0), .Z(F0));
-  vmuxregsre0005 \u_ROM_CS_TA/int_ROM_CS_N_32 ( .D0(VCCI), .D1(DI0_dly), 
-    .SD(VCCI), .SP(VCCI), .CK(CLK_dly), .LSR(GNDI), .Q(Q0));
-  vcc DRIVEVCC( .PWR1(VCCI));
-
-  specify
-    (D1 => F1) = (0:0:0,0:0:0);
-    (C1 => F1) = (0:0:0,0:0:0);
-    (A1 => F1) = (0:0:0,0:0:0);
-    (D0 => F0) = (0:0:0,0:0:0);
-    (C0 => F0) = (0:0:0,0:0:0);
-    (B0 => F0) = (0:0:0,0:0:0);
-    (A0 => F0) = (0:0:0,0:0:0);
-    (CLK => Q0) = (0:0:0,0:0:0);
-    $setuphold (posedge CLK, DI0, 0:0:0, 0:0:0,,,, CLK_dly, DI0_dly);
     $width (posedge CLK, 0:0:0);
     $width (negedge CLK, 0:0:0);
   endspecify
@@ -1254,1122 +724,7 @@ endmodule
 
 module lut40022 ( input A, B, C, D, output Z );
 
-  ROM16X1A #(16'hFFAF) INST10( .AD0(A), .AD1(B), .AD2(C), .AD3(D), .DO0(Z));
-endmodule
-
-module lut40023 ( input A, B, C, D, output Z );
-
-  ROM16X1A #(16'hFCDC) INST10( .AD0(A), .AD1(B), .AD2(C), .AD3(D), .DO0(Z));
-endmodule
-
-module SLICE_56 ( input D1, C1, B1, A1, D0, C0, B0, A0, DI0, LSR, CLK, output 
-    F0, Q0, F1 );
-  wire   VCCI, DI0_dly, CLK_dly, LSR_dly;
-
-  lut40024 i284_1_lut_3_lut_4_lut( .A(A1), .B(B1), .C(C1), .D(D1), .Z(F1));
-  lut40025 \u_ROM_CS_TA/i343_4_lut ( .A(A0), .B(B0), .C(C0), .D(D0), .Z(F0));
-  vmuxregsre0020 \u_ROM_CS_TA/loadTA_31 ( .D0(VCCI), .D1(DI0_dly), .SD(VCCI), 
-    .SP(VCCI), .CK(CLK_dly), .LSR(LSR_dly), .Q(Q0));
-  vcc DRIVEVCC( .PWR1(VCCI));
-
-  specify
-    (D1 => F1) = (0:0:0,0:0:0);
-    (C1 => F1) = (0:0:0,0:0:0);
-    (B1 => F1) = (0:0:0,0:0:0);
-    (A1 => F1) = (0:0:0,0:0:0);
-    (D0 => F0) = (0:0:0,0:0:0);
-    (C0 => F0) = (0:0:0,0:0:0);
-    (B0 => F0) = (0:0:0,0:0:0);
-    (A0 => F0) = (0:0:0,0:0:0);
-    (CLK => Q0) = (0:0:0,0:0:0);
-    $setuphold (posedge CLK, DI0, 0:0:0, 0:0:0,,,, CLK_dly, DI0_dly);
-    $setuphold (posedge CLK, LSR, 0:0:0, 0:0:0,,,, CLK_dly, LSR_dly);
-    $width (posedge LSR, 0:0:0);
-    $width (negedge LSR, 0:0:0);
-    $width (posedge CLK, 0:0:0);
-    $width (negedge CLK, 0:0:0);
-  endspecify
-
-endmodule
-
-module lut40024 ( input A, B, C, D, output Z );
-
-  ROM16X1A #(16'h0105) INST10( .AD0(A), .AD1(B), .AD2(C), .AD3(D), .DO0(Z));
-endmodule
-
-module lut40025 ( input A, B, C, D, output Z );
-
-  ROM16X1A #(16'hD050) INST10( .AD0(A), .AD1(B), .AD2(C), .AD3(D), .DO0(Z));
-endmodule
-
-module u_ROM_CS_TA_SLICE_58 ( input M0, CE, CLK, output Q0 );
-  wire   VCCI, GNDI, M0_dly, CLK_dly, CE_dly;
-
-  vmuxregsre0005 \u_ROM_CS_TA/sampledRW_33 ( .D0(M0_dly), .D1(VCCI), .SD(GNDI), 
-    .SP(CE_dly), .CK(CLK_dly), .LSR(GNDI), .Q(Q0));
-  vcc DRIVEVCC( .PWR1(VCCI));
-  gnd DRIVEGND( .PWR0(GNDI));
-
-  specify
-    (CLK => Q0) = (0:0:0,0:0:0);
-    $setuphold (posedge CLK, M0, 0:0:0, 0:0:0,,,, CLK_dly, M0_dly);
-    $setuphold (posedge CLK, CE, 0:0:0, 0:0:0,,,, CLK_dly, CE_dly);
-    $width (posedge CLK, 0:0:0);
-    $width (negedge CLK, 0:0:0);
-  endspecify
-
-endmodule
-
-module u_ROM_CS_TA_SLICE_59 ( input D0, DI0, LSR, CLK, output F0, Q0 );
-  wire   GNDI, VCCI, LSR_NOTIN, DI0_dly, CLK_dly, LSR_dly;
-
-  lut40026 \u_ROM_CS_TA/i37_1_lut_rep_20 ( .A(GNDI), .B(GNDI), .C(GNDI), 
-    .D(D0), .Z(F0));
-  gnd DRIVEGND( .PWR0(GNDI));
-  vmuxregsre0020 \u_ROM_CS_TA/u_SR_ROMS_CS/shift_reg_i1 ( .D0(VCCI), 
-    .D1(DI0_dly), .SD(VCCI), .SP(VCCI), .CK(CLK_dly), .LSR(LSR_NOTIN), .Q(Q0));
-  vcc DRIVEVCC( .PWR1(VCCI));
-  inverter LSR_INVERTERIN( .I(LSR_dly), .Z(LSR_NOTIN));
-
-  specify
-    (D0 => F0) = (0:0:0,0:0:0);
-    (CLK => Q0) = (0:0:0,0:0:0);
-    $setuphold (posedge CLK, DI0, 0:0:0, 0:0:0,,,, CLK_dly, DI0_dly);
-    $setuphold (posedge CLK, LSR, 0:0:0, 0:0:0,,,, CLK_dly, LSR_dly);
-    $width (posedge LSR, 0:0:0);
-    $width (negedge LSR, 0:0:0);
-    $width (posedge CLK, 0:0:0);
-    $width (negedge CLK, 0:0:0);
-  endspecify
-
-endmodule
-
-module lut40026 ( input A, B, C, D, output Z );
-
-  ROM16X1A #(16'h00FF) INST10( .AD0(A), .AD1(B), .AD2(C), .AD3(D), .DO0(Z));
-endmodule
-
-module u_ROM_CS_TA_SLICE_60 ( input D1, C1, B1, D0, B0, A0, DI1, DI0, CLK, 
-    output F0, Q0, F1, Q1 );
-  wire   GNDI, VCCI, DI1_dly, CLK_dly, DI0_dly;
-
-  lut40027 \u_ROM_CS_TA/mux_102_i3_3_lut_3_lut ( .A(GNDI), .B(B1), .C(C1), 
-    .D(D1), .Z(F1));
-  gnd DRIVEGND( .PWR0(GNDI));
-  lut40028 \u_ROM_CS_TA/mux_102_i2_3_lut_3_lut ( .A(A0), .B(B0), .C(GNDI), 
-    .D(D0), .Z(F0));
-  vmuxregsre \u_ROM_CS_TA/u_SR_ROMS_CS/shift_reg_i3 ( .D0(VCCI), .D1(DI1_dly), 
-    .SD(VCCI), .SP(VCCI), .CK(CLK_dly), .LSR(GNDI), .Q(Q1));
-  vcc DRIVEVCC( .PWR1(VCCI));
-  vmuxregsre \u_ROM_CS_TA/u_SR_ROMS_CS/shift_reg_i2 ( .D0(VCCI), .D1(DI0_dly), 
-    .SD(VCCI), .SP(VCCI), .CK(CLK_dly), .LSR(GNDI), .Q(Q0));
-
-  specify
-    (D1 => F1) = (0:0:0,0:0:0);
-    (C1 => F1) = (0:0:0,0:0:0);
-    (B1 => F1) = (0:0:0,0:0:0);
-    (D0 => F0) = (0:0:0,0:0:0);
-    (B0 => F0) = (0:0:0,0:0:0);
-    (A0 => F0) = (0:0:0,0:0:0);
-    (CLK => Q0) = (0:0:0,0:0:0);
-    (CLK => Q1) = (0:0:0,0:0:0);
-    $setuphold (posedge CLK, DI1, 0:0:0, 0:0:0,,,, CLK_dly, DI1_dly);
-    $setuphold (posedge CLK, DI0, 0:0:0, 0:0:0,,,, CLK_dly, DI0_dly);
-    $width (posedge CLK, 0:0:0);
-    $width (negedge CLK, 0:0:0);
-  endspecify
-
-endmodule
-
-module lut40027 ( input A, B, C, D, output Z );
-
-  ROM16X1A #(16'h3F0C) INST10( .AD0(A), .AD1(B), .AD2(C), .AD3(D), .DO0(Z));
-endmodule
-
-module lut40028 ( input A, B, C, D, output Z );
-
-  ROM16X1A #(16'h22EE) INST10( .AD0(A), .AD1(B), .AD2(C), .AD3(D), .DO0(Z));
-endmodule
-
-module u_ROM_CS_TA_SLICE_62 ( input D0, C0, A0, DI0, M1, CLK, output F0, Q0, 
-    Q1 );
-  wire   GNDI, VCCI, DI0_dly, CLK_dly, M1_dly;
-
-  lut40029 \u_ROM_CS_TA/mux_102_i4_3_lut_3_lut ( .A(A0), .B(GNDI), .C(C0), 
-    .D(D0), .Z(F0));
-  gnd DRIVEGND( .PWR0(GNDI));
-  vmuxregsre0005 \u_ROM_CS_TA/u_SR_ROMS_CS/load_registered_14 ( .D0(M1_dly), 
-    .D1(VCCI), .SD(GNDI), .SP(VCCI), .CK(CLK_dly), .LSR(GNDI), .Q(Q1));
-  vcc DRIVEVCC( .PWR1(VCCI));
-  vmuxregsre \u_ROM_CS_TA/u_SR_ROMS_CS/shift_reg_i4 ( .D0(VCCI), .D1(DI0_dly), 
-    .SD(VCCI), .SP(VCCI), .CK(CLK_dly), .LSR(GNDI), .Q(Q0));
-
-  specify
-    (D0 => F0) = (0:0:0,0:0:0);
-    (C0 => F0) = (0:0:0,0:0:0);
-    (A0 => F0) = (0:0:0,0:0:0);
-    (CLK => Q0) = (0:0:0,0:0:0);
-    (CLK => Q1) = (0:0:0,0:0:0);
-    $setuphold (posedge CLK, DI0, 0:0:0, 0:0:0,,,, CLK_dly, DI0_dly);
-    $setuphold (posedge CLK, M1, 0:0:0, 0:0:0,,,, CLK_dly, M1_dly);
-    $width (posedge CLK, 0:0:0);
-    $width (negedge CLK, 0:0:0);
-  endspecify
-
-endmodule
-
-module lut40029 ( input A, B, C, D, output Z );
-
-  ROM16X1A #(16'h0FAA) INST10( .AD0(A), .AD1(B), .AD2(C), .AD3(D), .DO0(Z));
-endmodule
-
-module u_ROM_CS_TA_u_SR_ROMS_CS_SLICE_63 ( input M1, M0, LSR, CLK, output Q0, 
-    Q1 );
-  wire   VCCI, GNDI, M1_dly, CLK_dly, M0_dly, LSR_dly;
-
-  vmuxregsre0002 \u_ROM_CS_TA/u_SR_ROMS_CS/shift_reg_i10 ( .D0(M1_dly), 
-    .D1(VCCI), .SD(GNDI), .SP(VCCI), .CK(CLK_dly), .LSR(LSR_dly), .Q(Q1));
-  vcc DRIVEVCC( .PWR1(VCCI));
-  gnd DRIVEGND( .PWR0(GNDI));
-  vmuxregsre0002 \u_ROM_CS_TA/u_SR_ROMS_CS/shift_reg_i5 ( .D0(M0_dly), 
-    .D1(VCCI), .SD(GNDI), .SP(VCCI), .CK(CLK_dly), .LSR(LSR_dly), .Q(Q0));
-
-  specify
-    (CLK => Q0) = (0:0:0,0:0:0);
-    (CLK => Q1) = (0:0:0,0:0:0);
-    $setuphold (posedge CLK, M1, 0:0:0, 0:0:0,,,, CLK_dly, M1_dly);
-    $setuphold (posedge CLK, M0, 0:0:0, 0:0:0,,,, CLK_dly, M0_dly);
-    $setuphold (posedge CLK, LSR, 0:0:0, 0:0:0,,,, CLK_dly, LSR_dly);
-    $width (posedge LSR, 0:0:0);
-    $width (negedge LSR, 0:0:0);
-    $width (posedge CLK, 0:0:0);
-    $width (negedge CLK, 0:0:0);
-  endspecify
-
-endmodule
-
-module u_ROM_CS_TA_u_SR_ROMS_CS_SLICE_64 ( input M1, M0, LSR, CLK, output Q0, 
-    Q1 );
-  wire   VCCI, GNDI, M1_dly, CLK_dly, M0_dly, LSR_dly;
-
-  vmuxregsre0002 \u_ROM_CS_TA/u_SR_ROMS_CS/shift_reg_i6 ( .D0(M1_dly), 
-    .D1(VCCI), .SD(GNDI), .SP(VCCI), .CK(CLK_dly), .LSR(LSR_dly), .Q(Q1));
-  vcc DRIVEVCC( .PWR1(VCCI));
-  gnd DRIVEGND( .PWR0(GNDI));
-  vmuxregsre0002 \u_ROM_CS_TA/u_SR_ROMS_CS/shift_reg_i7 ( .D0(M0_dly), 
-    .D1(VCCI), .SD(GNDI), .SP(VCCI), .CK(CLK_dly), .LSR(LSR_dly), .Q(Q0));
-
-  specify
-    (CLK => Q0) = (0:0:0,0:0:0);
-    (CLK => Q1) = (0:0:0,0:0:0);
-    $setuphold (posedge CLK, M1, 0:0:0, 0:0:0,,,, CLK_dly, M1_dly);
-    $setuphold (posedge CLK, M0, 0:0:0, 0:0:0,,,, CLK_dly, M0_dly);
-    $setuphold (posedge CLK, LSR, 0:0:0, 0:0:0,,,, CLK_dly, LSR_dly);
-    $width (posedge LSR, 0:0:0);
-    $width (negedge LSR, 0:0:0);
-    $width (posedge CLK, 0:0:0);
-    $width (negedge CLK, 0:0:0);
-  endspecify
-
-endmodule
-
-module u_ROM_CS_TA_u_SR_ROMS_CS_SLICE_65 ( input M1, M0, LSR, CLK, output Q0, 
-    Q1 );
-  wire   VCCI, GNDI, M1_dly, CLK_dly, M0_dly, LSR_dly;
-
-  vmuxregsre0002 \u_ROM_CS_TA/u_SR_ROMS_CS/shift_reg_i8 ( .D0(M1_dly), 
-    .D1(VCCI), .SD(GNDI), .SP(VCCI), .CK(CLK_dly), .LSR(LSR_dly), .Q(Q1));
-  vcc DRIVEVCC( .PWR1(VCCI));
-  gnd DRIVEGND( .PWR0(GNDI));
-  vmuxregsre0002 \u_ROM_CS_TA/u_SR_ROMS_CS/shift_reg_i9 ( .D0(M0_dly), 
-    .D1(VCCI), .SD(GNDI), .SP(VCCI), .CK(CLK_dly), .LSR(LSR_dly), .Q(Q0));
-
-  specify
-    (CLK => Q0) = (0:0:0,0:0:0);
-    (CLK => Q1) = (0:0:0,0:0:0);
-    $setuphold (posedge CLK, M1, 0:0:0, 0:0:0,,,, CLK_dly, M1_dly);
-    $setuphold (posedge CLK, M0, 0:0:0, 0:0:0,,,, CLK_dly, M0_dly);
-    $setuphold (posedge CLK, LSR, 0:0:0, 0:0:0,,,, CLK_dly, LSR_dly);
-    $width (posedge LSR, 0:0:0);
-    $width (negedge LSR, 0:0:0);
-    $width (posedge CLK, 0:0:0);
-    $width (negedge CLK, 0:0:0);
-  endspecify
-
-endmodule
-
-module u_ROM_CS_TA_SLICE_66 ( input M1, M0, CLK, output Q0, Q1 );
-  wire   VCCI, GNDI, CLK_NOTIN, M1_dly, CLK_dly, M0_dly;
-
-  vmuxregsre0005 \u_ROM_CS_TA/u_SR_ROMS_CS/load_half_13 ( .D0(M1_dly), 
-    .D1(VCCI), .SD(GNDI), .SP(VCCI), .CK(CLK_NOTIN), .LSR(GNDI), .Q(Q1));
-  vcc DRIVEVCC( .PWR1(VCCI));
-  gnd DRIVEGND( .PWR0(GNDI));
-  inverter CLK_INVERTERIN( .I(CLK_dly), .Z(CLK_NOTIN));
-  vmuxregsre0005 \u_ROM_CS_TA/u_SR_TA/load_half_13 ( .D0(M0_dly), .D1(VCCI), 
-    .SD(GNDI), .SP(VCCI), .CK(CLK_NOTIN), .LSR(GNDI), .Q(Q0));
-
-  specify
-    (CLK => Q0) = (0:0:0,0:0:0);
-    (CLK => Q1) = (0:0:0,0:0:0);
-    $width (posedge CLK, 0:0:0);
-    $width (negedge CLK, 0:0:0);
-    $setuphold (negedge CLK, M1, 0:0:0, 0:0:0,,,, CLK_dly, M1_dly);
-    $setuphold (negedge CLK, M0, 0:0:0, 0:0:0,,,, CLK_dly, M0_dly);
-  endspecify
-
-endmodule
-
-module u_ROM_CS_TA_u_SR_TA_SLICE_68 ( input A0, DI0, M1, CLK, output F0, Q0, 
-    Q1 );
-  wire   GNDI, VCCI, DI0_dly, CLK_dly, M1_dly;
-
-  lut40030 \u_ROM_CS_TA/u_SR_TA/i203_1_lut ( .A(A0), .B(GNDI), .C(GNDI), 
-    .D(GNDI), .Z(F0));
-  gnd DRIVEGND( .PWR0(GNDI));
-  vmuxregsre0005 \u_ROM_CS_TA/u_SR_TA/load_registered_14 ( .D0(M1_dly), 
-    .D1(VCCI), .SD(GNDI), .SP(VCCI), .CK(CLK_dly), .LSR(GNDI), .Q(Q1));
-  vcc DRIVEVCC( .PWR1(VCCI));
-  vmuxregsre \u_ROM_CS_TA/u_SR_TA/shift_reg_i1 ( .D0(VCCI), .D1(DI0_dly), 
-    .SD(VCCI), .SP(VCCI), .CK(CLK_dly), .LSR(GNDI), .Q(Q0));
-
-  specify
-    (A0 => F0) = (0:0:0,0:0:0);
-    (CLK => Q0) = (0:0:0,0:0:0);
-    (CLK => Q1) = (0:0:0,0:0:0);
-    $setuphold (posedge CLK, DI0, 0:0:0, 0:0:0,,,, CLK_dly, DI0_dly);
-    $setuphold (posedge CLK, M1, 0:0:0, 0:0:0,,,, CLK_dly, M1_dly);
-    $width (posedge CLK, 0:0:0);
-    $width (negedge CLK, 0:0:0);
-  endspecify
-
-endmodule
-
-module lut40030 ( input A, B, C, D, output Z );
-
-  ROM16X1A #(16'h5555) INST10( .AD0(A), .AD1(B), .AD2(C), .AD3(D), .DO0(Z));
-endmodule
-
-module u_ROM_CS_TA_u_SR_TA_SLICE_69 ( input M1, M0, LSR, CLK, output Q0, Q1 );
-  wire   VCCI, GNDI, M1_dly, CLK_dly, M0_dly, LSR_dly;
-
-  vmuxregsre0020 \u_ROM_CS_TA/u_SR_TA/shift_reg_i10 ( .D0(M1_dly), .D1(VCCI), 
-    .SD(GNDI), .SP(VCCI), .CK(CLK_dly), .LSR(LSR_dly), .Q(Q1));
-  vcc DRIVEVCC( .PWR1(VCCI));
-  gnd DRIVEGND( .PWR0(GNDI));
-  vmuxregsre0002 \u_ROM_CS_TA/u_SR_TA/shift_reg_i2 ( .D0(M0_dly), .D1(VCCI), 
-    .SD(GNDI), .SP(VCCI), .CK(CLK_dly), .LSR(LSR_dly), .Q(Q0));
-
-  specify
-    (CLK => Q0) = (0:0:0,0:0:0);
-    (CLK => Q1) = (0:0:0,0:0:0);
-    $setuphold (posedge CLK, M1, 0:0:0, 0:0:0,,,, CLK_dly, M1_dly);
-    $setuphold (posedge CLK, M0, 0:0:0, 0:0:0,,,, CLK_dly, M0_dly);
-    $setuphold (posedge CLK, LSR, 0:0:0, 0:0:0,,,, CLK_dly, LSR_dly);
-    $width (posedge LSR, 0:0:0);
-    $width (negedge LSR, 0:0:0);
-    $width (posedge CLK, 0:0:0);
-    $width (negedge CLK, 0:0:0);
-  endspecify
-
-endmodule
-
-module u_ROM_CS_TA_u_SR_TA_SLICE_70 ( input M1, M0, LSR, CLK, output Q0, Q1 );
-  wire   VCCI, GNDI, M1_dly, CLK_dly, M0_dly, LSR_dly;
-
-  vmuxregsre0002 \u_ROM_CS_TA/u_SR_TA/shift_reg_i3 ( .D0(M1_dly), .D1(VCCI), 
-    .SD(GNDI), .SP(VCCI), .CK(CLK_dly), .LSR(LSR_dly), .Q(Q1));
-  vcc DRIVEVCC( .PWR1(VCCI));
-  gnd DRIVEGND( .PWR0(GNDI));
-  vmuxregsre0020 \u_ROM_CS_TA/u_SR_TA/shift_reg_i4 ( .D0(M0_dly), .D1(VCCI), 
-    .SD(GNDI), .SP(VCCI), .CK(CLK_dly), .LSR(LSR_dly), .Q(Q0));
-
-  specify
-    (CLK => Q0) = (0:0:0,0:0:0);
-    (CLK => Q1) = (0:0:0,0:0:0);
-    $setuphold (posedge CLK, M1, 0:0:0, 0:0:0,,,, CLK_dly, M1_dly);
-    $setuphold (posedge CLK, M0, 0:0:0, 0:0:0,,,, CLK_dly, M0_dly);
-    $setuphold (posedge CLK, LSR, 0:0:0, 0:0:0,,,, CLK_dly, LSR_dly);
-    $width (posedge LSR, 0:0:0);
-    $width (negedge LSR, 0:0:0);
-    $width (posedge CLK, 0:0:0);
-    $width (negedge CLK, 0:0:0);
-  endspecify
-
-endmodule
-
-module u_ROM_CS_TA_u_SR_TA_SLICE_71 ( input M1, M0, LSR, CLK, output Q0, Q1 );
-  wire   VCCI, GNDI, M1_dly, CLK_dly, M0_dly, LSR_dly;
-
-  vmuxregsre0020 \u_ROM_CS_TA/u_SR_TA/shift_reg_i5 ( .D0(M1_dly), .D1(VCCI), 
-    .SD(GNDI), .SP(VCCI), .CK(CLK_dly), .LSR(LSR_dly), .Q(Q1));
-  vcc DRIVEVCC( .PWR1(VCCI));
-  gnd DRIVEGND( .PWR0(GNDI));
-  vmuxregsre0020 \u_ROM_CS_TA/u_SR_TA/shift_reg_i6 ( .D0(M0_dly), .D1(VCCI), 
-    .SD(GNDI), .SP(VCCI), .CK(CLK_dly), .LSR(LSR_dly), .Q(Q0));
-
-  specify
-    (CLK => Q0) = (0:0:0,0:0:0);
-    (CLK => Q1) = (0:0:0,0:0:0);
-    $setuphold (posedge CLK, M1, 0:0:0, 0:0:0,,,, CLK_dly, M1_dly);
-    $setuphold (posedge CLK, M0, 0:0:0, 0:0:0,,,, CLK_dly, M0_dly);
-    $setuphold (posedge CLK, LSR, 0:0:0, 0:0:0,,,, CLK_dly, LSR_dly);
-    $width (posedge LSR, 0:0:0);
-    $width (negedge LSR, 0:0:0);
-    $width (posedge CLK, 0:0:0);
-    $width (negedge CLK, 0:0:0);
-  endspecify
-
-endmodule
-
-module SLICE_72 ( input D0, C0, B0, A0, M1, M0, LSR, CLK, output F0, Q0, Q1 );
-  wire   VCCI, GNDI, M1_dly, CLK_dly, M0_dly, LSR_dly;
-
-  lut40031 \u_decode/i5_4_lut ( .A(A0), .B(B0), .C(C0), .D(D0), .Z(F0));
-  vmuxregsre0020 \u_ROM_CS_TA/u_SR_TA/shift_reg_i9 ( .D0(M1_dly), .D1(VCCI), 
-    .SD(GNDI), .SP(VCCI), .CK(CLK_dly), .LSR(LSR_dly), .Q(Q1));
-  vcc DRIVEVCC( .PWR1(VCCI));
-  gnd DRIVEGND( .PWR0(GNDI));
-  vmuxregsre0020 \u_ROM_CS_TA/u_SR_TA/shift_reg_i8 ( .D0(M0_dly), .D1(VCCI), 
-    .SD(GNDI), .SP(VCCI), .CK(CLK_dly), .LSR(LSR_dly), .Q(Q0));
-
-  specify
-    (D0 => F0) = (0:0:0,0:0:0);
-    (C0 => F0) = (0:0:0,0:0:0);
-    (B0 => F0) = (0:0:0,0:0:0);
-    (A0 => F0) = (0:0:0,0:0:0);
-    (CLK => Q0) = (0:0:0,0:0:0);
-    (CLK => Q1) = (0:0:0,0:0:0);
-    $setuphold (posedge CLK, M1, 0:0:0, 0:0:0,,,, CLK_dly, M1_dly);
-    $setuphold (posedge CLK, M0, 0:0:0, 0:0:0,,,, CLK_dly, M0_dly);
-    $setuphold (posedge CLK, LSR, 0:0:0, 0:0:0,,,, CLK_dly, LSR_dly);
-    $width (posedge LSR, 0:0:0);
-    $width (negedge LSR, 0:0:0);
-    $width (posedge CLK, 0:0:0);
-    $width (negedge CLK, 0:0:0);
-  endspecify
-
-endmodule
-
-module lut40031 ( input A, B, C, D, output Z );
-
-  ROM16X1A #(16'hFFFE) INST10( .AD0(A), .AD1(B), .AD2(C), .AD3(D), .DO0(Z));
-endmodule
-
-module SLICE_73 ( input D1, C1, B1, A1, C0, A0, M1, M0, LSR, CLK, output F0, 
-    Q0, F1, Q1 );
-  wire   GNDI, VCCI, M1_dly, CLK_dly, M0_dly, LSR_dly;
-
-  lut40032 INT_RAM_LINE_CS_N_I_0_4_lut( .A(A1), .B(B1), .C(C1), .D(D1), .Z(F1));
-  lut40033 RAM_CS_N_I_0_2_lut( .A(A0), .B(GNDI), .C(C0), .D(GNDI), .Z(F0));
-  gnd DRIVEGND( .PWR0(GNDI));
-  vmuxregsre0020 \u_RAM_CS_TA/u_SR_RAMS_CS/shift_reg_i4 ( .D0(M1_dly), 
-    .D1(VCCI), .SD(GNDI), .SP(VCCI), .CK(CLK_dly), .LSR(LSR_dly), .Q(Q1));
-  vcc DRIVEVCC( .PWR1(VCCI));
-  vmuxregsre0020 \u_RAM_CS_TA/u_SR_RAMS_CS/shift_reg_i3 ( .D0(M0_dly), 
-    .D1(VCCI), .SD(GNDI), .SP(VCCI), .CK(CLK_dly), .LSR(LSR_dly), .Q(Q0));
-
-  specify
-    (D1 => F1) = (0:0:0,0:0:0);
-    (C1 => F1) = (0:0:0,0:0:0);
-    (B1 => F1) = (0:0:0,0:0:0);
-    (A1 => F1) = (0:0:0,0:0:0);
-    (C0 => F0) = (0:0:0,0:0:0);
-    (A0 => F0) = (0:0:0,0:0:0);
-    (CLK => Q0) = (0:0:0,0:0:0);
-    (CLK => Q1) = (0:0:0,0:0:0);
-    $setuphold (posedge CLK, M1, 0:0:0, 0:0:0,,,, CLK_dly, M1_dly);
-    $setuphold (posedge CLK, M0, 0:0:0, 0:0:0,,,, CLK_dly, M0_dly);
-    $setuphold (posedge CLK, LSR, 0:0:0, 0:0:0,,,, CLK_dly, LSR_dly);
-    $width (posedge LSR, 0:0:0);
-    $width (negedge LSR, 0:0:0);
-    $width (posedge CLK, 0:0:0);
-    $width (negedge CLK, 0:0:0);
-  endspecify
-
-endmodule
-
-module lut40032 ( input A, B, C, D, output Z );
-
-  ROM16X1A #(16'hEEE0) INST10( .AD0(A), .AD1(B), .AD2(C), .AD3(D), .DO0(Z));
-endmodule
-
-module lut40033 ( input A, B, C, D, output Z );
-
-  ROM16X1A #(16'hF5F5) INST10( .AD0(A), .AD1(B), .AD2(C), .AD3(D), .DO0(Z));
-endmodule
-
-module SLICE_74 ( input D1, C1, B1, D0, C0, B0, A0, M1, M0, LSR, CLK, output 
-    F0, Q0, F1, Q1 );
-  wire   GNDI, VCCI, M1_dly, CLK_dly, M0_dly, LSR_dly;
-
-  lut40034 \u_decode/i2_3_lut_rep_17 ( .A(GNDI), .B(B1), .C(C1), .D(D1), 
-    .Z(F1));
-  gnd DRIVEGND( .PWR0(GNDI));
-  lut40035 i477_3_lut_4_lut( .A(A0), .B(B0), .C(C0), .D(D0), .Z(F0));
-  vmuxregsre0020 \u_RAM_CS_TA/u_SR_TA/shift_reg_i4 ( .D0(M1_dly), .D1(VCCI), 
-    .SD(GNDI), .SP(VCCI), .CK(CLK_dly), .LSR(LSR_dly), .Q(Q1));
-  vcc DRIVEVCC( .PWR1(VCCI));
-  vmuxregsre0020 \u_RAM_CS_TA/u_SR_TA/shift_reg_i3 ( .D0(M0_dly), .D1(VCCI), 
-    .SD(GNDI), .SP(VCCI), .CK(CLK_dly), .LSR(LSR_dly), .Q(Q0));
-
-  specify
-    (D1 => F1) = (0:0:0,0:0:0);
-    (C1 => F1) = (0:0:0,0:0:0);
-    (B1 => F1) = (0:0:0,0:0:0);
-    (D0 => F0) = (0:0:0,0:0:0);
-    (C0 => F0) = (0:0:0,0:0:0);
-    (B0 => F0) = (0:0:0,0:0:0);
-    (A0 => F0) = (0:0:0,0:0:0);
-    (CLK => Q0) = (0:0:0,0:0:0);
-    (CLK => Q1) = (0:0:0,0:0:0);
-    $setuphold (posedge CLK, M1, 0:0:0, 0:0:0,,,, CLK_dly, M1_dly);
-    $setuphold (posedge CLK, M0, 0:0:0, 0:0:0,,,, CLK_dly, M0_dly);
-    $setuphold (posedge CLK, LSR, 0:0:0, 0:0:0,,,, CLK_dly, LSR_dly);
-    $width (posedge LSR, 0:0:0);
-    $width (negedge LSR, 0:0:0);
-    $width (posedge CLK, 0:0:0);
-    $width (negedge CLK, 0:0:0);
-  endspecify
-
-endmodule
-
-module lut40034 ( input A, B, C, D, output Z );
-
-  ROM16X1A #(16'hFCFF) INST10( .AD0(A), .AD1(B), .AD2(C), .AD3(D), .DO0(Z));
-endmodule
-
-module lut40035 ( input A, B, C, D, output Z );
-
-  ROM16X1A #(16'h5010) INST10( .AD0(A), .AD1(B), .AD2(C), .AD3(D), .DO0(Z));
-endmodule
-
-module SLICE_75 ( input D1, C1, B1, A1, C0, B0, M1, M0, LSR, CLK, output F0, 
-    Q0, F1, Q1 );
-  wire   GNDI, VCCI, M1_dly, CLK_dly, M0_dly, LSR_dly;
-
-  lut40036 \u_decode/RAM_CS_ADDR_I_0_15_2_lut_rep_15_4_lut ( .A(A1), .B(B1), 
-    .C(C1), .D(D1), .Z(F1));
-  lut40037 SIZ0_I_0_2_lut_rep_21( .A(GNDI), .B(B0), .C(C0), .D(GNDI), .Z(F0));
-  gnd DRIVEGND( .PWR0(GNDI));
-  vmuxregsre0002 \u_RAM_CS_TA/u_SR_RAMS_CS/shift_reg_i7 ( .D0(M1_dly), 
-    .D1(VCCI), .SD(GNDI), .SP(VCCI), .CK(CLK_dly), .LSR(LSR_dly), .Q(Q1));
-  vcc DRIVEVCC( .PWR1(VCCI));
-  vmuxregsre0020 \u_RAM_CS_TA/u_SR_RAMS_CS/shift_reg_i5 ( .D0(M0_dly), 
-    .D1(VCCI), .SD(GNDI), .SP(VCCI), .CK(CLK_dly), .LSR(LSR_dly), .Q(Q0));
-
-  specify
-    (D1 => F1) = (0:0:0,0:0:0);
-    (C1 => F1) = (0:0:0,0:0:0);
-    (B1 => F1) = (0:0:0,0:0:0);
-    (A1 => F1) = (0:0:0,0:0:0);
-    (C0 => F0) = (0:0:0,0:0:0);
-    (B0 => F0) = (0:0:0,0:0:0);
-    (CLK => Q0) = (0:0:0,0:0:0);
-    (CLK => Q1) = (0:0:0,0:0:0);
-    $setuphold (posedge CLK, M1, 0:0:0, 0:0:0,,,, CLK_dly, M1_dly);
-    $setuphold (posedge CLK, M0, 0:0:0, 0:0:0,,,, CLK_dly, M0_dly);
-    $setuphold (posedge CLK, LSR, 0:0:0, 0:0:0,,,, CLK_dly, LSR_dly);
-    $width (posedge LSR, 0:0:0);
-    $width (negedge LSR, 0:0:0);
-    $width (posedge CLK, 0:0:0);
-    $width (negedge CLK, 0:0:0);
-  endspecify
-
-endmodule
-
-module lut40036 ( input A, B, C, D, output Z );
-
-  ROM16X1A #(16'h0020) INST10( .AD0(A), .AD1(B), .AD2(C), .AD3(D), .DO0(Z));
-endmodule
-
-module lut40037 ( input A, B, C, D, output Z );
-
-  ROM16X1A #(16'hC0C0) INST10( .AD0(A), .AD1(B), .AD2(C), .AD3(D), .DO0(Z));
-endmodule
-
-module SLICE_76 ( input D1, C1, D0, C0, B0, A0, M1, M0, LSR, CLK, output F0, 
-    Q0, F1, Q1 );
-  wire   GNDI, VCCI, M1_dly, CLK_dly, M0_dly, LSR_dly;
-
-  lut40038 \u_RAM_Line_CS_TA/int_RAM_LINE_CS_N_I_0_50_2_lut ( .A(GNDI), 
-    .B(GNDI), .C(C1), .D(D1), .Z(F1));
-  gnd DRIVEGND( .PWR0(GNDI));
-  lut40039 i2_4_lut( .A(A0), .B(B0), .C(C0), .D(D0), .Z(F0));
-  vmuxregsre0020 \u_RAM_CS_TA/u_SR_TA/shift_reg_i2 ( .D0(M1_dly), .D1(VCCI), 
-    .SD(GNDI), .SP(VCCI), .CK(CLK_dly), .LSR(LSR_dly), .Q(Q1));
-  vcc DRIVEVCC( .PWR1(VCCI));
-  vmuxregsre0020 \u_RAM_CS_TA/u_SR_TA/shift_reg_i1 ( .D0(M0_dly), .D1(VCCI), 
-    .SD(GNDI), .SP(VCCI), .CK(CLK_dly), .LSR(LSR_dly), .Q(Q0));
-
-  specify
-    (D1 => F1) = (0:0:0,0:0:0);
-    (C1 => F1) = (0:0:0,0:0:0);
-    (D0 => F0) = (0:0:0,0:0:0);
-    (C0 => F0) = (0:0:0,0:0:0);
-    (B0 => F0) = (0:0:0,0:0:0);
-    (A0 => F0) = (0:0:0,0:0:0);
-    (CLK => Q0) = (0:0:0,0:0:0);
-    (CLK => Q1) = (0:0:0,0:0:0);
-    $setuphold (posedge CLK, M1, 0:0:0, 0:0:0,,,, CLK_dly, M1_dly);
-    $setuphold (posedge CLK, M0, 0:0:0, 0:0:0,,,, CLK_dly, M0_dly);
-    $setuphold (posedge CLK, LSR, 0:0:0, 0:0:0,,,, CLK_dly, LSR_dly);
-    $width (posedge LSR, 0:0:0);
-    $width (negedge LSR, 0:0:0);
-    $width (posedge CLK, 0:0:0);
-    $width (negedge CLK, 0:0:0);
-  endspecify
-
-endmodule
-
-module lut40038 ( input A, B, C, D, output Z );
-
-  ROM16X1A #(16'hFFF0) INST10( .AD0(A), .AD1(B), .AD2(C), .AD3(D), .DO0(Z));
-endmodule
-
-module lut40039 ( input A, B, C, D, output Z );
-
-  ROM16X1A #(16'hC080) INST10( .AD0(A), .AD1(B), .AD2(C), .AD3(D), .DO0(Z));
-endmodule
-
-module SLICE_77 ( input D1, C1, B1, A1, C0, B0, M0, CE, CLK, output F0, Q0, F1 );
-  wire   GNDI, VCCI, M0_dly, CLK_dly, CE_dly;
-
-  lut40040 \u_RAM_Line_CS_TA/i2_2_lut_3_lut_4_lut ( .A(A1), .B(B1), .C(C1), 
-    .D(D1), .Z(F1));
-  lut40041 \u_RAM_Line_CS_TA/i1_2_lut_rep_22 ( .A(GNDI), .B(B0), .C(C0), 
-    .D(GNDI), .Z(F0));
-  gnd DRIVEGND( .PWR0(GNDI));
-  vmuxregsre0005 \u_RAM_CS_TA/sampledRW_21 ( .D0(M0_dly), .D1(VCCI), .SD(GNDI), 
-    .SP(CE_dly), .CK(CLK_dly), .LSR(GNDI), .Q(Q0));
-  vcc DRIVEVCC( .PWR1(VCCI));
-
-  specify
-    (D1 => F1) = (0:0:0,0:0:0);
-    (C1 => F1) = (0:0:0,0:0:0);
-    (B1 => F1) = (0:0:0,0:0:0);
-    (A1 => F1) = (0:0:0,0:0:0);
-    (C0 => F0) = (0:0:0,0:0:0);
-    (B0 => F0) = (0:0:0,0:0:0);
-    (CLK => Q0) = (0:0:0,0:0:0);
-    $setuphold (posedge CLK, M0, 0:0:0, 0:0:0,,,, CLK_dly, M0_dly);
-    $setuphold (posedge CLK, CE, 0:0:0, 0:0:0,,,, CLK_dly, CE_dly);
-    $width (posedge CLK, 0:0:0);
-    $width (negedge CLK, 0:0:0);
-  endspecify
-
-endmodule
-
-module lut40040 ( input A, B, C, D, output Z );
-
-  ROM16X1A #(16'h1000) INST10( .AD0(A), .AD1(B), .AD2(C), .AD3(D), .DO0(Z));
-endmodule
-
-module lut40041 ( input A, B, C, D, output Z );
-
-  ROM16X1A #(16'hFCFC) INST10( .AD0(A), .AD1(B), .AD2(C), .AD3(D), .DO0(Z));
-endmodule
-
-module SLICE_78 ( input D1, C1, B1, A1, D0, C0, B0, A0, M1, M0, LSR, CLK, 
-    output F0, Q0, F1, Q1 );
-  wire   VCCI, GNDI, M1_dly, CLK_dly, M0_dly, LSR_dly;
-
-  lut40042 \u_decode/i475_2_lut_4_lut ( .A(A1), .B(B1), .C(C1), .D(D1), .Z(F1));
-  lut40043 \u_decode/i6_4_lut ( .A(A0), .B(B0), .C(C0), .D(D0), .Z(F0));
-  vmuxregsre0020 \u_RAM_CS_TA/u_SR_RAMS_CS/shift_reg_i2 ( .D0(M1_dly), 
-    .D1(VCCI), .SD(GNDI), .SP(VCCI), .CK(CLK_dly), .LSR(LSR_dly), .Q(Q1));
-  vcc DRIVEVCC( .PWR1(VCCI));
-  gnd DRIVEGND( .PWR0(GNDI));
-  vmuxregsre0020 \u_RAM_CS_TA/u_SR_RAMS_CS/shift_reg_i1 ( .D0(M0_dly), 
-    .D1(VCCI), .SD(GNDI), .SP(VCCI), .CK(CLK_dly), .LSR(LSR_dly), .Q(Q0));
-
-  specify
-    (D1 => F1) = (0:0:0,0:0:0);
-    (C1 => F1) = (0:0:0,0:0:0);
-    (B1 => F1) = (0:0:0,0:0:0);
-    (A1 => F1) = (0:0:0,0:0:0);
-    (D0 => F0) = (0:0:0,0:0:0);
-    (C0 => F0) = (0:0:0,0:0:0);
-    (B0 => F0) = (0:0:0,0:0:0);
-    (A0 => F0) = (0:0:0,0:0:0);
-    (CLK => Q0) = (0:0:0,0:0:0);
-    (CLK => Q1) = (0:0:0,0:0:0);
-    $setuphold (posedge CLK, M1, 0:0:0, 0:0:0,,,, CLK_dly, M1_dly);
-    $setuphold (posedge CLK, M0, 0:0:0, 0:0:0,,,, CLK_dly, M0_dly);
-    $setuphold (posedge CLK, LSR, 0:0:0, 0:0:0,,,, CLK_dly, LSR_dly);
-    $width (posedge LSR, 0:0:0);
-    $width (negedge LSR, 0:0:0);
-    $width (posedge CLK, 0:0:0);
-    $width (negedge CLK, 0:0:0);
-  endspecify
-
-endmodule
-
-module lut40042 ( input A, B, C, D, output Z );
-
-  ROM16X1A #(16'h0004) INST10( .AD0(A), .AD1(B), .AD2(C), .AD3(D), .DO0(Z));
-endmodule
-
-module lut40043 ( input A, B, C, D, output Z );
-
-  ROM16X1A #(16'hFFFE) INST10( .AD0(A), .AD1(B), .AD2(C), .AD3(D), .DO0(Z));
-endmodule
-
-module SLICE_79 ( input D1, B1, A1, D0, A0, M1, M0, CLK, output F0, Q0, F1, Q1 );
-  wire   GNDI, VCCI, CLK_NOTIN, M1_dly, CLK_dly, M0_dly;
-
-  lut40044 \u_ROM_CS_TA/i2_3_lut ( .A(A1), .B(B1), .C(GNDI), .D(D1), .Z(F1));
-  gnd DRIVEGND( .PWR0(GNDI));
-  lut40045 \u_ROM_CS_TA/int_ROM_CS_N_I_0_2_lut ( .A(A0), .B(GNDI), .C(GNDI), 
-    .D(D0), .Z(F0));
-  vmuxregsre0005 \u_RAM_CS_TA/u_SR_TA/load_half_13 ( .D0(M1_dly), .D1(VCCI), 
-    .SD(GNDI), .SP(VCCI), .CK(CLK_NOTIN), .LSR(GNDI), .Q(Q1));
-  vcc DRIVEVCC( .PWR1(VCCI));
-  inverter CLK_INVERTERIN( .I(CLK_dly), .Z(CLK_NOTIN));
-  vmuxregsre0005 \u_RAM_CS_TA/u_SR_RAMS_CS/load_half_13 ( .D0(M0_dly), 
-    .D1(VCCI), .SD(GNDI), .SP(VCCI), .CK(CLK_NOTIN), .LSR(GNDI), .Q(Q0));
-
-  specify
-    (D1 => F1) = (0:0:0,0:0:0);
-    (B1 => F1) = (0:0:0,0:0:0);
-    (A1 => F1) = (0:0:0,0:0:0);
-    (D0 => F0) = (0:0:0,0:0:0);
-    (A0 => F0) = (0:0:0,0:0:0);
-    (CLK => Q0) = (0:0:0,0:0:0);
-    (CLK => Q1) = (0:0:0,0:0:0);
-    $width (posedge CLK, 0:0:0);
-    $width (negedge CLK, 0:0:0);
-    $setuphold (negedge CLK, M1, 0:0:0, 0:0:0,,,, CLK_dly, M1_dly);
-    $setuphold (negedge CLK, M0, 0:0:0, 0:0:0,,,, CLK_dly, M0_dly);
-  endspecify
-
-endmodule
-
-module lut40044 ( input A, B, C, D, output Z );
-
-  ROM16X1A #(16'hFFBB) INST10( .AD0(A), .AD1(B), .AD2(C), .AD3(D), .DO0(Z));
-endmodule
-
-module lut40045 ( input A, B, C, D, output Z );
-
-  ROM16X1A #(16'hFFAA) INST10( .AD0(A), .AD1(B), .AD2(C), .AD3(D), .DO0(Z));
-endmodule
-
-module u_RAM_CS_TA_u_SR_TA_SLICE_85 ( input M1, M0, LSR, CLK, output Q0, Q1 );
-  wire   VCCI, GNDI, M1_dly, CLK_dly, M0_dly, LSR_dly;
-
-  vmuxregsre0002 \u_RAM_CS_TA/u_SR_TA/shift_reg_i5 ( .D0(M1_dly), .D1(VCCI), 
-    .SD(GNDI), .SP(VCCI), .CK(CLK_dly), .LSR(LSR_dly), .Q(Q1));
-  vcc DRIVEVCC( .PWR1(VCCI));
-  gnd DRIVEGND( .PWR0(GNDI));
-  vmuxregsre0002 \u_RAM_CS_TA/u_SR_TA/shift_reg_i6 ( .D0(M0_dly), .D1(VCCI), 
-    .SD(GNDI), .SP(VCCI), .CK(CLK_dly), .LSR(LSR_dly), .Q(Q0));
-
-  specify
-    (CLK => Q0) = (0:0:0,0:0:0);
-    (CLK => Q1) = (0:0:0,0:0:0);
-    $setuphold (posedge CLK, M1, 0:0:0, 0:0:0,,,, CLK_dly, M1_dly);
-    $setuphold (posedge CLK, M0, 0:0:0, 0:0:0,,,, CLK_dly, M0_dly);
-    $setuphold (posedge CLK, LSR, 0:0:0, 0:0:0,,,, CLK_dly, LSR_dly);
-    $width (posedge LSR, 0:0:0);
-    $width (negedge LSR, 0:0:0);
-    $width (posedge CLK, 0:0:0);
-    $width (negedge CLK, 0:0:0);
-  endspecify
-
-endmodule
-
-module u_RAM_Line_CS_TA_u_SR_LINE_RAMS_CS_SLICE_88 ( input M1, M0, LSR, CLK, 
-    output Q0, Q1 );
-  wire   VCCI, GNDI, M1_dly, CLK_dly, M0_dly, LSR_dly;
-
-  vmuxregsre0002 \u_RAM_Line_CS_TA/u_SR_LINE_RAMS_CS/shift_reg_i7 ( 
-    .D0(M1_dly), .D1(VCCI), .SD(GNDI), .SP(VCCI), .CK(CLK_dly), .LSR(LSR_dly), 
-    .Q(Q1));
-  vcc DRIVEVCC( .PWR1(VCCI));
-  gnd DRIVEGND( .PWR0(GNDI));
-  vmuxregsre0002 \u_RAM_Line_CS_TA/u_SR_LINE_RAMS_CS/shift_reg_i8 ( 
-    .D0(M0_dly), .D1(VCCI), .SD(GNDI), .SP(VCCI), .CK(CLK_dly), .LSR(LSR_dly), 
-    .Q(Q0));
-
-  specify
-    (CLK => Q0) = (0:0:0,0:0:0);
-    (CLK => Q1) = (0:0:0,0:0:0);
-    $setuphold (posedge CLK, M1, 0:0:0, 0:0:0,,,, CLK_dly, M1_dly);
-    $setuphold (posedge CLK, M0, 0:0:0, 0:0:0,,,, CLK_dly, M0_dly);
-    $setuphold (posedge CLK, LSR, 0:0:0, 0:0:0,,,, CLK_dly, LSR_dly);
-    $width (posedge LSR, 0:0:0);
-    $width (negedge LSR, 0:0:0);
-    $width (posedge CLK, 0:0:0);
-    $width (negedge CLK, 0:0:0);
-  endspecify
-
-endmodule
-
-module u_RAM_Line_CS_TA_u_SR_LINE_TA_SLICE_91 ( input M1, M0, LSR, CLK, 
-    output Q0, Q1 );
-  wire   VCCI, GNDI, M1_dly, CLK_dly, M0_dly, LSR_dly;
-
-  vmuxregsre0002 \u_RAM_Line_CS_TA/u_SR_LINE_TA/shift_reg_i15 ( .D0(M1_dly), 
-    .D1(VCCI), .SD(GNDI), .SP(VCCI), .CK(CLK_dly), .LSR(LSR_dly), .Q(Q1));
-  vcc DRIVEVCC( .PWR1(VCCI));
-  gnd DRIVEGND( .PWR0(GNDI));
-  vmuxregsre0020 \u_RAM_Line_CS_TA/u_SR_LINE_TA/shift_reg_i2 ( .D0(M0_dly), 
-    .D1(VCCI), .SD(GNDI), .SP(VCCI), .CK(CLK_dly), .LSR(LSR_dly), .Q(Q0));
-
-  specify
-    (CLK => Q0) = (0:0:0,0:0:0);
-    (CLK => Q1) = (0:0:0,0:0:0);
-    $setuphold (posedge CLK, M1, 0:0:0, 0:0:0,,,, CLK_dly, M1_dly);
-    $setuphold (posedge CLK, M0, 0:0:0, 0:0:0,,,, CLK_dly, M0_dly);
-    $setuphold (posedge CLK, LSR, 0:0:0, 0:0:0,,,, CLK_dly, LSR_dly);
-    $width (posedge LSR, 0:0:0);
-    $width (negedge LSR, 0:0:0);
-    $width (posedge CLK, 0:0:0);
-    $width (negedge CLK, 0:0:0);
-  endspecify
-
-endmodule
-
-module u_RAM_Line_CS_TA_u_SR_LINE_TA_SLICE_92 ( input M1, M0, LSR, CLK, 
-    output Q0, Q1 );
-  wire   VCCI, GNDI, M1_dly, CLK_dly, M0_dly, LSR_dly;
-
-  vmuxregsre0002 \u_RAM_Line_CS_TA/u_SR_LINE_TA/shift_reg_i3 ( .D0(M1_dly), 
-    .D1(VCCI), .SD(GNDI), .SP(VCCI), .CK(CLK_dly), .LSR(LSR_dly), .Q(Q1));
-  vcc DRIVEVCC( .PWR1(VCCI));
-  gnd DRIVEGND( .PWR0(GNDI));
-  vmuxregsre0002 \u_RAM_Line_CS_TA/u_SR_LINE_TA/shift_reg_i4 ( .D0(M0_dly), 
-    .D1(VCCI), .SD(GNDI), .SP(VCCI), .CK(CLK_dly), .LSR(LSR_dly), .Q(Q0));
-
-  specify
-    (CLK => Q0) = (0:0:0,0:0:0);
-    (CLK => Q1) = (0:0:0,0:0:0);
-    $setuphold (posedge CLK, M1, 0:0:0, 0:0:0,,,, CLK_dly, M1_dly);
-    $setuphold (posedge CLK, M0, 0:0:0, 0:0:0,,,, CLK_dly, M0_dly);
-    $setuphold (posedge CLK, LSR, 0:0:0, 0:0:0,,,, CLK_dly, LSR_dly);
-    $width (posedge LSR, 0:0:0);
-    $width (negedge LSR, 0:0:0);
-    $width (posedge CLK, 0:0:0);
-    $width (negedge CLK, 0:0:0);
-  endspecify
-
-endmodule
-
-module u_RAM_Line_CS_TA_u_SR_LINE_TA_SLICE_93 ( input M1, M0, LSR, CLK, 
-    output Q0, Q1 );
-  wire   VCCI, GNDI, M1_dly, CLK_dly, M0_dly, LSR_dly;
-
-  vmuxregsre0002 \u_RAM_Line_CS_TA/u_SR_LINE_TA/shift_reg_i5 ( .D0(M1_dly), 
-    .D1(VCCI), .SD(GNDI), .SP(VCCI), .CK(CLK_dly), .LSR(LSR_dly), .Q(Q1));
-  vcc DRIVEVCC( .PWR1(VCCI));
-  gnd DRIVEGND( .PWR0(GNDI));
-  vmuxregsre0002 \u_RAM_Line_CS_TA/u_SR_LINE_TA/shift_reg_i6 ( .D0(M0_dly), 
-    .D1(VCCI), .SD(GNDI), .SP(VCCI), .CK(CLK_dly), .LSR(LSR_dly), .Q(Q0));
-
-  specify
-    (CLK => Q0) = (0:0:0,0:0:0);
-    (CLK => Q1) = (0:0:0,0:0:0);
-    $setuphold (posedge CLK, M1, 0:0:0, 0:0:0,,,, CLK_dly, M1_dly);
-    $setuphold (posedge CLK, M0, 0:0:0, 0:0:0,,,, CLK_dly, M0_dly);
-    $setuphold (posedge CLK, LSR, 0:0:0, 0:0:0,,,, CLK_dly, LSR_dly);
-    $width (posedge LSR, 0:0:0);
-    $width (negedge LSR, 0:0:0);
-    $width (posedge CLK, 0:0:0);
-    $width (negedge CLK, 0:0:0);
-  endspecify
-
-endmodule
-
-module u_RAM_Line_CS_TA_u_SR_LINE_TA_SLICE_94 ( input M1, M0, LSR, CLK, 
-    output Q0, Q1 );
-  wire   VCCI, GNDI, M1_dly, CLK_dly, M0_dly, LSR_dly;
-
-  vmuxregsre0002 \u_RAM_Line_CS_TA/u_SR_LINE_TA/shift_reg_i7 ( .D0(M1_dly), 
-    .D1(VCCI), .SD(GNDI), .SP(VCCI), .CK(CLK_dly), .LSR(LSR_dly), .Q(Q1));
-  vcc DRIVEVCC( .PWR1(VCCI));
-  gnd DRIVEGND( .PWR0(GNDI));
-  vmuxregsre0002 \u_RAM_Line_CS_TA/u_SR_LINE_TA/shift_reg_i8 ( .D0(M0_dly), 
-    .D1(VCCI), .SD(GNDI), .SP(VCCI), .CK(CLK_dly), .LSR(LSR_dly), .Q(Q0));
-
-  specify
-    (CLK => Q0) = (0:0:0,0:0:0);
-    (CLK => Q1) = (0:0:0,0:0:0);
-    $setuphold (posedge CLK, M1, 0:0:0, 0:0:0,,,, CLK_dly, M1_dly);
-    $setuphold (posedge CLK, M0, 0:0:0, 0:0:0,,,, CLK_dly, M0_dly);
-    $setuphold (posedge CLK, LSR, 0:0:0, 0:0:0,,,, CLK_dly, LSR_dly);
-    $width (posedge LSR, 0:0:0);
-    $width (negedge LSR, 0:0:0);
-    $width (posedge CLK, 0:0:0);
-    $width (negedge CLK, 0:0:0);
-  endspecify
-
-endmodule
-
-module u_RAM_Line_CS_TA_u_SR_LINE_TA_SLICE_95 ( input M1, M0, LSR, CLK, 
-    output Q0, Q1 );
-  wire   VCCI, GNDI, M1_dly, CLK_dly, M0_dly, LSR_dly;
-
-  vmuxregsre0020 \u_RAM_Line_CS_TA/u_SR_LINE_TA/shift_reg_i1 ( .D0(M1_dly), 
-    .D1(VCCI), .SD(GNDI), .SP(VCCI), .CK(CLK_dly), .LSR(LSR_dly), .Q(Q1));
-  vcc DRIVEVCC( .PWR1(VCCI));
-  gnd DRIVEGND( .PWR0(GNDI));
-  vmuxregsre0002 \u_RAM_Line_CS_TA/u_SR_LINE_TA/shift_reg_i10 ( .D0(M0_dly), 
-    .D1(VCCI), .SD(GNDI), .SP(VCCI), .CK(CLK_dly), .LSR(LSR_dly), .Q(Q0));
-
-  specify
-    (CLK => Q0) = (0:0:0,0:0:0);
-    (CLK => Q1) = (0:0:0,0:0:0);
-    $setuphold (posedge CLK, M1, 0:0:0, 0:0:0,,,, CLK_dly, M1_dly);
-    $setuphold (posedge CLK, M0, 0:0:0, 0:0:0,,,, CLK_dly, M0_dly);
-    $setuphold (posedge CLK, LSR, 0:0:0, 0:0:0,,,, CLK_dly, LSR_dly);
-    $width (posedge LSR, 0:0:0);
-    $width (negedge LSR, 0:0:0);
-    $width (posedge CLK, 0:0:0);
-    $width (negedge CLK, 0:0:0);
-  endspecify
-
-endmodule
-
-module u_RAM_Line_CS_TA_u_SR_LINE_TA_SLICE_96 ( input M1, M0, LSR, CLK, 
-    output Q0, Q1 );
-  wire   VCCI, GNDI, M1_dly, CLK_dly, M0_dly, LSR_dly;
-
-  vmuxregsre0002 \u_RAM_Line_CS_TA/u_SR_LINE_TA/shift_reg_i11 ( .D0(M1_dly), 
-    .D1(VCCI), .SD(GNDI), .SP(VCCI), .CK(CLK_dly), .LSR(LSR_dly), .Q(Q1));
-  vcc DRIVEVCC( .PWR1(VCCI));
-  gnd DRIVEGND( .PWR0(GNDI));
-  vmuxregsre0002 \u_RAM_Line_CS_TA/u_SR_LINE_TA/shift_reg_i12 ( .D0(M0_dly), 
-    .D1(VCCI), .SD(GNDI), .SP(VCCI), .CK(CLK_dly), .LSR(LSR_dly), .Q(Q0));
-
-  specify
-    (CLK => Q0) = (0:0:0,0:0:0);
-    (CLK => Q1) = (0:0:0,0:0:0);
-    $setuphold (posedge CLK, M1, 0:0:0, 0:0:0,,,, CLK_dly, M1_dly);
-    $setuphold (posedge CLK, M0, 0:0:0, 0:0:0,,,, CLK_dly, M0_dly);
-    $setuphold (posedge CLK, LSR, 0:0:0, 0:0:0,,,, CLK_dly, LSR_dly);
-    $width (posedge LSR, 0:0:0);
-    $width (negedge LSR, 0:0:0);
-    $width (posedge CLK, 0:0:0);
-    $width (negedge CLK, 0:0:0);
-  endspecify
-
-endmodule
-
-module u_RAM_Line_CS_TA_u_SR_LINE_TA_SLICE_97 ( input M1, M0, LSR, CLK, 
-    output Q0, Q1 );
-  wire   VCCI, GNDI, M1_dly, CLK_dly, M0_dly, LSR_dly;
-
-  vmuxregsre0002 \u_RAM_Line_CS_TA/u_SR_LINE_TA/shift_reg_i13 ( .D0(M1_dly), 
-    .D1(VCCI), .SD(GNDI), .SP(VCCI), .CK(CLK_dly), .LSR(LSR_dly), .Q(Q1));
-  vcc DRIVEVCC( .PWR1(VCCI));
-  gnd DRIVEGND( .PWR0(GNDI));
-  vmuxregsre0002 \u_RAM_Line_CS_TA/u_SR_LINE_TA/shift_reg_i14 ( .D0(M0_dly), 
-    .D1(VCCI), .SD(GNDI), .SP(VCCI), .CK(CLK_dly), .LSR(LSR_dly), .Q(Q0));
-
-  specify
-    (CLK => Q0) = (0:0:0,0:0:0);
-    (CLK => Q1) = (0:0:0,0:0:0);
-    $setuphold (posedge CLK, M1, 0:0:0, 0:0:0,,,, CLK_dly, M1_dly);
-    $setuphold (posedge CLK, M0, 0:0:0, 0:0:0,,,, CLK_dly, M0_dly);
-    $setuphold (posedge CLK, LSR, 0:0:0, 0:0:0,,,, CLK_dly, LSR_dly);
-    $width (posedge LSR, 0:0:0);
-    $width (negedge LSR, 0:0:0);
-    $width (posedge CLK, 0:0:0);
-    $width (negedge CLK, 0:0:0);
-  endspecify
-
-endmodule
-
-module u_RAM_Line_CS_TA_u_SR_LINE_TA_SLICE_98 ( input M0, CLK, output Q0 );
-  wire   VCCI, GNDI, M0_dly, CLK_dly;
-
-  vmuxregsre \u_RAM_Line_CS_TA/u_SR_LINE_TA/shift_reg_i0 ( .D0(M0_dly), 
-    .D1(VCCI), .SD(GNDI), .SP(VCCI), .CK(CLK_dly), .LSR(GNDI), .Q(Q0));
-  vcc DRIVEVCC( .PWR1(VCCI));
-  gnd DRIVEGND( .PWR0(GNDI));
-
-  specify
-    (CLK => Q0) = (0:0:0,0:0:0);
-    $setuphold (posedge CLK, M0, 0:0:0, 0:0:0,,,, CLK_dly, M0_dly);
-    $width (posedge CLK, 0:0:0);
-    $width (negedge CLK, 0:0:0);
-  endspecify
-
-endmodule
-
-module u_ROM_CS_TA_u_SR_TA_SLICE_104 ( input M0, LSR, CLK, output Q0 );
-  wire   VCCI, GNDI, M0_dly, CLK_dly, LSR_dly;
-
-  vmuxregsre0020 \u_ROM_CS_TA/u_SR_TA/shift_reg_i7 ( .D0(M0_dly), .D1(VCCI), 
-    .SD(GNDI), .SP(VCCI), .CK(CLK_dly), .LSR(LSR_dly), .Q(Q0));
-  vcc DRIVEVCC( .PWR1(VCCI));
-  gnd DRIVEGND( .PWR0(GNDI));
-
-  specify
-    (CLK => Q0) = (0:0:0,0:0:0);
-    $setuphold (posedge CLK, M0, 0:0:0, 0:0:0,,,, CLK_dly, M0_dly);
-    $setuphold (posedge CLK, LSR, 0:0:0, 0:0:0,,,, CLK_dly, LSR_dly);
-    $width (posedge LSR, 0:0:0);
-    $width (negedge LSR, 0:0:0);
-    $width (posedge CLK, 0:0:0);
-    $width (negedge CLK, 0:0:0);
-  endspecify
-
-endmodule
-
-module A_28_ ( output PADDI, input A28 );
-
-  xo2iobuf A_pad_28( .Z(PADDI), .PAD(A28));
-
-  specify
-    (A28 => PADDI) = (0:0:0,0:0:0);
-    $width (posedge A28, 0:0:0);
-    $width (negedge A28, 0:0:0);
-  endspecify
-
-endmodule
-
-module xo2iobuf ( output Z, input PAD );
-
-  IBPD INST1( .I(PAD), .O(Z));
-endmodule
-
-module A_29_ ( output PADDI, input A29 );
-
-  xo2iobuf A_pad_29( .Z(PADDI), .PAD(A29));
-
-  specify
-    (A29 => PADDI) = (0:0:0,0:0:0);
-    $width (posedge A29, 0:0:0);
-    $width (negedge A29, 0:0:0);
-  endspecify
-
-endmodule
-
-module A_30_ ( output PADDI, input A30 );
-
-  xo2iobuf A_pad_30( .Z(PADDI), .PAD(A30));
-
-  specify
-    (A30 => PADDI) = (0:0:0,0:0:0);
-    $width (posedge A30, 0:0:0);
-    $width (negedge A30, 0:0:0);
-  endspecify
-
-endmodule
-
-module ROM_CS_N ( input PADDO, output ROM_CS_N );
-  wire   GNDI;
-
-  xo2iobuf0046 ROM_CS_N_pad( .I(PADDO), .T(GNDI), .PAD(ROM_CS_N));
-  gnd DRIVEGND( .PWR0(GNDI));
-
-  specify
-    (PADDO => ROM_CS_N) = (0:0:0,0:0:0);
-  endspecify
-
-endmodule
-
-module xo2iobuf0046 ( input I, T, output PAD );
-
-  OBZPD INST5( .I(I), .T(T), .O(PAD));
-endmodule
-
-module RAM_OE_N ( input PADDO, output RAM_OE_N );
-  wire   GNDI;
-
-  xo2iobuf0046 RAM_OE_N_pad( .I(PADDO), .T(GNDI), .PAD(RAM_OE_N));
-  gnd DRIVEGND( .PWR0(GNDI));
-
-  specify
-    (PADDO => RAM_OE_N) = (0:0:0,0:0:0);
-  endspecify
-
-endmodule
-
-module RAM_CS_N ( input PADDO, output RAM_CS_N );
-  wire   GNDI;
-
-  xo2iobuf0046 RAM_CS_N_pad( .I(PADDO), .T(GNDI), .PAD(RAM_CS_N));
-  gnd DRIVEGND( .PWR0(GNDI));
-
-  specify
-    (PADDO => RAM_CS_N) = (0:0:0,0:0:0);
-  endspecify
-
-endmodule
-
-module CLA_N ( input PADDO, output CLA_N );
-  wire   GNDI;
-
-  xo2iobuf0046 CLA_N_pad( .I(PADDO), .T(GNDI), .PAD(CLA_N));
-  gnd DRIVEGND( .PWR0(GNDI));
-
-  specify
-    (PADDO => CLA_N) = (0:0:0,0:0:0);
-  endspecify
-
-endmodule
-
-module A_31_ ( output PADDI, input A31 );
-
-  xo2iobuf A_pad_31( .Z(PADDI), .PAD(A31));
-
-  specify
-    (A31 => PADDI) = (0:0:0,0:0:0);
-    $width (posedge A31, 0:0:0);
-    $width (negedge A31, 0:0:0);
-  endspecify
-
-endmodule
-
-module RST ( output PADDI, input RST );
-
-  xo2iobuf RST_pad( .Z(PADDI), .PAD(RST));
-
-  specify
-    (RST => PADDI) = (0:0:0,0:0:0);
-    $width (posedge RST, 0:0:0);
-    $width (negedge RST, 0:0:0);
-  endspecify
-
-endmodule
-
-module ROM_BUFFER_OE_N ( input PADDO, output ROM_BUFFER_OE_N );
-  wire   GNDI;
-
-  xo2iobuf0046 ROM_BUFFER_OE_N_pad( .I(PADDO), .T(GNDI), .PAD(ROM_BUFFER_OE_N));
-  gnd DRIVEGND( .PWR0(GNDI));
-
-  specify
-    (PADDO => ROM_BUFFER_OE_N) = (0:0:0,0:0:0);
-  endspecify
-
-endmodule
-
-module A_23_ ( output PADDI, input A23 );
-
-  xo2iobuf A_pad_23( .Z(PADDI), .PAD(A23));
-
-  specify
-    (A23 => PADDI) = (0:0:0,0:0:0);
-    $width (posedge A23, 0:0:0);
-    $width (negedge A23, 0:0:0);
-  endspecify
-
-endmodule
-
-module A_24_ ( output PADDI, input A24 );
-
-  xo2iobuf A_pad_24( .Z(PADDI), .PAD(A24));
-
-  specify
-    (A24 => PADDI) = (0:0:0,0:0:0);
-    $width (posedge A24, 0:0:0);
-    $width (negedge A24, 0:0:0);
-  endspecify
-
+  ROM16X1A #(16'hEFEF) INST10( .AD0(A), .AD1(B), .AD2(C), .AD3(D), .DO0(Z));
 endmodule
 
 module A_25_ ( output PADDI, input A25 );
@@ -2384,6 +739,11 @@ module A_25_ ( output PADDI, input A25 );
 
 endmodule
 
+module xo2iobuf ( output Z, input PAD );
+
+  IBPD INST1( .I(PAD), .O(Z));
+endmodule
+
 module A_26_ ( output PADDI, input A26 );
 
   xo2iobuf A_pad_26( .Z(PADDI), .PAD(A26));
@@ -2396,86 +756,14 @@ module A_26_ ( output PADDI, input A26 );
 
 endmodule
 
-module TA_N ( input PADDO, output TA_N );
-  wire   GNDI;
+module A_28_ ( output PADDI, input A28 );
 
-  xo2iobuf0046 TA_N_pad( .I(PADDO), .T(GNDI), .PAD(TA_N));
-  gnd DRIVEGND( .PWR0(GNDI));
+  xo2iobuf A_pad_28( .Z(PADDI), .PAD(A28));
 
   specify
-    (PADDO => TA_N) = (0:0:0,0:0:0);
-  endspecify
-
-endmodule
-
-module A_27_ ( output PADDI, input A27 );
-
-  xo2iobuf A_pad_27( .Z(PADDI), .PAD(A27));
-
-  specify
-    (A27 => PADDI) = (0:0:0,0:0:0);
-    $width (posedge A27, 0:0:0);
-    $width (negedge A27, 0:0:0);
-  endspecify
-
-endmodule
-
-module RW_OUT ( input PADDO, output RW_OUT );
-  wire   GNDI;
-
-  xo2iobuf0046 RW_OUT_pad( .I(PADDO), .T(GNDI), .PAD(RW_OUT));
-  gnd DRIVEGND( .PWR0(GNDI));
-
-  specify
-    (PADDO => RW_OUT) = (0:0:0,0:0:0);
-  endspecify
-
-endmodule
-
-module ROM_OE_N ( input PADDO, output ROM_OE_N );
-  wire   GNDI;
-
-  xo2iobuf0046 ROM_OE_N_pad( .I(PADDO), .T(GNDI), .PAD(ROM_OE_N));
-  gnd DRIVEGND( .PWR0(GNDI));
-
-  specify
-    (PADDO => ROM_OE_N) = (0:0:0,0:0:0);
-  endspecify
-
-endmodule
-
-module LOCK ( input PADDO, output LOCK );
-  wire   GNDI;
-
-  xo2iobuf0046 LOCK_pad( .I(PADDO), .T(GNDI), .PAD(LOCK));
-  gnd DRIVEGND( .PWR0(GNDI));
-
-  specify
-    (PADDO => LOCK) = (0:0:0,0:0:0);
-  endspecify
-
-endmodule
-
-module SIZ1 ( output PADDI, input SIZ1 );
-
-  xo2iobuf SIZ1_pad( .Z(PADDI), .PAD(SIZ1));
-
-  specify
-    (SIZ1 => PADDI) = (0:0:0,0:0:0);
-    $width (posedge SIZ1, 0:0:0);
-    $width (negedge SIZ1, 0:0:0);
-  endspecify
-
-endmodule
-
-module SIZ0 ( output PADDI, input SIZ0 );
-
-  xo2iobuf SIZ0_pad( .Z(PADDI), .PAD(SIZ0));
-
-  specify
-    (SIZ0 => PADDI) = (0:0:0,0:0:0);
-    $width (posedge SIZ0, 0:0:0);
-    $width (negedge SIZ0, 0:0:0);
+    (A28 => PADDI) = (0:0:0,0:0:0);
+    $width (posedge A28, 0:0:0);
+    $width (negedge A28, 0:0:0);
   endspecify
 
 endmodule
@@ -2516,8 +804,205 @@ module CLK ( output PADDI, input CLK );
 
 endmodule
 
-module u_ZenPLL_PLLInst_0 ( input CLKI, CLKFB, RST, output LOCK, CLKOS3, 
-    CLKOS2, CLKOS, CLKOP );
+module A_23_ ( output PADDI, input A23 );
+
+  xo2iobuf A_pad_23( .Z(PADDI), .PAD(A23));
+
+  specify
+    (A23 => PADDI) = (0:0:0,0:0:0);
+    $width (posedge A23, 0:0:0);
+    $width (negedge A23, 0:0:0);
+  endspecify
+
+endmodule
+
+module A_24_ ( output PADDI, input A24 );
+
+  xo2iobuf A_pad_24( .Z(PADDI), .PAD(A24));
+
+  specify
+    (A24 => PADDI) = (0:0:0,0:0:0);
+    $width (posedge A24, 0:0:0);
+    $width (negedge A24, 0:0:0);
+  endspecify
+
+endmodule
+
+module CLA_N ( input PADDO, output CLA_N );
+  wire   GNDI;
+
+  xo2iobuf0023 CLA_N_pad( .I(PADDO), .T(GNDI), .PAD(CLA_N));
+  gnd DRIVEGND( .PWR0(GNDI));
+
+  specify
+    (PADDO => CLA_N) = (0:0:0,0:0:0);
+  endspecify
+
+endmodule
+
+module xo2iobuf0023 ( input I, T, output PAD );
+
+  OBZPD INST5( .I(I), .T(T), .O(PAD));
+endmodule
+
+module A_27_ ( output PADDI, input A27 );
+
+  xo2iobuf A_pad_27( .Z(PADDI), .PAD(A27));
+
+  specify
+    (A27 => PADDI) = (0:0:0,0:0:0);
+    $width (posedge A27, 0:0:0);
+    $width (negedge A27, 0:0:0);
+  endspecify
+
+endmodule
+
+module TA_N ( input PADDO, output TA_N );
+  wire   GNDI;
+
+  xo2iobuf0023 TA_N_pad( .I(PADDO), .T(GNDI), .PAD(TA_N));
+  gnd DRIVEGND( .PWR0(GNDI));
+
+  specify
+    (PADDO => TA_N) = (0:0:0,0:0:0);
+  endspecify
+
+endmodule
+
+module ROM_CS_N ( input PADDO, output ROM_CS_N );
+  wire   GNDI;
+
+  xo2iobuf0023 ROM_CS_N_pad( .I(PADDO), .T(GNDI), .PAD(ROM_CS_N));
+  gnd DRIVEGND( .PWR0(GNDI));
+
+  specify
+    (PADDO => ROM_CS_N) = (0:0:0,0:0:0);
+  endspecify
+
+endmodule
+
+module A_29_ ( output PADDI, input A29 );
+
+  xo2iobuf A_pad_29( .Z(PADDI), .PAD(A29));
+
+  specify
+    (A29 => PADDI) = (0:0:0,0:0:0);
+    $width (posedge A29, 0:0:0);
+    $width (negedge A29, 0:0:0);
+  endspecify
+
+endmodule
+
+module A_30_ ( output PADDI, input A30 );
+
+  xo2iobuf A_pad_30( .Z(PADDI), .PAD(A30));
+
+  specify
+    (A30 => PADDI) = (0:0:0,0:0:0);
+    $width (posedge A30, 0:0:0);
+    $width (negedge A30, 0:0:0);
+  endspecify
+
+endmodule
+
+module A_31_ ( output PADDI, input A31 );
+
+  xo2iobuf A_pad_31( .Z(PADDI), .PAD(A31));
+
+  specify
+    (A31 => PADDI) = (0:0:0,0:0:0);
+    $width (posedge A31, 0:0:0);
+    $width (negedge A31, 0:0:0);
+  endspecify
+
+endmodule
+
+module RAM_OE_N ( input PADDO, output RAM_OE_N );
+  wire   GNDI;
+
+  xo2iobuf0023 RAM_OE_N_pad( .I(PADDO), .T(GNDI), .PAD(RAM_OE_N));
+  gnd DRIVEGND( .PWR0(GNDI));
+
+  specify
+    (PADDO => RAM_OE_N) = (0:0:0,0:0:0);
+  endspecify
+
+endmodule
+
+module RST ( output PADDI, input RST );
+
+  xo2iobuf RST_pad( .Z(PADDI), .PAD(RST));
+
+  specify
+    (RST => PADDI) = (0:0:0,0:0:0);
+    $width (posedge RST, 0:0:0);
+    $width (negedge RST, 0:0:0);
+  endspecify
+
+endmodule
+
+module RAM_CS_N ( input PADDO, output RAM_CS_N );
+  wire   GNDI;
+
+  xo2iobuf0023 RAM_CS_N_pad( .I(PADDO), .T(GNDI), .PAD(RAM_CS_N));
+  gnd DRIVEGND( .PWR0(GNDI));
+
+  specify
+    (PADDO => RAM_CS_N) = (0:0:0,0:0:0);
+  endspecify
+
+endmodule
+
+module ROM_BUFFER_OE_N ( input PADDO, output ROM_BUFFER_OE_N );
+  wire   GNDI;
+
+  xo2iobuf0023 ROM_BUFFER_OE_N_pad( .I(PADDO), .T(GNDI), .PAD(ROM_BUFFER_OE_N));
+  gnd DRIVEGND( .PWR0(GNDI));
+
+  specify
+    (PADDO => ROM_BUFFER_OE_N) = (0:0:0,0:0:0);
+  endspecify
+
+endmodule
+
+module ROM_OE_N ( input PADDO, output ROM_OE_N );
+  wire   GNDI;
+
+  xo2iobuf0023 ROM_OE_N_pad( .I(PADDO), .T(GNDI), .PAD(ROM_OE_N));
+  gnd DRIVEGND( .PWR0(GNDI));
+
+  specify
+    (PADDO => ROM_OE_N) = (0:0:0,0:0:0);
+  endspecify
+
+endmodule
+
+module RW_OUT ( input PADDO, output RW_OUT );
+  wire   GNDI;
+
+  xo2iobuf0023 RW_OUT_pad( .I(PADDO), .T(GNDI), .PAD(RW_OUT));
+  gnd DRIVEGND( .PWR0(GNDI));
+
+  specify
+    (PADDO => RW_OUT) = (0:0:0,0:0:0);
+  endspecify
+
+endmodule
+
+module LOCK ( input PADDO, output LOCK );
+  wire   GNDI;
+
+  xo2iobuf0023 LOCK_pad( .I(PADDO), .T(GNDI), .PAD(LOCK));
+  gnd DRIVEGND( .PWR0(GNDI));
+
+  specify
+    (PADDO => LOCK) = (0:0:0,0:0:0);
+  endspecify
+
+endmodule
+
+module u_ZenPLL_PLLInst_0 ( input CLKI, CLKFB, RST, output LOCK, CLKOS3, CLKOS, 
+    CLKOP );
   wire   GNDI;
 
   EHXPLLJ_B \u_ZenPLL/PLLInst_0_EHXPLLJ ( .CLKI(CLKI), .CLKFB(CLKFB), 
@@ -2529,18 +1014,16 @@ module u_ZenPLL_PLLInst_0 ( input CLKI, CLKFB, RST, output LOCK, CLKOS3,
     .PLLDATI5(GNDI), .PLLDATI4(GNDI), .PLLDATI3(GNDI), .PLLDATI2(GNDI), 
     .PLLDATI1(GNDI), .PLLDATI0(GNDI), .PLLADDR4(GNDI), .PLLADDR3(GNDI), 
     .PLLADDR2(GNDI), .PLLADDR1(GNDI), .PLLADDR0(GNDI), .CLKOP(CLKOP), 
-    .CLKOS(CLKOS), .CLKOS2(CLKOS2), .CLKOS3(CLKOS3), .LOCK(LOCK), .INTLOCK(), 
+    .CLKOS(CLKOS), .CLKOS2(), .CLKOS3(CLKOS3), .LOCK(LOCK), .INTLOCK(), 
     .REFCLK(), .CLKINTFB(), .DPHSRC(), .PLLDATO7(), .PLLDATO6(), .PLLDATO5(), 
     .PLLDATO4(), .PLLDATO3(), .PLLDATO2(), .PLLDATO1(), .PLLDATO0(), .PLLACK());
   gnd DRIVEGND( .PWR0(GNDI));
 
   specify
     (CLKI => CLKOS3) = (0:0:0,0:0:0);
-    (CLKI => CLKOS2) = (0:0:0,0:0:0);
     (CLKI => CLKOS) = (0:0:0,0:0:0);
     (CLKI => CLKOP) = (0:0:0,0:0:0);
     (CLKFB => CLKOS3) = (0:0:0,0:0:0);
-    (CLKFB => CLKOS2) = (0:0:0,0:0:0);
     (CLKFB => CLKOS) = (0:0:0,0:0:0);
     (CLKFB => CLKOP) = (0:0:0,0:0:0);
   endspecify
@@ -2580,14 +1063,14 @@ module EHXPLLJ_B ( input CLKI, CLKFB, PHASESEL1, PHASESEL0, PHASEDIR,
   defparam INST10.CLKOP_FPHASE = 0;
   defparam INST10.CLKOP_TRIM_DELAY = 0;
   defparam INST10.CLKOP_TRIM_POL = "RISING";
-  defparam INST10.CLKOS2_CPHASE = 4;
+  defparam INST10.CLKOS2_CPHASE = 3;
   defparam INST10.CLKOS2_DIV = 3;
   defparam INST10.CLKOS2_ENABLE = "ENABLED";
-  defparam INST10.CLKOS2_FPHASE = 5;
-  defparam INST10.CLKOS3_CPHASE = 3;
-  defparam INST10.CLKOS3_DIV = 3;
+  defparam INST10.CLKOS2_FPHASE = 7;
+  defparam INST10.CLKOS3_CPHASE = 2;
+  defparam INST10.CLKOS3_DIV = 2;
   defparam INST10.CLKOS3_ENABLE = "ENABLED";
-  defparam INST10.CLKOS3_FPHASE = 1;
+  defparam INST10.CLKOS3_FPHASE = 4;
   defparam INST10.CLKOS_CPHASE = 20;
   defparam INST10.CLKOS_DIV = 12;
   defparam INST10.CLKOS_ENABLE = "ENABLED";
