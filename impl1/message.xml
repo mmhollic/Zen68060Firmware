@@ -97,7 +97,7 @@
             <ID>35901018</ID>
             <Severity>Info</Severity>
             <Dynamic>C:/lscc/diamond/3.14/ispfpga/userware/NT/SYNTHESIS_HEADERS/machxo2.v(1730): </Dynamic>
-            <Dynamic>EHXPLLJ(CLKOP_DIV=12,CLKOS_DIV=12,CLKOS2_DIV=3,CLKOS3_DIV=2,CLKOP_CPHASE=11,CLKOS_CPHASE=20,CLKOS2_CPHASE=3,CLKOS3_CPHASE=2,CLKOS2_FPHASE=7,CLKOS3_FPHASE=4,CLKOS_TRIM_DELAY=4,PLLRST_ENA=&quot;ENABLED&quot;)</Dynamic>
+            <Dynamic>EHXPLLJ(CLKOS2_DIV=2,CLKOS3_DIV=1,CLKOP_CPHASE=7,CLKOS_CPHASE=12,CLKOS2_CPHASE=2,CLKOS_FPHASE=6,CLKOS2_FPHASE=2,CLKOS3_FPHASE=4,PLLRST_ENA=&quot;ENABLED&quot;)</Dynamic>
             <Navigation>C:/lscc/diamond/3.14/ispfpga/userware/NT/SYNTHESIS_HEADERS/machxo2.v</Navigation>
             <Navigation>1730</Navigation>
         </Message>
@@ -112,15 +112,10 @@
         <Message>
             <ID>35901018</ID>
             <Severity>Info</Severity>
-            <Dynamic>c:/lscc/diamond/3.14/bin/nt64/zen68060firmware/zentimingsequencer.v(1): </Dynamic>
-            <Dynamic>ZenTimingSequencer</Dynamic>
-            <Navigation>c:/lscc/diamond/3.14/bin/nt64/zen68060firmware/zentimingsequencer.v</Navigation>
+            <Dynamic>c:/lscc/diamond/3.14/bin/nt64/zen68060firmware/zendelayline.v(1): </Dynamic>
+            <Dynamic>ZenDelayLine</Dynamic>
+            <Navigation>c:/lscc/diamond/3.14/bin/nt64/zen68060firmware/zendelayline.v</Navigation>
             <Navigation>1</Navigation>
-        </Message>
-        <Message>
-            <ID>35002005</ID>
-            <Severity>Warning</Severity>
-            <Dynamic>RW_IN</Dynamic>
         </Message>
         <Message>
             <ID>35002005</ID>
@@ -135,17 +130,7 @@
         <Message>
             <ID>35002005</ID>
             <Severity>Warning</Severity>
-            <Dynamic>RW_OUT</Dynamic>
-        </Message>
-        <Message>
-            <ID>35002005</ID>
-            <Severity>Warning</Severity>
             <Dynamic>CLA_N</Dynamic>
-        </Message>
-        <Message>
-            <ID>35002005</ID>
-            <Severity>Warning</Severity>
-            <Dynamic>ROM_CS_N</Dynamic>
         </Message>
         <Message>
             <ID>35002005</ID>
@@ -160,11 +145,6 @@
         <Message>
             <ID>35002005</ID>
             <Severity>Warning</Severity>
-            <Dynamic>RW_IN</Dynamic>
-        </Message>
-        <Message>
-            <ID>35002005</ID>
-            <Severity>Warning</Severity>
             <Dynamic>SIZ0</Dynamic>
         </Message>
         <Message>
@@ -173,72 +153,9 @@
             <Dynamic>SIZ1</Dynamic>
         </Message>
         <Message>
-            <ID>35002005</ID>
-            <Severity>Warning</Severity>
-            <Dynamic>RW_OUT</Dynamic>
-        </Message>
-        <Message>
-            <ID>35935014</ID>
-            <Severity>Warning</Severity>
-            <Dynamic>c:/lscc/diamond/3.14/bin/nt64/zen68060firmware/zentimingsequencer.v(73): </Dynamic>
-            <Dynamic>\u_RAM_TIMING/cs_i0</Dynamic>
-            <Navigation>c:/lscc/diamond/3.14/bin/nt64/zen68060firmware/zentimingsequencer.v</Navigation>
-            <Navigation>73</Navigation>
-        </Message>
-        <Message>
             <ID>35001779</ID>
             <Severity>Warning</Severity>
-            <Dynamic>\u_RAM_TIMING/remaining_i1</Dynamic>
-        </Message>
-        <Message>
-            <ID>35001779</ID>
-            <Severity>Warning</Severity>
-            <Dynamic>\u_RAM_TIMING/remaining_i3</Dynamic>
-        </Message>
-        <Message>
-            <ID>35001779</ID>
-            <Severity>Warning</Severity>
-            <Dynamic>\u_RAM_TIMING/cs_i8</Dynamic>
-        </Message>
-        <Message>
-            <ID>35001779</ID>
-            <Severity>Warning</Severity>
-            <Dynamic>\u_RAM_TIMING/cs_i9</Dynamic>
-        </Message>
-        <Message>
-            <ID>35001779</ID>
-            <Severity>Warning</Severity>
-            <Dynamic>\u_RAM_TIMING/oe_i7</Dynamic>
-        </Message>
-        <Message>
-            <ID>35001779</ID>
-            <Severity>Warning</Severity>
-            <Dynamic>\u_RAM_TIMING/oe_i8</Dynamic>
-        </Message>
-        <Message>
-            <ID>35001779</ID>
-            <Severity>Warning</Severity>
-            <Dynamic>\u_RAM_TIMING/oe_i9</Dynamic>
-        </Message>
-        <Message>
-            <ID>35001779</ID>
-            <Severity>Warning</Severity>
-            <Dynamic>\u_RAM_TIMING/ta_i6</Dynamic>
-        </Message>
-        <Message>
-            <ID>35001779</ID>
-            <Severity>Warning</Severity>
-            <Dynamic>\u_RAM_TIMING/ta_i7</Dynamic>
-        </Message>
-        <Message>
-            <ID>35001779</ID>
-            <Severity>Warning</Severity>
-            <Dynamic>\u_RAM_TIMING/ta_i8</Dynamic>
-        </Message>
-        <Message>
-            <ID>35001779</ID>
-            <Severity>Warning</Severity>
-            <Dynamic>\u_RAM_TIMING/ta_i9</Dynamic>
+            <Dynamic>romTrigger_28</Dynamic>
         </Message>
         <Message>
             <ID>35001611</ID>

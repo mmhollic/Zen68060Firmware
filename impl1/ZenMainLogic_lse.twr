@@ -1,6 +1,6 @@
 --------------------------------------------------------------------------------
 Lattice Synthesis Timing Report, Version  
-Sun Nov 29 14:13:42 2026
+Mon Dec 07 21:58:12 2026
 
 Copyright (c) 1991-1994 by NeoCAD Inc. All rights reserved.
 Copyright (c) 1995 AT&T Corp.   All rights reserved.
@@ -19,100 +19,117 @@ Report level:    verbose report, limited to 3 items per constraint
 
 ================================================================================
 Constraint: create_clock -period 5.000000 -name clk1 [get_nets EARLY_CLK]
-            0 items scored, 0 timing errors detected.
+            1 item scored, 0 timing errors detected.
 --------------------------------------------------------------------------------
+
+
+Passed:  The following path meets requirements by 2.594ns
+
+ Logical Details:  Cell type  Pin type       Cell name  (clock net +/-)
+
+   Source:         FD1S3AY    CK             previousTS_N_27  (from EARLY_CLK +)
+   Destination:    FD1S3JX    D              romTrigger_28  (to EARLY_CLK +)
+
+   Delay:                   2.273ns  (34.1% logic, 65.9% route), 2 logic levels.
+
+ Constraint Details:
+
+      2.273ns data_path previousTS_N_27 to romTrigger_28 meets
+      5.000ns delay constraint less
+      0.133ns L_S requirement (totaling 4.867ns) by 2.594ns
+
+ Path Details: previousTS_N_27 to romTrigger_28
+
+   Name    Fanout   Delay (ns)          Pins               Resource(Cell.Net)
+L_CO        ---     0.367             CK to Q              previousTS_N_27 (from EARLY_CLK)
+Route         2   e 0.838                                  previousTS_N
+LUT4        ---     0.408              A to Z              previousTS_N_I_0_30_1_lut
+Route         1   e 0.660                                  previousTS_N_N_8
+                  --------
+                    2.273  (34.1% logic, 65.9% route), 2 logic levels.
+
+Report: 2.406 ns is the maximum delay for this constraint.
+
 
 
 ================================================================================
 Constraint: create_clock -period 5.000000 -name clk0 [get_nets HI_FREQ_TIMING_CLK]
-            100 items scored, 0 timing errors detected.
+            22 items scored, 0 timing errors detected.
 --------------------------------------------------------------------------------
 
 
-Passed:  The following path meets requirements by 0.891ns
+Passed:  The following path meets requirements by 3.662ns
 
  Logical Details:  Cell type  Pin type       Cell name  (clock net +/-)
 
-   Source:         FD1P3AX    CK             \u_RAM_TIMING/remaining_i0  (from HI_FREQ_TIMING_CLK +)
-   Destination:    FD1P3IX    D              \u_RAM_TIMING/cs_i8  (to HI_FREQ_TIMING_CLK +)
+   Source:         FD1S3AX    CK             \u_romdelay/delay__1_i1  (from HI_FREQ_TIMING_CLK +)
+   Destination:    FD1S3AX    D              \u_romdelay/delay__1_i2  (to HI_FREQ_TIMING_CLK +)
 
-   Delay:                   3.976ns  (29.8% logic, 70.2% route), 3 logic levels.
+   Delay:                   1.205ns  (30.5% logic, 69.5% route), 1 logic levels.
 
  Constraint Details:
 
-      3.976ns data_path \u_RAM_TIMING/remaining_i0 to \u_RAM_TIMING/cs_i8 meets
+      1.205ns data_path \u_romdelay/delay__1_i1 to \u_romdelay/delay__1_i2 meets
       5.000ns delay constraint less
-      0.133ns L_S requirement (totaling 4.867ns) by 0.891ns
+      0.133ns L_S requirement (totaling 4.867ns) by 3.662ns
 
- Path Details: \u_RAM_TIMING/remaining_i0 to \u_RAM_TIMING/cs_i8
+ Path Details: \u_romdelay/delay__1_i1 to \u_romdelay/delay__1_i2
 
    Name    Fanout   Delay (ns)          Pins               Resource(Cell.Net)
-L_CO        ---     0.367             CK to Q              \u_RAM_TIMING/remaining_i0 (from HI_FREQ_TIMING_CLK)
-Route         4   e 0.977                                  \u_RAM_TIMING/remaining[0]
-LUT4        ---     0.408              A to Z              \u_RAM_TIMING/i3_4_lut_rep_13
-Route        12   e 1.156                                  \u_RAM_TIMING/n538
-LUT4        ---     0.408              B to Z              \u_RAM_TIMING/i369_2_lut
-Route         1   e 0.660                                  \u_RAM_TIMING/n90
+L_CO        ---     0.367             CK to Q              \u_romdelay/delay__1_i1 (from HI_FREQ_TIMING_CLK)
+Route         2   e 0.838                                  romTap[0]
                   --------
-                    3.976  (29.8% logic, 70.2% route), 3 logic levels.
+                    1.205  (30.5% logic, 69.5% route), 1 logic levels.
 
 
-Passed:  The following path meets requirements by 0.891ns
+Passed:  The following path meets requirements by 3.662ns
 
  Logical Details:  Cell type  Pin type       Cell name  (clock net +/-)
 
-   Source:         FD1P3AX    CK             \u_RAM_TIMING/remaining_i0  (from HI_FREQ_TIMING_CLK +)
-   Destination:    FD1S3AX    D              \u_RAM_TIMING/BUSY_34  (to HI_FREQ_TIMING_CLK +)
+   Source:         FD1S3AX    CK             \u_ramdelay/delay__0_i7  (from HI_FREQ_TIMING_CLK +)
+   Destination:    FD1S3AX    D              \u_ramdelay/delay__0_i8  (to HI_FREQ_TIMING_CLK +)
 
-   Delay:                   3.976ns  (29.8% logic, 70.2% route), 3 logic levels.
+   Delay:                   1.205ns  (30.5% logic, 69.5% route), 1 logic levels.
 
  Constraint Details:
 
-      3.976ns data_path \u_RAM_TIMING/remaining_i0 to \u_RAM_TIMING/BUSY_34 meets
+      1.205ns data_path \u_ramdelay/delay__0_i7 to \u_ramdelay/delay__0_i8 meets
       5.000ns delay constraint less
-      0.133ns L_S requirement (totaling 4.867ns) by 0.891ns
+      0.133ns L_S requirement (totaling 4.867ns) by 3.662ns
 
- Path Details: \u_RAM_TIMING/remaining_i0 to \u_RAM_TIMING/BUSY_34
+ Path Details: \u_ramdelay/delay__0_i7 to \u_ramdelay/delay__0_i8
 
    Name    Fanout   Delay (ns)          Pins               Resource(Cell.Net)
-L_CO        ---     0.367             CK to Q              \u_RAM_TIMING/remaining_i0 (from HI_FREQ_TIMING_CLK)
-Route         4   e 0.977                                  \u_RAM_TIMING/remaining[0]
-LUT4        ---     0.408              A to Z              \u_RAM_TIMING/i3_4_lut_rep_13
-Route        12   e 1.156                                  \u_RAM_TIMING/n538
-LUT4        ---     0.408              C to Z              \u_RAM_TIMING/i284_3_lut_3_lut
-Route         1   e 0.660                                  \u_RAM_TIMING/n291
+L_CO        ---     0.367             CK to Q              \u_ramdelay/delay__0_i7 (from HI_FREQ_TIMING_CLK)
+Route         2   e 0.838                                  ramTap[6]
                   --------
-                    3.976  (29.8% logic, 70.2% route), 3 logic levels.
+                    1.205  (30.5% logic, 69.5% route), 1 logic levels.
 
 
-Passed:  The following path meets requirements by 0.891ns
+Passed:  The following path meets requirements by 3.662ns
 
  Logical Details:  Cell type  Pin type       Cell name  (clock net +/-)
 
-   Source:         FD1P3AX    CK             \u_RAM_TIMING/remaining_i0  (from HI_FREQ_TIMING_CLK +)
-   Destination:    FD1P3IX    D              \u_RAM_TIMING/ta_i9  (to HI_FREQ_TIMING_CLK +)
+   Source:         FD1S3AX    CK             \u_ramdelay/delay__0_i1  (from HI_FREQ_TIMING_CLK +)
+   Destination:    FD1S3AX    D              \u_ramdelay/delay__0_i2  (to HI_FREQ_TIMING_CLK +)
 
-   Delay:                   3.976ns  (29.8% logic, 70.2% route), 3 logic levels.
+   Delay:                   1.205ns  (30.5% logic, 69.5% route), 1 logic levels.
 
  Constraint Details:
 
-      3.976ns data_path \u_RAM_TIMING/remaining_i0 to \u_RAM_TIMING/ta_i9 meets
+      1.205ns data_path \u_ramdelay/delay__0_i1 to \u_ramdelay/delay__0_i2 meets
       5.000ns delay constraint less
-      0.133ns L_S requirement (totaling 4.867ns) by 0.891ns
+      0.133ns L_S requirement (totaling 4.867ns) by 3.662ns
 
- Path Details: \u_RAM_TIMING/remaining_i0 to \u_RAM_TIMING/ta_i9
+ Path Details: \u_ramdelay/delay__0_i1 to \u_ramdelay/delay__0_i2
 
    Name    Fanout   Delay (ns)          Pins               Resource(Cell.Net)
-L_CO        ---     0.367             CK to Q              \u_RAM_TIMING/remaining_i0 (from HI_FREQ_TIMING_CLK)
-Route         4   e 0.977                                  \u_RAM_TIMING/remaining[0]
-LUT4        ---     0.408              A to Z              \u_RAM_TIMING/i3_4_lut_rep_13
-Route        12   e 1.156                                  \u_RAM_TIMING/n538
-LUT4        ---     0.408              B to Z              \u_RAM_TIMING/i356_2_lut
-Route         1   e 0.660                                  \u_RAM_TIMING/n109
+L_CO        ---     0.367             CK to Q              \u_ramdelay/delay__0_i1 (from HI_FREQ_TIMING_CLK)
+Route         2   e 0.838                                  ramTap[0]
                   --------
-                    3.976  (29.8% logic, 70.2% route), 3 logic levels.
+                    1.205  (30.5% logic, 69.5% route), 1 logic levels.
 
-Report: 4.109 ns is the maximum delay for this constraint.
+Report: 1.338 ns is the maximum delay for this constraint.
 
 
 Timing Report Summary
@@ -122,10 +139,10 @@ Constraint                              |   Constraint|       Actual|Levels
 --------------------------------------------------------------------------------
                                         |             |             |
 create_clock -period 5.000000 -name     |             |             |
-clk1 [get_nets EARLY_CLK]               |            -|            -|     0  
+clk1 [get_nets EARLY_CLK]               |     5.000 ns|     2.406 ns|     2  
                                         |             |             |
 create_clock -period 5.000000 -name     |             |             |
-clk0 [get_nets HI_FREQ_TIMING_CLK]      |     5.000 ns|     4.109 ns|     3  
+clk0 [get_nets HI_FREQ_TIMING_CLK]      |     5.000 ns|     1.338 ns|     1  
                                         |             |             |
 --------------------------------------------------------------------------------
 
@@ -139,8 +156,8 @@ Timing summary:
 
 Timing errors: 0  Score: 0
 
-Constraints cover  100 paths, 36 nets, and 87 connections (65.9% coverage)
+Constraints cover  23 paths, 26 nets, and 24 connections (26.4% coverage)
 
 
-Peak memory: 64335872 bytes, TRCE: 1044480 bytes, DLYMAN: 0 bytes
+Peak memory: 63696896 bytes, TRCE: 1368064 bytes, DLYMAN: 0 bytes
 CPU_TIME_REPORT: 0 secs 

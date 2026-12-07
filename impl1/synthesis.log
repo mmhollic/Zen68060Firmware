@@ -5,7 +5,7 @@ Copyright (c) 1995 AT&T Corp.   All rights reserved.
 Copyright (c) 1995-2001 Lucent Technologies Inc.  All rights reserved.
 Copyright (c) 2001 Agere Systems   All rights reserved.
 Copyright (c) 2002-2024 Lattice Semiconductor Corporation,  All rights reserved.
-Sun Nov 29 14:13:41 2026
+Mon Dec 07 21:58:12 2026
 
 
 Command Line:  synthesis -f Zen68060Firmware_impl1_lattice.synproj -gui -msgset C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/promote.xml 
@@ -66,14 +66,13 @@ The -syn option is FALSE.
 -p C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/impl1 (searchpath added)
 -p C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware (searchpath added)
 Verilog design file = C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/Zen68060MachMainLogic.v
-Verilog design file = C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/ZenShiftRegister.v
 Verilog design file = C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/ZenPLL.v
 Verilog design file = C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/ZenAddressDecode.v
 Verilog design file = C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/ZenRAM_CS_TA.v
 Verilog design file = C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/ZenROM_CS_TA.v
 Verilog design file = C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/ZenRAM_Line_CS_TA.v
 Verilog design file = C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/efb.v
-Verilog design file = C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/ZenTimingSequencer.v
+Verilog design file = C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/ZenDelayLine.v
 NGD file = Zen68060Firmware_impl1.ngd
 -sdc option: SDC file input not used.
 -lpf option: Output file option is ON.
@@ -85,22 +84,21 @@ Analyzing Verilog file C:/lscc/diamond/3.14/ispfpga/userware/NT/SYNTHESIS_HEADER
 Compile design.
 Compile Design Begin
 Analyzing Verilog file c:/lscc/diamond/3.14/bin/nt64/zen68060firmware/zen68060machmainlogic.v. VERI-1482
-Analyzing Verilog file c:/lscc/diamond/3.14/bin/nt64/zen68060firmware/zenshiftregister.v. VERI-1482
 Analyzing Verilog file c:/lscc/diamond/3.14/bin/nt64/zen68060firmware/zenpll.v. VERI-1482
 Analyzing Verilog file c:/lscc/diamond/3.14/bin/nt64/zen68060firmware/zenaddressdecode.v. VERI-1482
 Analyzing Verilog file c:/lscc/diamond/3.14/bin/nt64/zen68060firmware/zenram_cs_ta.v. VERI-1482
 Analyzing Verilog file c:/lscc/diamond/3.14/bin/nt64/zen68060firmware/zenrom_cs_ta.v. VERI-1482
 Analyzing Verilog file c:/lscc/diamond/3.14/bin/nt64/zen68060firmware/zenram_line_cs_ta.v. VERI-1482
 Analyzing Verilog file c:/lscc/diamond/3.14/bin/nt64/zen68060firmware/efb.v. VERI-1482
-Analyzing Verilog file c:/lscc/diamond/3.14/bin/nt64/zen68060firmware/zentimingsequencer.v. VERI-1482
+Analyzing Verilog file c:/lscc/diamond/3.14/bin/nt64/zen68060firmware/zendelayline.v. VERI-1482
 Analyzing Verilog file C:/lscc/diamond/3.14/ispfpga/userware/NT/SYNTHESIS_HEADERS/machxo2.v. VERI-1482
 Top module name (Verilog): ZenMainLogic
 INFO - synthesis: c:/lscc/diamond/3.14/bin/nt64/zen68060firmware/zen68060machmainlogic.v(1): compiling module ZenMainLogic. VERI-1018
 INFO - synthesis: c:/lscc/diamond/3.14/bin/nt64/zen68060firmware/zenpll.v(8): compiling module ZenPLL. VERI-1018
 INFO - synthesis: C:/lscc/diamond/3.14/ispfpga/userware/NT/SYNTHESIS_HEADERS/machxo2.v(1124): compiling module VLO. VERI-1018
-INFO - synthesis: C:/lscc/diamond/3.14/ispfpga/userware/NT/SYNTHESIS_HEADERS/machxo2.v(1730): compiling module EHXPLLJ(CLKOP_DIV=12,CLKOS_DIV=12,CLKOS2_DIV=3,CLKOS3_DIV=2,CLKOP_CPHASE=11,CLKOS_CPHASE=20,CLKOS2_CPHASE=3,CLKOS3_CPHASE=2,CLKOS2_FPHASE=7,CLKOS3_FPHASE=4,CLKOS_TRIM_DELAY=4,PLLRST_ENA="ENABLED"). VERI-1018
+INFO - synthesis: C:/lscc/diamond/3.14/ispfpga/userware/NT/SYNTHESIS_HEADERS/machxo2.v(1730): compiling module EHXPLLJ(CLKOS2_DIV=2,CLKOS3_DIV=1,CLKOP_CPHASE=7,CLKOS_CPHASE=12,CLKOS2_CPHASE=2,CLKOS_FPHASE=6,CLKOS2_FPHASE=2,CLKOS3_FPHASE=4,PLLRST_ENA="ENABLED"). VERI-1018
 INFO - synthesis: c:/lscc/diamond/3.14/bin/nt64/zen68060firmware/zenaddressdecode.v(1): compiling module ZenAddressDecode. VERI-1018
-INFO - synthesis: c:/lscc/diamond/3.14/bin/nt64/zen68060firmware/zentimingsequencer.v(1): compiling module ZenTimingSequencer. VERI-1018
+INFO - synthesis: c:/lscc/diamond/3.14/bin/nt64/zen68060firmware/zendelayline.v(1): compiling module ZenDelayLine. VERI-1018
 Loading NGL library 'C:/lscc/diamond/3.14/ispfpga/xo2c00a/data/xo2alib.ngl'...
 Loading NGL library 'C:/lscc/diamond/3.14/ispfpga/xo2c00/data/xo2clib.ngl'...
 Loading NGL library 'C:/lscc/diamond/3.14/ispfpga/mg5g00/data/mg5glib.ngl'...
@@ -108,38 +106,21 @@ Loading NGL library 'C:/lscc/diamond/3.14/ispfpga/or5g00/data/orc5glib.ngl'...
 Loading device for application map from file 'xo2c7000.nph' in environment: C:/lscc/diamond/3.14/ispfpga.
 Package Status:                     Final          Version 1.39.
 Top-level module name = ZenMainLogic.
-WARNING - synthesis: I/O Port RW_IN 's net has no driver and is unused.
 WARNING - synthesis: I/O Port SIZ0 's net has no driver and is unused.
 WARNING - synthesis: I/O Port SIZ1 's net has no driver and is unused.
-WARNING - synthesis: I/O Port RW_OUT 's net has no driver and is unused.
 WARNING - synthesis: I/O Port CLA_N 's net has no driver and is unused.
-WARNING - synthesis: I/O Port ROM_CS_N 's net has no driver and is unused.
 WARNING - synthesis: I/O Port ROM_OE_N 's net has no driver and is unused.
 WARNING - synthesis: I/O Port ROM_BUFFER_OE_N 's net has no driver and is unused.
 ######## Missing driver on net CLA_N. Patching with GND.
-######## Missing driver on net ROM_CS_N. Patching with GND.
 ######## Missing driver on net ROM_OE_N. Patching with GND.
 ######## Missing driver on net ROM_BUFFER_OE_N. Patching with GND.
 
 
 
-WARNING - synthesis: I/O Port RW_IN 's net has no driver and is unused.
 WARNING - synthesis: I/O Port SIZ0 's net has no driver and is unused.
 WARNING - synthesis: I/O Port SIZ1 's net has no driver and is unused.
-WARNING - synthesis: I/O Port RW_OUT 's net has no driver and is unused.
-WARNING - synthesis: c:/lscc/diamond/3.14/bin/nt64/zen68060firmware/zentimingsequencer.v(73): Register \u_RAM_TIMING/cs_i0 is stuck at One. VDB-5014
 GSR will not be inferred because no asynchronous signal was found in the netlist.
-WARNING - synthesis: Initial value found on instance \u_RAM_TIMING/remaining_i1 will be ignored.
-WARNING - synthesis: Initial value found on instance \u_RAM_TIMING/remaining_i3 will be ignored.
-WARNING - synthesis: Initial value found on instance \u_RAM_TIMING/cs_i8 will be ignored.
-WARNING - synthesis: Initial value found on instance \u_RAM_TIMING/cs_i9 will be ignored.
-WARNING - synthesis: Initial value found on instance \u_RAM_TIMING/oe_i7 will be ignored.
-WARNING - synthesis: Initial value found on instance \u_RAM_TIMING/oe_i8 will be ignored.
-WARNING - synthesis: Initial value found on instance \u_RAM_TIMING/oe_i9 will be ignored.
-WARNING - synthesis: Initial value found on instance \u_RAM_TIMING/ta_i6 will be ignored.
-WARNING - synthesis: Initial value found on instance \u_RAM_TIMING/ta_i7 will be ignored.
-WARNING - synthesis: Initial value found on instance \u_RAM_TIMING/ta_i8 will be ignored.
-WARNING - synthesis: Initial value found on instance \u_RAM_TIMING/ta_i9 will be ignored.
+WARNING - synthesis: Initial value found on instance romTrigger_28 will be ignored.
 Applying 200.000000 MHz constraint to all clocks
 
 WARNING - synthesis: No user .sdc file.
@@ -158,17 +139,15 @@ All blocks are expanded and NGD expansion is successful.
 Writing NGD file Zen68060Firmware_impl1.ngd.
 
 ################### Begin Area Report (ZenMainLogic)######################
-Number of register bits => 18 of 7209 (0 % )
+Number of register bits => 28 of 7209 (0 % )
 EHXPLLJ => 1
-FD1P3AX => 2
-FD1P3IX => 9
-FD1P3JX => 2
-FD1S3AX => 1
+FD1S3AX => 25
+FD1S3AY => 1
 FD1S3IX => 1
-FD1S3JX => 3
+FD1S3JX => 1
 GSR => 1
 IB => 13
-LUT4 => 24
+LUT4 => 8
 OB => 9
 ################### End Area Report ##################
 
@@ -179,25 +158,24 @@ TSALL => 1
 ################### Begin Clock Report ######################
 Clock Nets
 Number of Clocks: 3
-  Net : u_ZenPLL/HI_FREQ_TIMING_CLK, loads : 17
-  Net : u_ZenPLL/EARLY_CLK, loads : 1
+  Net : u_ZenPLL/HI_FREQ_TIMING_CLK, loads : 24
+  Net : u_ZenPLL/EARLY_CLK, loads : 4
   Net : CLK_c, loads : 1
 Clock Enable Nets
-Number of Clock Enables: 1
-Top 1 highest fanout Clock Enables:
-  Net : u_RAM_TIMING/HI_FREQ_TIMING_CLK_enable_13, loads : 13
+Number of Clock Enables: 0
+Top 0 highest fanout Clock Enables:
 Highest fanout non-clock nets
 Top 10 highest fanout non-clock nets:
-  Net : u_RAM_TIMING/HI_FREQ_TIMING_CLK_enable_13, loads : 13
-  Net : u_RAM_TIMING/n538, loads : 12
-  Net : u_RAM_TIMING/n347, loads : 11
-  Net : u_RAM_TIMING/oe_8_N_66_6, loads : 8
-  Net : startRAM, loads : 6
-  Net : u_RAM_TIMING/remaining_0, loads : 4
-  Net : u_RAM_TIMING/remaining_2, loads : 3
-  Net : u_RAM_TIMING/remaining_1, loads : 3
-  Net : u_RAM_TIMING/oe_6, loads : 2
-  Net : u_RAM_TIMING/remaining_3, loads : 2
+  Net : TS_N_c, loads : 3
+  Net : A_c_28, loads : 2
+  Net : A_c_27, loads : 2
+  Net : RW_OUT_c_c, loads : 2
+  Net : RAM_OE_N_c, loads : 2
+  Net : previousTS_N, loads : 2
+  Net : u_decode/n197, loads : 2
+  Net : RST_c, loads : 1
+  Net : A_c_31, loads : 1
+  Net : A_c_30, loads : 1
 ################### End Clock Report ##################
 
 Timing Report Summary
@@ -207,10 +185,10 @@ Constraint                              |   Constraint|       Actual|Levels
 --------------------------------------------------------------------------------
                                         |             |             |
 create_clock -period 5.000000 -name     |             |             |
-clk1 [get_nets EARLY_CLK]               |            -|            -|     0  
+clk1 [get_nets EARLY_CLK]               |  200.000 MHz|  415.628 MHz|     2  
                                         |             |             |
 create_clock -period 5.000000 -name     |             |             |
-clk0 [get_nets HI_FREQ_TIMING_CLK]      |  200.000 MHz|  243.368 MHz|     3  
+clk0 [get_nets HI_FREQ_TIMING_CLK]      |  200.000 MHz|  747.384 MHz|     1  
                                         |             |             |
 --------------------------------------------------------------------------------
 
@@ -218,8 +196,8 @@ clk0 [get_nets HI_FREQ_TIMING_CLK]      |  200.000 MHz|  243.368 MHz|     3
 All constraints were met.
 
 
-Peak Memory Usage: 61.465  MB
+Peak Memory Usage: 60.906  MB
 
 --------------------------------------------------------------
-Elapsed CPU time for LSE flow : 0.453  secs
+Elapsed CPU time for LSE flow : 0.422  secs
 --------------------------------------------------------------

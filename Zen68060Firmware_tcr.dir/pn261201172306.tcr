@@ -1,18 +1,51 @@
-#Start recording tcl command: 9/29/2026 20:19:16
+#Start recording tcl command: 11/30/2026 20:24:14
 #Project Location: C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware; Project name: Zen68060Firmware
 prj_project open "C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/Zen68060Firmware.ldf"
+prj_src add "C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/ZenDelayLine.v"
+prj_run Map -impl impl1
 prj_run Map -impl impl1
 prj_run PAR -impl impl1
-prj_run Export -impl impl1 -task IBIS
+prj_run Map -impl impl1
+prj_run PAR -impl impl1
+prj_run Export -impl impl1
+prj_src add "C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/ZenSim/ZenSim.spf"
+prj_run Export -impl impl1
+prj_run Map -impl impl1
+prj_run PAR -impl impl1
+prj_run Export -impl impl1
+prj_src add "C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/ZenSim/ZenSim.spf"
+prj_run Map -impl impl1
+prj_run PAR -impl impl1
+prj_run Map -impl impl1
+prj_run PAR -impl impl1
+prj_run Export -impl impl1
+prj_run Export -impl impl1
+prj_src add "C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/ZenSim/ZenSim.spf"
+prj_run Map -impl impl1
+prj_run PAR -impl impl1
+prj_src add "C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/ZenSim/ZenSim.spf"
+prj_run Map -impl impl1
+prj_run PAR -impl impl1
+prj_run Map -impl impl1
+prj_run PAR -impl impl1
+prj_run Export -impl impl1
+prj_src add "C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/ZenSim/ZenSim.spf"
+prj_run Map -impl impl1
+prj_run PAR -impl impl1
+prj_run Map -impl impl1
+prj_run PAR -impl impl1
 prj_run Export -impl impl1
 prj_src add "C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/ZenSim/ZenSim.spf"
 prj_run Map -impl impl1
 prj_run PAR -impl impl1
 prj_run Export -impl impl1
+prj_src add "C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/ZenSim/ZenSim.spf"
+prj_run Map -impl impl1
 prj_run PAR -impl impl1
 prj_run Export -impl impl1
+prj_src add "C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/ZenSim/ZenSim.spf"
 prj_run Map -impl impl1
-prj_run Map -impl impl1 -forceAll
+prj_run PAR -impl impl1
 prj_run Map -impl impl1
 prj_run PAR -impl impl1
 prj_run Export -impl impl1
@@ -20,36 +53,11 @@ prj_src add "C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/ZenSim/ZenSim.spf"
 prj_run Map -impl impl1
 prj_run PAR -impl impl1
 prj_run Export -impl impl1
-prj_run Map -impl impl1
-prj_run Map -impl impl1 -task MapVHDLSimFile
-prj_run PAR -impl impl1
-prj_run Export -impl impl1
+prj_src add "C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/ZenSim/ZenSim.spf"
 prj_run Map -impl impl1
 prj_run PAR -impl impl1
 prj_run Map -impl impl1
 prj_run PAR -impl impl1
 prj_run Export -impl impl1
-prj_run Map -impl impl1
-prj_run PAR -impl impl1
-prj_run Export -impl impl1
-prj_run Map -impl impl1
-prj_run PAR -impl impl1
-prj_run Map -impl impl1
-prj_run PAR -impl impl1
-prj_run Map -impl impl1
-prj_run PAR -impl impl1
-prj_run Export -impl impl1
-prj_run Map -impl impl1
-prj_run Map -impl impl1 -task MapVHDLSimFile
-prj_run PAR -impl impl1
-prj_run Export -impl impl1
-prj_run Map -impl impl1
-prj_run Map -impl impl1
-prj_run PAR -impl impl1
-prj_run Export -impl impl1
-prj_run Map -impl impl1
-prj_run PAR -impl impl1
-prj_run Map -impl impl1
-prj_run PAR -impl impl1
-prj_run Export -impl impl1
-#Stop recording: 10/1/2026 14:18:00
+prj_src add "C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/ZenSim/ZenSim.spf"
+#Stop recording: 12/1/2026 17:23:06

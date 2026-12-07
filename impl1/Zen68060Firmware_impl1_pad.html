@@ -14,7 +14,7 @@ Performance Grade:      6
 PACKAGE:          TQFP144
 Package Status:                     Final          Version 1.39
 
-Sun Nov 29 14:13:51 2026
+Mon Dec 07 21:58:53 2026
 
 Pinout by Port Name:
 +-----------------+----------+--------------+-------+-----------+-----------+--------------------------------------+
@@ -35,13 +35,13 @@ Pinout by Port Name:
 | RAM_CS_N        | 127/0    | LVCMOS33_OUT | PT18B |           |           | DRIVE:8mA PULL:DOWN SLEW:FAST        |
 | RAM_OE_N        | 143/0    | LVCMOS33_OUT | PT9A  |           |           | DRIVE:8mA PULL:DOWN SLEW:FAST        |
 | ROM_BUFFER_OE_N | 96/1     | LVCMOS33_OUT | PR9A  |           |           | DRIVE:8mA PULL:DOWN SLEW:FAST        |
-| ROM_CS_N        | 35/3     | LVCMOS33_OUT | PL25B |           |           | DRIVE:8mA PULL:DOWN SLEW:FAST        |
+| ROM_CS_N        | 2/5      | LVCMOS33_OUT | PL3B  |           |           | DRIVE:8mA PULL:DOWN SLEW:FAST        |
 | ROM_OE_N        | 34/3     | LVCMOS33_OUT | PL25A |           |           | DRIVE:8mA PULL:DOWN SLEW:FAST        |
 | RST             | 76/1     | LVCMOS33_IN  | PR23A |           |           | PULL:DOWN CLAMP:ON HYSTERESIS:SMALL  |
 | RW_IN           | 115/0    | LVCMOS33_IN  | PT28B |           |           | PULL:DOWN CLAMP:ON HYSTERESIS:SMALL  |
 | RW_OUT          | 73/1     | LVCMOS33_OUT | PR24B |           |           | DRIVE:8mA PULL:DOWN SLEW:FAST        |
 | TA_N            | 142/0    | LVCMOS33_OUT | PT9B  |           |           | DRIVE:8mA PULL:DOWN SLEW:FAST        |
-| TS_N            | 74/1     | LVCMOS33_IN  | PR24A |           |           | PULL:DOWN CLAMP:ON HYSTERESIS:SMALL  |
+| TS_N            | 1/5      | LVCMOS33_IN  | PL3A  |           |           | PULL:DOWN CLAMP:ON HYSTERESIS:SMALL  |
 +-----------------+----------+--------------+-------+-----------+-----------+--------------------------------------+
 
 Vccio by Bank:
@@ -67,8 +67,8 @@ Vccio by Bank:
 +----------+-----------------------+------------+--------------+-------+----------------+-----------+-----------+
 | Pin/Bank | Pin Info              | Preference | Buffer Type  | Site  | Dual Function  | PG Enable | BC Enable |
 +----------+-----------------------+------------+--------------+-------+----------------+-----------+-----------+
-| 1/5      |     unused, PULL:DOWN |            |              | PL3A  | L_GPLLT_FB     |           |           |
-| 2/5      |     unused, PULL:DOWN |            |              | PL3B  | L_GPLLC_FB     |           |           |
+| 1/5      | TS_N                  | LOCATED    | LVCMOS33_IN  | PL3A  | L_GPLLT_FB     |           |           |
+| 2/5      | ROM_CS_N              | LOCATED    | LVCMOS33_OUT | PL3B  | L_GPLLC_FB     |           |           |
 | 3/5      |     unused, PULL:DOWN |            |              | PL4A  | L_GPLLT_IN     |           |           |
 | 4/5      |     unused, PULL:DOWN |            |              | PL4B  | L_GPLLC_IN     |           |           |
 | 5/5      |     unused, PULL:DOWN |            |              | PL6A  | PCLKT5_0       |           |           |
@@ -95,7 +95,7 @@ Vccio by Bank:
 | 32/3     |     unused, PULL:DOWN |            |              | PL24A |                |           |           |
 | 33/3     |     unused, PULL:DOWN |            |              | PL24B |                |           |           |
 | 34/3     | ROM_OE_N              | LOCATED    | LVCMOS33_OUT | PL25A |                |           |           |
-| 35/3     | ROM_CS_N              | LOCATED    | LVCMOS33_OUT | PL25B |                |           |           |
+| 35/3     |     unused, PULL:DOWN |            |              | PL25B |                |           |           |
 | 38/2     |     unused, PULL:DOWN |            |              | PB4A  |                |           |           |
 | 39/2     |     unused, PULL:DOWN |            |              | PB4B  |                |           |           |
 | 40/2     |     unused, PULL:DOWN |            |              | PB6A  | CSSPIN         |           |           |
@@ -126,7 +126,7 @@ Vccio by Bank:
 | 70/2     |     unused, PULL:DOWN |            |              | PB38A | SN             |           |           |
 | 71/2     |     unused, PULL:DOWN |            |              | PB38B | SI/SISPI       |           |           |
 | 73/1     | RW_OUT                | LOCATED    | LVCMOS33_OUT | PR24B | DQ1            |           |           |
-| 74/1     | TS_N                  | LOCATED    | LVCMOS33_IN  | PR24A | DQ1            |           |           |
+| 74/1     |     unused, PULL:DOWN |            |              | PR24A | DQ1            |           |           |
 | 75/1     |     unused, PULL:DOWN |            |              | PR23B | DQ1            |           |           |
 | 76/1     | RST                   | LOCATED    | LVCMOS33_IN  | PR23A | DQ1            |           |           |
 | 77/1     | LOCK                  | LOCATED    | LVCMOS33_OUT | PR21B | DQ1            |           |           |
@@ -436,13 +436,13 @@ LOCATE  COMP  "LOCK"  SITE  "77";
 LOCATE  COMP  "RAM_CS_N"  SITE  "127";
 LOCATE  COMP  "RAM_OE_N"  SITE  "143";
 LOCATE  COMP  "ROM_BUFFER_OE_N"  SITE  "96";
-LOCATE  COMP  "ROM_CS_N"  SITE  "35";
+LOCATE  COMP  "ROM_CS_N"  SITE  "2";
 LOCATE  COMP  "ROM_OE_N"  SITE  "34";
 LOCATE  COMP  "RST"  SITE  "76";
 LOCATE  COMP  "RW_IN"  SITE  "115";
 LOCATE  COMP  "RW_OUT"  SITE  "73";
 LOCATE  COMP  "TA_N"  SITE  "142";
-LOCATE  COMP  "TS_N"  SITE  "74";
+LOCATE  COMP  "TS_N"  SITE  "1";
 
 #PLL
 LOCATE  COMP  "u_ZenPLL/PLLInst_0"  SITE  "RPLL" ;
@@ -456,7 +456,7 @@ Copyright (c) 1995 AT&T Corp.   All rights reserved.
 Copyright (c) 1995-2001 Lucent Technologies Inc.  All rights reserved.
 Copyright (c) 2001 Agere Systems   All rights reserved.
 Copyright (c) 2002-2024 Lattice Semiconductor Corporation,  All rights reserved.
-Sun Nov 29 14:13:52 2026
+Mon Dec 07 21:58:53 2026
 
 
 

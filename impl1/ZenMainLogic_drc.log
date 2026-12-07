@@ -15,7 +15,7 @@ WARNING - synthesis: input pad net 'SIZ1' has no legal load.
 WARNING - synthesis: DRC complete with 4 warnings.
 
 Design Results:
-     69 blocks expanded
+     63 blocks expanded
 completed the first expansion
 All blocks are expanded and NGD expansion is successful.
 Writing NGD file Zen68060Firmware_impl1.ngd.

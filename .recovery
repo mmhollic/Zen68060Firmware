@@ -9,9 +9,6 @@
         <Source name="ZenSim.v" type="Verilog" type_short="Verilog" syn_sim="SimOnly">
             <Options/>
         </Source>
-        <Source name="ZenShiftRegister.v" type="Verilog" type_short="Verilog">
-            <Options/>
-        </Source>
         <Source name="ZenPLL.ipx" type="IPX_Module" type_short="IPX">
             <Options/>
         </Source>
@@ -28,9 +25,6 @@
             <Options/>
         </Source>
         <Source name="efb.ipx" type="IPX_Module" type_short="IPX">
-            <Options/>
-        </Source>
-        <Source name="ZenTimingSequencer.v" type="Verilog" type_short="Verilog">
             <Options/>
         </Source>
         <Source name="ZenDelayLine.v" type="Verilog" type_short="Verilog">

@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<DiamondModule name="ZenPLL" module="ZenPLL" VendorName="Lattice Semiconductor Corporation" generator="IPexpress" date="2026 11 29 14:13:38.284" version="5.8" type="Module" synthesis="lse" source_format="Verilog HDL">
+<DiamondModule name="ZenPLL" module="ZenPLL" VendorName="Lattice Semiconductor Corporation" generator="IPexpress" date="2026 12 01 21:29:32.444" version="5.8" type="Module" synthesis="lse" source_format="Verilog HDL">
   <Package>
-		<File name="ZenPLL.lpc" type="lpc" modified="2026 11 29 14:13:37.331"/>
-		<File name="ZenPLL.v" type="top_level_verilog" modified="2026 11 29 14:13:37.403"/>
-		<File name="ZenPLL_tmpl.v" type="template_verilog" modified="2026 11 29 14:13:37.403"/>
+		<File name="ZenPLL.lpc" type="lpc" modified="2026 12 01 21:29:30.249"/>
+		<File name="ZenPLL.v" type="top_level_verilog" modified="2026 12 01 21:29:30.412"/>
+		<File name="ZenPLL_tmpl.v" type="template_verilog" modified="2026 12 01 21:29:30.412"/>
   </Package>
 </DiamondModule>

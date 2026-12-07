@@ -3,30 +3,37 @@ Report for cell ZenMainLogic
    Instance path: ZenMainLogic
                      Cell usage:
                                   cell	      count    Res Usage(%)
-                                  SLIC	      16.00        100.0
-                                  LUT4	      25.00        100.0
+                                  SLIC	      15.00        100.0
+                                  LUT4	       8.00        100.0
                                  IOBUF	         22        100.0
-                                PFUREG	         18        100.0
+                                PFUREG	         28        100.0
 SUB MODULES
                                   cell	      count    SLC Usage(%)
-                    ZenTimingSequencer	          1        89.6
                                 ZenPLL	          1         0.0
-                      ZenAddressDecode	          1         6.3
+                          ZenDelayLine	          1        47.8
+                       ZenDelayLine_U0	          1        26.7
+                      ZenAddressDecode	          1         7.8
+---------------------------------------------------
+Report for cell ZenDelayLine_U0
+   Instance path: ZenMainLogic/u_ramdelay
+                     Cell usage:
+                                  cell	      count    Res Usage(%)
+                                  SLIC	       4.00        26.7
+                                PFUREG	          8        28.6
 ---------------------------------------------------
 Report for cell ZenAddressDecode
    Instance path: ZenMainLogic/u_decode
                      Cell usage:
                                   cell	      count    Res Usage(%)
-                                  SLIC	       1.00         6.3
-                                  LUT4	       3.00        12.0
+                                  SLIC	       1.17         7.8
+                                  LUT4	       4.00        50.0
 ---------------------------------------------------
-Report for cell ZenTimingSequencer
-   Instance path: ZenMainLogic/u_RAM_TIMING
+Report for cell ZenDelayLine
+   Instance path: ZenMainLogic/u_romdelay
                      Cell usage:
                                   cell	      count    Res Usage(%)
-                                  SLIC	      14.33        89.6
-                                  LUT4	      21.00        84.0
-                                PFUREG	         17        94.4
+                                  SLIC	       7.17        47.8
+                                PFUREG	         16        57.1
 ---------------------------------------------------
 Report for cell ZenPLL
    Instance path: ZenMainLogic/u_ZenPLL
