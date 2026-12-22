@@ -1,5 +1,5 @@
 // Verilog netlist produced by program LSE :  version Diamond (64-bit) 3.14.0.75.2
-// Netlist written on Mon Dec 07 21:58:12 2026
+// Netlist written on Tue Dec 22 13:37:10 2026
 //
 // Verilog Description of module ZenMainLogic
 //
@@ -27,46 +27,47 @@ module ZenMainLogic (LOCK, RST, A, CLK, TS_N, RW_IN, SIZ0, SIZ1,
     wire GND_net /* synthesis DOUT="TRUE", SLEWRATE="FAST" */ ;   // c:/lscc/diamond/3.14/bin/nt64/zen68060firmware/zenpll.v(21[10:19])
     wire CLK_c /* synthesis is_clock=1 */ ;   // c:/lscc/diamond/3.14/bin/nt64/zen68060firmware/zen68060machmainlogic.v(5[13:16])
     wire RW_OUT_c_c /* synthesis DOUT="TRUE", SLEWRATE="FAST" */ ;   // c:/lscc/diamond/3.14/bin/nt64/zen68060firmware/zen68060machmainlogic.v(10[14:20])
-    wire TA_N_c /* synthesis DOUT="TRUE", SLEWRATE="FAST" */ ;   // c:/lscc/diamond/3.14/bin/nt64/zen68060firmware/zen68060machmainlogic.v(11[14:18])
     wire RAM_CS_N_c /* synthesis DOUT="TRUE", SLEWRATE="FAST" */ ;   // c:/lscc/diamond/3.14/bin/nt64/zen68060firmware/zen68060machmainlogic.v(13[14:22])
-    wire RAM_OE_N_c /* synthesis DOUT="TRUE", SLEWRATE="FAST" */ ;   // c:/lscc/diamond/3.14/bin/nt64/zen68060firmware/zen68060machmainlogic.v(14[14:22])
     wire ROM_CS_N_c /* synthesis DOUT="TRUE", SLEWRATE="FAST" */ ;   // c:/lscc/diamond/3.14/bin/nt64/zen68060firmware/zen68060machmainlogic.v(15[14:22])
     wire EARLY_CLK /* synthesis is_clock=1, SET_AS_NETWORK=EARLY_CLK */ ;   // c:/lscc/diamond/3.14/bin/nt64/zen68060firmware/zen68060machmainlogic.v(28[7:16])
     wire HI_FREQ_TIMING_CLK /* synthesis is_clock=1, SET_AS_NETWORK=HI_FREQ_TIMING_CLK */ ;   // c:/lscc/diamond/3.14/bin/nt64/zen68060firmware/zen68060machmainlogic.v(29[7:25])
     
     wire LOCK_c, RST_c, A_c_31, A_c_30, A_c_29, A_c_28, A_c_27, 
-        A_c_26, A_c_25, A_c_24, A_c_23, TS_N_c, ramTrigger, sampledRW, 
-        previousTS_N;
-    wire [31:0]ramTap;   // c:/lscc/diamond/3.14/bin/nt64/zen68060firmware/zen68060machmainlogic.v(95[14:20])
-    wire [31:0]romTap;   // c:/lscc/diamond/3.14/bin/nt64/zen68060firmware/zen68060machmainlogic.v(102[14:20])
+        A_c_26, A_c_25, A_c_24, A_c_23, TS_N_c, ramTrigger, romTrigger, 
+        sampledRW, previousTS_N;
+    wire [31:0]ramTap;   // c:/lscc/diamond/3.14/bin/nt64/zen68060firmware/zen68060machmainlogic.v(94[14:20])
+    wire [31:0]romTap;   // c:/lscc/diamond/3.14/bin/nt64/zen68060firmware/zen68060machmainlogic.v(101[14:20])
     
-    wire TS_N_N_6, previousTS_N_N_8, RAM_ADDR_N_17, VCC_net;
+    wire TS_N_N_14, previousTS_N_N_17, romTap_15__N_1, n299, RAM_ADDR_N_18, 
+        VCC_net;
     
-    VHI i83 (.Z(VCC_net));
+    VHI i84 (.Z(VCC_net));
     OB CLA_N_pad (.I(GND_net), .O(CLA_N));   // c:/lscc/diamond/3.14/bin/nt64/zen68060firmware/zen68060machmainlogic.v(12[14:19])
-    OB TA_N_pad (.I(TA_N_c), .O(TA_N));   // c:/lscc/diamond/3.14/bin/nt64/zen68060firmware/zen68060machmainlogic.v(11[14:18])
+    OB TA_N_pad (.I(GND_net), .O(TA_N));   // c:/lscc/diamond/3.14/bin/nt64/zen68060firmware/zen68060machmainlogic.v(11[14:18])
     OB RW_OUT_pad (.I(RW_OUT_c_c), .O(RW_OUT));   // c:/lscc/diamond/3.14/bin/nt64/zen68060firmware/zen68060machmainlogic.v(10[14:20])
-    FD1S3JX romTrigger_28 (.D(previousTS_N_N_8), .CK(EARLY_CLK), .PD(TS_N_N_6), 
-            .Q(RAM_OE_N_c)) /* synthesis lse_init_val=0 */ ;   // c:/lscc/diamond/3.14/bin/nt64/zen68060firmware/zen68060machmainlogic.v(84[9] 91[5])
-    defparam romTrigger_28.GSR = "ENABLED";
-    FD1S3AX sampledRW_25 (.D(RW_OUT_c_c), .CK(EARLY_CLK), .Q(sampledRW)) /* synthesis lse_init_val=0 */ ;   // c:/lscc/diamond/3.14/bin/nt64/zen68060firmware/zen68060machmainlogic.v(84[9] 91[5])
-    defparam sampledRW_25.GSR = "ENABLED";
+    FD1S3JX romTrigger_29 (.D(previousTS_N_N_17), .CK(EARLY_CLK), .PD(TS_N_N_14), 
+            .Q(romTrigger)) /* synthesis lse_init_val=0 */ ;   // c:/lscc/diamond/3.14/bin/nt64/zen68060firmware/zen68060machmainlogic.v(83[9] 90[5])
+    defparam romTrigger_29.GSR = "ENABLED";
+    FD1S3AX sampledRW_26 (.D(RW_OUT_c_c), .CK(EARLY_CLK), .Q(sampledRW)) /* synthesis lse_init_val=0 */ ;   // c:/lscc/diamond/3.14/bin/nt64/zen68060firmware/zen68060machmainlogic.v(83[9] 90[5])
+    defparam sampledRW_26.GSR = "ENABLED";
     IB A_pad_31 (.I(A[31]), .O(A_c_31));   // c:/lscc/diamond/3.14/bin/nt64/zen68060firmware/zen68060machmainlogic.v(4[22:23])
     VLO i1 (.Z(GND_net));
-    OB ROM_CS_N_pad (.I(ROM_CS_N_c), .O(ROM_CS_N));   // c:/lscc/diamond/3.14/bin/nt64/zen68060firmware/zen68060machmainlogic.v(15[14:22])
-    OB RAM_OE_N_pad (.I(RAM_OE_N_c), .O(RAM_OE_N));   // c:/lscc/diamond/3.14/bin/nt64/zen68060firmware/zen68060machmainlogic.v(14[14:22])
-    IB RST_pad (.I(RST), .O(RST_c));   // c:/lscc/diamond/3.14/bin/nt64/zen68060firmware/zen68060machmainlogic.v(3[13:16])
     PUR PUR_INST (.PUR(VCC_net));
     defparam PUR_INST.RST_PULSE = 1;
-    TSALL TSALL_INST (.TSALL(GND_net));
-    LUT4 TS_N_I_0_1_lut (.A(TS_N_c), .Z(TS_N_N_6)) /* synthesis lut_function=(!(A)) */ ;   // c:/lscc/diamond/3.14/bin/nt64/zen68060firmware/zen68060machmainlogic.v(89[17:24])
-    defparam TS_N_I_0_1_lut.init = 16'h5555;
-    LUT4 i120_4_lut (.A(ramTap[0]), .B(ramTap[6]), .C(ramTap[7]), .D(sampledRW), 
-         .Z(RAM_CS_N_c)) /* synthesis lut_function=((B (C+!(D))+!B (C (D)))+!A) */ ;   // c:/lscc/diamond/3.14/bin/nt64/zen68060firmware/zen68060machmainlogic.v(110[24:75])
-    defparam i120_4_lut.init = 16'hf5dd;
-    FD1S3IX ramTrigger_26 (.D(RAM_ADDR_N_17), .CK(EARLY_CLK), .CD(TS_N_c), 
-            .Q(ramTrigger)) /* synthesis lse_init_val=0 */ ;   // c:/lscc/diamond/3.14/bin/nt64/zen68060firmware/zen68060machmainlogic.v(84[9] 91[5])
-    defparam ramTrigger_26.GSR = "ENABLED";
+    LUT4 i195_4_lut (.A(ramTap[0]), .B(ramTap[6]), .C(ramTap[7]), .D(sampledRW), 
+         .Z(RAM_CS_N_c)) /* synthesis lut_function=((B (C+!(D))+!B (C (D)))+!A) */ ;   // c:/lscc/diamond/3.14/bin/nt64/zen68060firmware/zen68060machmainlogic.v(109[24:75])
+    defparam i195_4_lut.init = 16'hf5dd;
+    OB ROM_CS_N_pad (.I(ROM_CS_N_c), .O(ROM_CS_N));   // c:/lscc/diamond/3.14/bin/nt64/zen68060firmware/zen68060machmainlogic.v(15[14:22])
+    OB RAM_OE_N_pad (.I(GND_net), .O(RAM_OE_N));   // c:/lscc/diamond/3.14/bin/nt64/zen68060firmware/zen68060machmainlogic.v(14[14:22])
+    IB RST_pad (.I(RST), .O(RST_c));   // c:/lscc/diamond/3.14/bin/nt64/zen68060firmware/zen68060machmainlogic.v(3[13:16])
+    LUT4 previousTS_N_I_0_1_lut (.A(previousTS_N), .Z(previousTS_N_N_17)) /* synthesis lut_function=(!(A)) */ ;   // c:/lscc/diamond/3.14/bin/nt64/zen68060firmware/zen68060machmainlogic.v(88[25:40])
+    defparam previousTS_N_I_0_1_lut.init = 16'h5555;
+    FD1S3IX ramTrigger_27 (.D(RAM_ADDR_N_18), .CK(EARLY_CLK), .CD(TS_N_c), 
+            .Q(ramTrigger)) /* synthesis lse_init_val=0 */ ;   // c:/lscc/diamond/3.14/bin/nt64/zen68060firmware/zen68060machmainlogic.v(83[9] 90[5])
+    defparam ramTrigger_27.GSR = "ENABLED";
+    LUT4 ROM_CS_N_I_0_4_lut (.A(romTap[0]), .B(previousTS_N), .C(romTap[15]), 
+         .D(n299), .Z(ROM_CS_N_c)) /* synthesis lut_function=(A (B (C)+!B (C (D)))+!A (B+(D))) */ ;   // c:/lscc/diamond/3.14/bin/nt64/zen68060firmware/zen68060machmainlogic.v(112[24:79])
+    defparam ROM_CS_N_I_0_4_lut.init = 16'hf5c4;
     OB ROM_BUFFER_OE_N_pad (.I(GND_net), .O(ROM_BUFFER_OE_N));   // c:/lscc/diamond/3.14/bin/nt64/zen68060firmware/zen68060machmainlogic.v(17[14:29])
     OB ROM_OE_N_pad (.I(GND_net), .O(ROM_OE_N));   // c:/lscc/diamond/3.14/bin/nt64/zen68060firmware/zen68060machmainlogic.v(16[14:22])
     OB LOCK_pad (.I(LOCK_c), .O(LOCK));   // c:/lscc/diamond/3.14/bin/nt64/zen68060firmware/zen68060machmainlogic.v(2[14:18])
@@ -82,33 +83,26 @@ module ZenMainLogic (LOCK, RST, A, CLK, TS_N, RW_IN, SIZ0, SIZ1,
     IB CLK_pad (.I(CLK), .O(CLK_c));   // c:/lscc/diamond/3.14/bin/nt64/zen68060firmware/zen68060machmainlogic.v(5[13:16])
     IB TS_N_pad (.I(TS_N), .O(TS_N_c));   // c:/lscc/diamond/3.14/bin/nt64/zen68060firmware/zen68060machmainlogic.v(6[13:17])
     IB RW_OUT_c_pad (.I(RW_IN), .O(RW_OUT_c_c));   // c:/lscc/diamond/3.14/bin/nt64/zen68060firmware/zen68060machmainlogic.v(7[13:18])
-    FD1S3AY previousTS_N_27 (.D(TS_N_c), .CK(EARLY_CLK), .Q(previousTS_N)) /* synthesis lse_init_val=1 */ ;   // c:/lscc/diamond/3.14/bin/nt64/zen68060firmware/zen68060machmainlogic.v(84[9] 91[5])
-    defparam previousTS_N_27.GSR = "ENABLED";
+    FD1S3AY previousTS_N_28 (.D(TS_N_c), .CK(EARLY_CLK), .Q(previousTS_N)) /* synthesis lse_init_val=1 */ ;   // c:/lscc/diamond/3.14/bin/nt64/zen68060firmware/zen68060machmainlogic.v(83[9] 90[5])
+    defparam previousTS_N_28.GSR = "ENABLED";
     ZenDelayLine_U0 u_ramdelay (.\ramTap[0] (ramTap[0]), .HI_FREQ_TIMING_CLK(HI_FREQ_TIMING_CLK), 
-            .ramTrigger(ramTrigger), .\ramTap[6] (ramTap[6]), .\ramTap[7] (ramTap[7])) /* synthesis syn_module_defined=1 */ ;   // c:/lscc/diamond/3.14/bin/nt64/zen68060firmware/zen68060machmainlogic.v(96[15] 100[3])
-    ZenAddressDecode u_decode (.A_c_25(A_c_25), .A_c_24(A_c_24), .A_c_30(A_c_30), 
-            .A_c_23(A_c_23), .A_c_29(A_c_29), .A_c_26(A_c_26), .A_c_31(A_c_31), 
-            .A_c_27(A_c_27), .A_c_28(A_c_28), .RAM_ADDR_N_17(RAM_ADDR_N_17), 
-            .TA_N_c(TA_N_c)) /* synthesis syn_module_defined=1 */ ;   // c:/lscc/diamond/3.14/bin/nt64/zen68060firmware/zen68060machmainlogic.v(64[22] 68[3])
-    LUT4 previousTS_N_I_0_30_1_lut (.A(previousTS_N), .Z(previousTS_N_N_8)) /* synthesis lut_function=(!(A)) */ ;   // c:/lscc/diamond/3.14/bin/nt64/zen68060firmware/zen68060machmainlogic.v(89[25:40])
-    defparam previousTS_N_I_0_30_1_lut.init = 16'h5555;
+            .ramTrigger(ramTrigger), .\ramTap[6] (ramTap[6]), .\ramTap[7] (ramTap[7])) /* synthesis syn_module_defined=1 */ ;   // c:/lscc/diamond/3.14/bin/nt64/zen68060firmware/zen68060machmainlogic.v(95[15] 99[3])
+    ZenAddressDecode u_decode (.A_c_27(A_c_27), .A_c_28(A_c_28), .RAM_ADDR_N_18(RAM_ADDR_N_18), 
+            .romTrigger(romTrigger), .romTap_15__N_1(romTap_15__N_1), .A_c_25(A_c_25), 
+            .A_c_24(A_c_24), .A_c_30(A_c_30), .A_c_23(A_c_23), .A_c_29(A_c_29), 
+            .A_c_26(A_c_26), .A_c_31(A_c_31), .n299(n299)) /* synthesis syn_module_defined=1 */ ;   // c:/lscc/diamond/3.14/bin/nt64/zen68060firmware/zen68060machmainlogic.v(63[22] 67[3])
     GSR GSR_INST (.GSR(VCC_net));
     ZenDelayLine u_romdelay (.\romTap[0] (romTap[0]), .HI_FREQ_TIMING_CLK(HI_FREQ_TIMING_CLK), 
-            .RAM_OE_N_c(RAM_OE_N_c), .\romTap[15] (romTap[15])) /* synthesis syn_module_defined=1 */ ;   // c:/lscc/diamond/3.14/bin/nt64/zen68060firmware/zen68060machmainlogic.v(103[15] 107[3])
-    LUT4 ROM_CS_N_I_0_4_lut (.A(romTap[0]), .B(previousTS_N), .C(romTap[15]), 
-         .D(TA_N_c), .Z(ROM_CS_N_c)) /* synthesis lut_function=(A (B (C)+!B !((D)+!C))+!A (B+!(D))) */ ;   // c:/lscc/diamond/3.14/bin/nt64/zen68060firmware/zen68060machmainlogic.v(113[24:79])
-    defparam ROM_CS_N_I_0_4_lut.init = 16'hc4f5;
+            .romTap_15__N_1(romTap_15__N_1), .\romTap[15] (romTap[15])) /* synthesis syn_module_defined=1 */ ;   // c:/lscc/diamond/3.14/bin/nt64/zen68060firmware/zen68060machmainlogic.v(102[15] 106[3])
+    TSALL TSALL_INST (.TSALL(GND_net));
+    LUT4 TS_N_I_0_1_lut (.A(TS_N_c), .Z(TS_N_N_14)) /* synthesis lut_function=(!(A)) */ ;   // c:/lscc/diamond/3.14/bin/nt64/zen68060firmware/zen68060machmainlogic.v(86[17:22])
+    defparam TS_N_I_0_1_lut.init = 16'h5555;
     ZenPLL u_ZenPLL (.CLK_c(CLK_c), .RST_c(RST_c), .EARLY_CLK(EARLY_CLK), 
            .HI_FREQ_TIMING_CLK(HI_FREQ_TIMING_CLK), .LOCK_c(LOCK_c), .GND_net(GND_net)) /* synthesis NGD_DRC_MASK=1, syn_module_defined=1 */ ;   // c:/lscc/diamond/3.14/bin/nt64/zen68060firmware/zen68060machmainlogic.v(32[9] 40[3])
     
 endmodule
 //
 // Verilog Description of module PUR
-// module not written out since it is a black-box. 
-//
-
-//
-// Verilog Description of module TSALL
 // module not written out since it is a black-box. 
 //
 
@@ -149,8 +143,14 @@ endmodule
 // Verilog Description of module ZenAddressDecode
 //
 
-module ZenAddressDecode (A_c_25, A_c_24, A_c_30, A_c_23, A_c_29, A_c_26, 
-            A_c_31, A_c_27, A_c_28, RAM_ADDR_N_17, TA_N_c) /* synthesis syn_module_defined=1 */ ;
+module ZenAddressDecode (A_c_27, A_c_28, RAM_ADDR_N_18, romTrigger, 
+            romTap_15__N_1, A_c_25, A_c_24, A_c_30, A_c_23, A_c_29, 
+            A_c_26, A_c_31, n299) /* synthesis syn_module_defined=1 */ ;
+    input A_c_27;
+    input A_c_28;
+    output RAM_ADDR_N_18;
+    input romTrigger;
+    output romTap_15__N_1;
     input A_c_25;
     input A_c_24;
     input A_c_30;
@@ -158,40 +158,39 @@ module ZenAddressDecode (A_c_25, A_c_24, A_c_30, A_c_23, A_c_29, A_c_26,
     input A_c_29;
     input A_c_26;
     input A_c_31;
-    input A_c_27;
-    input A_c_28;
-    output RAM_ADDR_N_17;
-    output TA_N_c;
+    output n299;
     
-    wire TA_N_c /* synthesis DOUT="TRUE", SLEWRATE="FAST" */ ;   // c:/lscc/diamond/3.14/bin/nt64/zen68060firmware/zen68060machmainlogic.v(11[14:18])
     
-    wire n12, n197;
+    wire n270, n12;
     
-    LUT4 i6_4_lut (.A(A_c_25), .B(n12), .C(A_c_24), .D(A_c_30), .Z(n197)) /* synthesis lut_function=(A+(B+(C+(D)))) */ ;   // c:/lscc/diamond/3.14/bin/nt64/zen68060firmware/zenaddressdecode.v(11[11] 14[16])
+    LUT4 i198_3_lut (.A(n270), .B(A_c_27), .C(A_c_28), .Z(RAM_ADDR_N_18)) /* synthesis lut_function=(!(A+((C)+!B))) */ ;   // c:/lscc/diamond/3.14/bin/nt64/zen68060firmware/zenaddressdecode.v(11[11] 14[16])
+    defparam i198_3_lut.init = 16'h0404;
+    LUT4 romTrigger_I_0_2_lut_4_lut (.A(n270), .B(A_c_27), .C(A_c_28), 
+         .D(romTrigger), .Z(romTap_15__N_1)) /* synthesis lut_function=(!(A+(B+!(C (D))))) */ ;   // c:/lscc/diamond/3.14/bin/nt64/zen68060firmware/zenaddressdecode.v(11[11] 14[16])
+    defparam romTrigger_I_0_2_lut_4_lut.init = 16'h1000;
+    LUT4 i6_4_lut (.A(A_c_25), .B(n12), .C(A_c_24), .D(A_c_30), .Z(n270)) /* synthesis lut_function=(A+(B+(C+(D)))) */ ;   // c:/lscc/diamond/3.14/bin/nt64/zen68060firmware/zenaddressdecode.v(11[11] 14[16])
     defparam i6_4_lut.init = 16'hfffe;
     LUT4 i5_4_lut (.A(A_c_23), .B(A_c_29), .C(A_c_26), .D(A_c_31), .Z(n12)) /* synthesis lut_function=(A+(B+(C+(D)))) */ ;   // c:/lscc/diamond/3.14/bin/nt64/zen68060firmware/zenaddressdecode.v(11[11] 14[16])
     defparam i5_4_lut.init = 16'hfffe;
-    LUT4 i123_3_lut (.A(n197), .B(A_c_27), .C(A_c_28), .Z(RAM_ADDR_N_17)) /* synthesis lut_function=(!(A+((C)+!B))) */ ;   // c:/lscc/diamond/3.14/bin/nt64/zen68060firmware/zenaddressdecode.v(11[11] 14[16])
-    defparam i123_3_lut.init = 16'h0404;
-    LUT4 i127_3_lut (.A(n197), .B(A_c_27), .C(A_c_28), .Z(TA_N_c)) /* synthesis lut_function=(!(A+(B+!(C)))) */ ;   // c:/lscc/diamond/3.14/bin/nt64/zen68060firmware/zenaddressdecode.v(35[19:50])
-    defparam i127_3_lut.init = 16'h1010;
+    LUT4 i2_3_lut_rep_1 (.A(n270), .B(A_c_27), .C(A_c_28), .Z(n299)) /* synthesis lut_function=(A+(B+!(C))) */ ;   // c:/lscc/diamond/3.14/bin/nt64/zen68060firmware/zenaddressdecode.v(11[11] 14[16])
+    defparam i2_3_lut_rep_1.init = 16'hefef;
     
 endmodule
 //
 // Verilog Description of module ZenDelayLine
 //
 
-module ZenDelayLine (\romTap[0] , HI_FREQ_TIMING_CLK, RAM_OE_N_c, \romTap[15] ) /* synthesis syn_module_defined=1 */ ;
+module ZenDelayLine (\romTap[0] , HI_FREQ_TIMING_CLK, romTap_15__N_1, 
+            \romTap[15] ) /* synthesis syn_module_defined=1 */ ;
     output \romTap[0] ;
     input HI_FREQ_TIMING_CLK;
-    input RAM_OE_N_c;
+    input romTap_15__N_1;
     output \romTap[15] ;
     
     wire HI_FREQ_TIMING_CLK /* synthesis is_clock=1, SET_AS_NETWORK=HI_FREQ_TIMING_CLK */ ;   // c:/lscc/diamond/3.14/bin/nt64/zen68060firmware/zen68060machmainlogic.v(29[7:25])
-    wire RAM_OE_N_c /* synthesis DOUT="TRUE", SLEWRATE="FAST" */ ;   // c:/lscc/diamond/3.14/bin/nt64/zen68060firmware/zen68060machmainlogic.v(14[14:22])
     wire [31:0]TAP;   // c:/lscc/diamond/3.14/bin/nt64/zen68060firmware/zendelayline.v(6[29:32])
     
-    FD1S3AX delay__1_i1 (.D(RAM_OE_N_c), .CK(HI_FREQ_TIMING_CLK), .Q(\romTap[0] ));   // c:/lscc/diamond/3.14/bin/nt64/zen68060firmware/zendelayline.v(11[12] 14[8])
+    FD1S3AX delay__1_i1 (.D(romTap_15__N_1), .CK(HI_FREQ_TIMING_CLK), .Q(\romTap[0] ));   // c:/lscc/diamond/3.14/bin/nt64/zen68060firmware/zendelayline.v(11[12] 14[8])
     defparam delay__1_i1.GSR = "ENABLED";
     FD1S3AX delay__1_i2 (.D(\romTap[0] ), .CK(HI_FREQ_TIMING_CLK), .Q(TAP[1]));   // c:/lscc/diamond/3.14/bin/nt64/zen68060firmware/zendelayline.v(11[12] 14[8])
     defparam delay__1_i2.GSR = "ENABLED";
@@ -225,6 +224,11 @@ module ZenDelayLine (\romTap[0] , HI_FREQ_TIMING_CLK, RAM_OE_N_c, \romTap[15] ) 
     defparam delay__1_i16.GSR = "ENABLED";
     
 endmodule
+//
+// Verilog Description of module TSALL
+// module not written out since it is a black-box. 
+//
+
 //
 // Verilog Description of module ZenPLL
 //

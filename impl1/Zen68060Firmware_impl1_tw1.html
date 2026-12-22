@@ -22,7 +22,7 @@ Setup and Hold Report
 
 --------------------------------------------------------------------------------
 <A name="Map_Twr_setup"></A><B><U><big>Lattice TRACE Report - Setup, Version Diamond (64-bit) 3.14.0.75.2</big></U></B>
-Mon Dec 07 21:58:42 2026
+Tue Dec 22 13:37:13 2026
 
 Copyright (c) 1991-1994 by NeoCAD Inc. All rights reserved.
 Copyright (c) 1995 AT&T Corp.   All rights reserved.
@@ -92,7 +92,7 @@ Passed:  The following path meets requirements by 18.000ns
 
  Logical Details:  Cell type  Pin name       Component name
 
-   Destination:    SLICE      CLK            SLICE_0
+   Destination:    SLICE      CLK            SLICE_3
 
    Delay:               2.000ns -- based on Minimum Pulse Width
 
@@ -101,26 +101,26 @@ Passed: The following path meets requirements by 18.195ns
 
  Logical Details:  Cell type  Pin type       Cell/ASIC name  (clock net +/-)
 
-   Source:         FF         Q              previousTS_N_27  (from EARLY_CLK +)
-   Destination:    FF         Data in        romTrigger_28  (to EARLY_CLK +)
+   Source:         FF         Q              previousTS_N_28  (from EARLY_CLK +)
+   Destination:    FF         Data in        romTrigger_29  (to EARLY_CLK +)
 
    Delay:               1.672ns  (46.4% logic, 53.6% route), 2 logic levels.
 
  Constraint Details:
 
-      1.672ns physical path delay SLICE_17 to SLICE_0 meets
+      1.672ns physical path delay SLICE_17 to SLICE_5 meets
      20.000ns delay constraint less
       0.133ns DIN_SET requirement (totaling 19.867ns) by 18.195ns
 
  Physical Path Details:
 
-      Data path SLICE_17 to SLICE_0:
+      Data path SLICE_17 to SLICE_5:
 
    Name    Fanout   Delay (ns)          Site               Resource
 REG_DEL     ---     0.367   SLICE_17.CLK to    SLICE_17.Q0 SLICE_17 (from EARLY_CLK)
-ROUTE         2   e 0.896    SLICE_17.Q0 to     SLICE_0.A0 previousTS_N
-CTOF_DEL    ---     0.408     SLICE_0.A0 to     SLICE_0.F0 SLICE_0
-ROUTE         1   e 0.001     SLICE_0.F0 to    SLICE_0.DI0 previousTS_N_N_8 (to EARLY_CLK)
+ROUTE         2   e 0.896    SLICE_17.Q0 to     SLICE_5.A0 previousTS_N
+CTOF_DEL    ---     0.408     SLICE_5.A0 to     SLICE_5.F0 SLICE_5
+ROUTE         1   e 0.001     SLICE_5.F0 to    SLICE_5.DI0 previousTS_N_N_17 (to EARLY_CLK)
                   --------
                     1.672   (46.4% logic, 53.6% route), 2 logic levels.
 
@@ -144,35 +144,37 @@ Passed:  The following path meets requirements by 0.500ns
 
  Logical Details:  Cell type  Pin name       Component name
 
-   Destination:    SLICE      CLK            u_ramdelay/SLICE_3
+   Destination:    SLICE      CLK            u_ramdelay/SLICE_2
 
    Delay:               2.000ns -- based on Minimum Pulse Width
 
 
-Passed: The following path meets requirements by 0.979ns
+Passed: The following path meets requirements by 0.695ns
 
  Logical Details:  Cell type  Pin type       Cell/ASIC name  (clock net +/-)
 
-   Source:         FF         Q              romTrigger_28  (from EARLY_CLK +)
+   Source:         FF         Q              romTrigger_29  (from EARLY_CLK +)
    Destination:    FF         Data in        u_romdelay/delay__1_i1  (to HI_FREQ_TIMING_CLK +)
 
-   Delay:               1.263ns  (29.1% logic, 70.9% route), 1 logic levels.
+   Delay:               1.672ns  (46.4% logic, 53.6% route), 2 logic levels.
 
  Constraint Details:
 
-      1.263ns physical path delay SLICE_0 to u_romdelay/SLICE_14 meets
+      1.672ns physical path delay SLICE_5 to SLICE_4 meets
       2.500ns delay constraint less
-      0.258ns M_SET requirement (totaling 2.242ns) by 0.979ns
+      0.133ns DIN_SET requirement (totaling 2.367ns) by 0.695ns
 
  Physical Path Details:
 
-      Data path SLICE_0 to u_romdelay/SLICE_14:
+      Data path SLICE_5 to SLICE_4:
 
    Name    Fanout   Delay (ns)          Site               Resource
-REG_DEL     ---     0.367    SLICE_0.CLK to     SLICE_0.Q0 SLICE_0 (from EARLY_CLK)
-ROUTE         2   e 0.896     SLICE_0.Q0 to *y/SLICE_14.M1 RAM_OE_N_c (to HI_FREQ_TIMING_CLK)
+REG_DEL     ---     0.367    SLICE_5.CLK to     SLICE_5.Q0 SLICE_5 (from EARLY_CLK)
+ROUTE         1   e 0.896     SLICE_5.Q0 to     SLICE_4.D0 romTrigger
+CTOF_DEL    ---     0.408     SLICE_4.D0 to     SLICE_4.F0 SLICE_4
+ROUTE         1   e 0.001     SLICE_4.F0 to    SLICE_4.DI0 romTap_15__N_1 (to HI_FREQ_TIMING_CLK)
                   --------
-                    1.263   (29.1% logic, 70.9% route), 1 logic levels.
+                    1.672   (46.4% logic, 53.6% route), 2 logic levels.
 
 Report:  500.000MHz is the maximum frequency for this preference.
 
@@ -211,7 +213,7 @@ Error:  The following path exceeds requirements by 15.693ns
 
  Logical Details:  Cell type  Pin type       Cell/ASIC name  (clock net +/-)
 
-   Source:         FF         Q              sampledRW_25  (from EARLY_CLK +)
+   Source:         FF         Q              sampledRW_26  (from EARLY_CLK +)
    Destination:    Port       Pad            RAM_CS_N
 
    Data Path Delay:     4.798ns  (62.7% logic, 37.3% route), 3 logic levels.
@@ -269,7 +271,7 @@ Passed:  The following path meets requirements by 21.549ns
  Logical Details:  Cell type  Pin type       Cell/ASIC name  (clock net +/-)
 
    Source:         Port       Pad            TS_N
-   Destination:    FF         Data in        previousTS_N_27  (to EARLY_CLK +)
+   Destination:    FF         Data in        previousTS_N_28  (to EARLY_CLK +)
 
    Max Data Path Delay:     1.973ns  (54.6% logic, 45.4% route), 1 logic levels.
 
@@ -324,7 +326,7 @@ Error:  The following path exceeds requirements by 15.146ns
 
  Logical Details:  Cell type  Pin type       Cell/ASIC name  (clock net +/-)
 
-   Source:         FF         Q              previousTS_N_27  (from EARLY_CLK +)
+   Source:         FF         Q              previousTS_N_28  (from EARLY_CLK +)
    Destination:    Port       Pad            ROM_CS_N
 
    Data Path Delay:     4.251ns  (70.7% logic, 29.3% route), 3 logic levels.
@@ -361,9 +363,9 @@ ROUTE         1   e 0.349 *LInst_0.CLKOP to *LInst_0.CLKFB u_ZenPLL/CLKOP
 
    Name    Fanout   Delay (ns)          Site               Resource
 REG_DEL     ---     0.367   SLICE_17.CLK to    SLICE_17.Q0 SLICE_17 (from EARLY_CLK)
-ROUTE         2   e 0.349    SLICE_17.Q0 to    SLICE_17.B1 previousTS_N
-CTOF_DEL    ---     0.408    SLICE_17.B1 to    SLICE_17.F1 SLICE_17
-ROUTE         1   e 0.896    SLICE_17.F1 to        2.PADDO ROM_CS_N_c
+ROUTE         2   e 0.349    SLICE_17.Q0 to    SLICE_17.B0 previousTS_N
+CTOF_DEL    ---     0.408    SLICE_17.B0 to    SLICE_17.F0 SLICE_17
+ROUTE         1   e 0.896    SLICE_17.F0 to        2.PADDO ROM_CS_N_c
 DOPAD_DEL   ---     2.231        2.PADDO to          2.PAD ROM_CS_N
                   --------
                     4.251   (70.7% logic, 29.3% route), 3 logic levels.
@@ -455,11 +457,11 @@ Clock Domain: CLK_c   Source: CLK.PAD   Loads: 1
 Timing errors: 7  Score: 43679
 Cumulative negative slack: 43679
 
-Constraints cover 35 paths, 4 nets, and 60 connections (75.00% coverage)
+Constraints cover 35 paths, 4 nets, and 63 connections (75.00% coverage)
 
 --------------------------------------------------------------------------------
 <A name="Map_Twr_hold"></A><B><U><big>Lattice TRACE Report - Hold, Version Diamond (64-bit) 3.14.0.75.2</big></U></B>
-Mon Dec 07 21:58:42 2026
+Tue Dec 22 13:37:14 2026
 
 Copyright (c) 1991-1994 by NeoCAD Inc. All rights reserved.
 Copyright (c) 1995 AT&T Corp.   All rights reserved.
@@ -524,26 +526,26 @@ Passed: The following path meets requirements by 0.763ns
 
  Logical Details:  Cell type  Pin type       Cell/ASIC name  (clock net +/-)
 
-   Source:         FF         Q              previousTS_N_27  (from EARLY_CLK +)
-   Destination:    FF         Data in        romTrigger_28  (to EARLY_CLK +)
+   Source:         FF         Q              previousTS_N_28  (from EARLY_CLK +)
+   Destination:    FF         Data in        romTrigger_29  (to EARLY_CLK +)
 
    Delay:               0.750ns  (31.2% logic, 68.8% route), 2 logic levels.
 
  Constraint Details:
 
-      0.750ns physical path delay SLICE_17 to SLICE_0 meets
+      0.750ns physical path delay SLICE_17 to SLICE_5 meets
      -0.013ns DIN_HLD and
       0.000ns delay constraint requirement (totaling -0.013ns) by 0.763ns
 
  Physical Path Details:
 
-      Data path SLICE_17 to SLICE_0:
+      Data path SLICE_17 to SLICE_5:
 
    Name    Fanout   Delay (ns)          Site               Resource
 REG_DEL     ---     0.133   SLICE_17.CLK to    SLICE_17.Q0 SLICE_17 (from EARLY_CLK)
-ROUTE         2   e 0.515    SLICE_17.Q0 to     SLICE_0.A0 previousTS_N
-CTOF_DEL    ---     0.101     SLICE_0.A0 to     SLICE_0.F0 SLICE_0
-ROUTE         1   e 0.001     SLICE_0.F0 to    SLICE_0.DI0 previousTS_N_N_8 (to EARLY_CLK)
+ROUTE         2   e 0.515    SLICE_17.Q0 to     SLICE_5.A0 previousTS_N
+CTOF_DEL    ---     0.101     SLICE_5.A0 to     SLICE_5.F0 SLICE_5
+ROUTE         1   e 0.001     SLICE_5.F0 to    SLICE_5.DI0 previousTS_N_N_17 (to EARLY_CLK)
                   --------
                     0.750   (31.2% logic, 68.8% route), 2 logic levels.
 
@@ -564,24 +566,24 @@ Passed: The following path meets requirements by 0.351ns
 
  Logical Details:  Cell type  Pin type       Cell/ASIC name  (clock net +/-)
 
-   Source:         FF         Q              u_romdelay/delay__1_i12  (from HI_FREQ_TIMING_CLK +)
-   Destination:    FF         Data in        u_romdelay/delay__1_i13  (to HI_FREQ_TIMING_CLK +)
+   Source:         FF         Q              u_romdelay/delay__1_i14  (from HI_FREQ_TIMING_CLK +)
+   Destination:    FF         Data in        u_romdelay/delay__1_i15  (to HI_FREQ_TIMING_CLK +)
 
    Delay:               0.332ns  (40.1% logic, 59.9% route), 1 logic levels.
 
  Constraint Details:
 
-      0.332ns physical path delay SLICE_15 to SLICE_15 meets
+      0.332ns physical path delay SLICE_16 to SLICE_16 meets
      -0.019ns M_HLD and
       0.000ns delay constraint requirement (totaling -0.019ns) by 0.351ns
 
  Physical Path Details:
 
-      Data path SLICE_15 to SLICE_15:
+      Data path SLICE_16 to SLICE_16:
 
    Name    Fanout   Delay (ns)          Site               Resource
-REG_DEL     ---     0.133   SLICE_15.CLK to    SLICE_15.Q0 SLICE_15 (from HI_FREQ_TIMING_CLK)
-ROUTE         1   e 0.199    SLICE_15.Q0 to    SLICE_15.M1 u_romdelay/TAP_11 (to HI_FREQ_TIMING_CLK)
+REG_DEL     ---     0.133   SLICE_16.CLK to    SLICE_16.Q0 SLICE_16 (from HI_FREQ_TIMING_CLK)
+ROUTE         1   e 0.199    SLICE_16.Q0 to    SLICE_16.M1 u_romdelay/TAP_13 (to HI_FREQ_TIMING_CLK)
                   --------
                     0.332   (40.1% logic, 59.9% route), 1 logic levels.
 
@@ -616,20 +618,20 @@ Passed:  The following path meets requirements by 4.520ns
    Clock Path Delay:    2.719ns  (62.1% logic, 37.9% route), 2 logic levels.
 
  Constraint Details:
-      2.719ns delay CLK to u_ramdelay/SLICE_3 less
+      2.719ns delay CLK to u_ramdelay/SLICE_2 less
       0.199ns feedback compensation and
-      2.000ns delay u_ramdelay/SLICE_3 to RAM_CS_N (totaling 4.520ns) meets
+      2.000ns delay u_ramdelay/SLICE_2 to RAM_CS_N (totaling 4.520ns) meets
       0.000ns hold offset CLK to RAM_CS_N by 4.520ns
 
  Physical Path Details:
 
-      Clock path CLK to u_ramdelay/SLICE_3:
+      Clock path CLK to u_ramdelay/SLICE_2:
 
    Name    Fanout   Delay (ns)          Site               Resource
 PADI_DEL    ---     0.439         92.PAD to       92.PADDI CLK
 ROUTE         1   e 0.515       92.PADDI to *LLInst_0.CLKI CLK_c
 CLKI2OS3_D  ---     1.250 *LLInst_0.CLKI to *Inst_0.CLKOS3 u_ZenPLL/PLLInst_0
-ROUTE        12   e 0.515 *Inst_0.CLKOS3 to *y/SLICE_3.CLK HI_FREQ_TIMING_CLK
+ROUTE        12   e 0.515 *Inst_0.CLKOS3 to *y/SLICE_2.CLK HI_FREQ_TIMING_CLK
                   --------
                     2.719   (62.1% logic, 37.9% route), 2 logic levels.
 
@@ -641,11 +643,11 @@ ROUTE         1   e 0.199 *LInst_0.CLKOP to *LInst_0.CLKFB u_ZenPLL/CLKOP
                   --------
                     0.199   (0.0% logic, 100.0% route), 1 logic levels.
 
-      Data path u_ramdelay/SLICE_3 to RAM_CS_N:
+      Data path u_ramdelay/SLICE_2 to RAM_CS_N:
 
    Name    Fanout   Delay (ns)          Site               Resource
-REG_DEL     ---     0.133 *y/SLICE_3.CLK to *ay/SLICE_3.Q1 u_ramdelay/SLICE_3 (from HI_FREQ_TIMING_CLK)
-ROUTE         2   e 0.515 *ay/SLICE_3.Q1 to    SLICE_16.B0 ramTap_6
+REG_DEL     ---     0.133 *y/SLICE_2.CLK to *ay/SLICE_2.Q1 u_ramdelay/SLICE_2 (from HI_FREQ_TIMING_CLK)
+ROUTE         2   e 0.515 *ay/SLICE_2.Q1 to    SLICE_16.B0 ramTap_6
 CTOF_DEL    ---     0.101    SLICE_16.B0 to    SLICE_16.F0 SLICE_16
 ROUTE         1   e 0.515    SLICE_16.F0 to      127.PADDO RAM_CS_N_c
 DOPAD_DEL   ---     0.736      127.PADDO to        127.PAD RAM_CS_N
@@ -666,7 +668,7 @@ Error:  The following path exceeds requirements by 14.687ns
  Logical Details:  Cell type  Pin type       Cell/ASIC name  (clock net +/-)
 
    Source:         Port       Pad            TS_N
-   Destination:    FF         Data in        previousTS_N_27  (to EARLY_CLK +)
+   Destination:    FF         Data in        previousTS_N_28  (to EARLY_CLK +)
 
    Min Data Path Delay:     0.954ns  (46.0% logic, 54.0% route), 1 logic levels.
 
@@ -729,20 +731,20 @@ Passed:  The following path meets requirements by 4.520ns
    Clock Path Delay:    2.719ns  (62.1% logic, 37.9% route), 2 logic levels.
 
  Constraint Details:
-      2.719ns delay CLK to u_romdelay/SLICE_14 less
+      2.719ns delay CLK to SLICE_4 less
       0.199ns feedback compensation and
-      2.000ns delay u_romdelay/SLICE_14 to ROM_CS_N (totaling 4.520ns) meets
+      2.000ns delay SLICE_4 to ROM_CS_N (totaling 4.520ns) meets
       0.000ns hold offset CLK to ROM_CS_N by 4.520ns
 
  Physical Path Details:
 
-      Clock path CLK to u_romdelay/SLICE_14:
+      Clock path CLK to SLICE_4:
 
    Name    Fanout   Delay (ns)          Site               Resource
 PADI_DEL    ---     0.439         92.PAD to       92.PADDI CLK
 ROUTE         1   e 0.515       92.PADDI to *LLInst_0.CLKI CLK_c
 CLKI2OS3_D  ---     1.250 *LLInst_0.CLKI to *Inst_0.CLKOS3 u_ZenPLL/PLLInst_0
-ROUTE        12   e 0.515 *Inst_0.CLKOS3 to */SLICE_14.CLK HI_FREQ_TIMING_CLK
+ROUTE        12   e 0.515 *Inst_0.CLKOS3 to    SLICE_4.CLK HI_FREQ_TIMING_CLK
                   --------
                     2.719   (62.1% logic, 37.9% route), 2 logic levels.
 
@@ -754,13 +756,13 @@ ROUTE         1   e 0.199 *LInst_0.CLKOP to *LInst_0.CLKFB u_ZenPLL/CLKOP
                   --------
                     0.199   (0.0% logic, 100.0% route), 1 logic levels.
 
-      Data path u_romdelay/SLICE_14 to ROM_CS_N:
+      Data path SLICE_4 to ROM_CS_N:
 
    Name    Fanout   Delay (ns)          Site               Resource
-REG_DEL     ---     0.133 */SLICE_14.CLK to *y/SLICE_14.Q1 u_romdelay/SLICE_14 (from HI_FREQ_TIMING_CLK)
-ROUTE         2   e 0.515 *y/SLICE_14.Q1 to    SLICE_17.A1 romTap_0
-CTOF_DEL    ---     0.101    SLICE_17.A1 to    SLICE_17.F1 SLICE_17
-ROUTE         1   e 0.515    SLICE_17.F1 to        2.PADDO ROM_CS_N_c
+REG_DEL     ---     0.133    SLICE_4.CLK to     SLICE_4.Q0 SLICE_4 (from HI_FREQ_TIMING_CLK)
+ROUTE         2   e 0.515     SLICE_4.Q0 to    SLICE_17.A0 romTap_0
+CTOF_DEL    ---     0.101    SLICE_17.A0 to    SLICE_17.F0 SLICE_17
+ROUTE         1   e 0.515    SLICE_17.F0 to        2.PADDO ROM_CS_N_c
 DOPAD_DEL   ---     0.736        2.PADDO to          2.PAD ROM_CS_N
                   --------
                     2.000   (48.5% logic, 51.5% route), 3 logic levels.
@@ -836,7 +838,7 @@ Clock Domain: CLK_c   Source: CLK.PAD   Loads: 1
 Timing errors: 3  Score: 43985
 Cumulative negative slack: 43985
 
-Constraints cover 35 paths, 4 nets, and 60 connections (75.00% coverage)
+Constraints cover 35 paths, 4 nets, and 63 connections (75.00% coverage)
 
 
 

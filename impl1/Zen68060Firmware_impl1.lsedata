@@ -1,9 +1,9 @@
 <top name = "ZenMainLogic"  library = "work"  arch = ""  entry = "Verilog">
 
 <clocks>
-    <clockitem name = "HI_FREQ_TIMING_CLK"  type = "net" />
     <clockitem name = "CLK"  type = "port" />
     <clockitem name = "EARLY_CLK"  type = "net" />
+    <clockitem name = "HI_FREQ_TIMING_CLK"  type = "net" />
     <clockitem name = "u_ZenPLL/CLKOP"  type = "net" />
 </clocks>
 
@@ -53,7 +53,7 @@
     </pins>
 
     <!--
-        Instances in netlist: 44
+        Instances in netlist: 45
     -->
 
     <instance  name = "u_decode/RAM_group2_I_8"  library = "work"  arch = ""  type = "comb">
@@ -65,8 +65,8 @@
 
         <nets>
         <nitem  name = "A[28]"  />
-        <nitem  name = "u_decode/A_27__N_26"  />
-        <nitem  name = "u_decode/RAM_group2_N_24"  />
+        <nitem  name = "u_decode/A_27__N_27"  />
+        <nitem  name = "u_decode/RAM_group2_N_25"  />
         </nets>
     </instance>
 
@@ -78,7 +78,7 @@
 
         <nets>
         <nitem  name = "A[27]"  />
-        <nitem  name = "u_decode/A_27__N_26"  />
+        <nitem  name = "u_decode/A_27__N_27"  />
         </nets>
     </instance>
 
@@ -92,7 +92,7 @@
         <nets>
         <nitem  name = "A[26]"  />
         <nitem  name = "u_decode/RAM_group1"  />
-        <nitem  name = "u_decode/RAM_group1_N_21"  />
+        <nitem  name = "u_decode/RAM_group1_N_22"  />
         </nets>
     </instance>
 
@@ -106,7 +106,7 @@
         <nets>
         <nitem  name = "A[24]"  />
         <nitem  name = "A[23]"  />
-        <nitem  name = "u_decode/RAM_group1_N_22"  />
+        <nitem  name = "u_decode/RAM_group1_N_23"  />
         </nets>
     </instance>
 
@@ -119,8 +119,34 @@
 
         <nets>
         <nitem  name = "A[25]"  />
+        <nitem  name = "u_decode/RAM_group1_N_23"  />
         <nitem  name = "u_decode/RAM_group1_N_22"  />
-        <nitem  name = "u_decode/RAM_group1_N_21"  />
+        </nets>
+    </instance>
+
+    <instance  name = "TS_N_I_0"  library = "work"  arch = ""  type = "comb">
+        <pins>
+        <pitem  name = "i"  direction = "in"  />
+        <pitem  name = "o"  direction = "out"  />
+        </pins>
+
+        <nets>
+        <nitem  name = "TS_N"  />
+        <nitem  name = "TS_N_N_14"  />
+        </nets>
+    </instance>
+
+    <instance  name = "ramTrigger_I_0"  library = "work"  arch = ""  type = "comb">
+        <pins>
+        <pitem  name = "a0"  direction = "in"  />
+        <pitem  name = "a1"  direction = "in"  />
+        <pitem  name = "o"  direction = "out"  />
+        </pins>
+
+        <nets>
+        <nitem  name = "TS_N_N_14"  />
+        <nitem  name = "RAM_CS_ADDR"  />
+        <nitem  name = "ramTrigger_N_12"  />
         </nets>
     </instance>
 
@@ -179,33 +205,7 @@
         </nets>
     </instance>
 
-    <instance  name = "TS_N_N_6_I_0"  library = "work"  arch = ""  type = "comb">
-        <pins>
-        <pitem  name = "a0"  direction = "in"  />
-        <pitem  name = "a1"  direction = "in"  />
-        <pitem  name = "o"  direction = "out"  />
-        </pins>
-
-        <nets>
-        <nitem  name = "TS_N_N_6"  />
-        <nitem  name = "RAM_CS_ADDR"  />
-        <nitem  name = "ramTrigger_N_16"  />
-        </nets>
-    </instance>
-
-    <instance  name = "TS_N_I_0"  library = "work"  arch = ""  type = "comb">
-        <pins>
-        <pitem  name = "i"  direction = "in"  />
-        <pitem  name = "o"  direction = "out"  />
-        </pins>
-
-        <nets>
-        <nitem  name = "TS_N"  />
-        <nitem  name = "TS_N_N_6"  />
-        </nets>
-    </instance>
-
-    <instance  name = "previousTS_N_I_0_30"  library = "work"  arch = ""  type = "comb">
+    <instance  name = "previousTS_N_I_0"  library = "work"  arch = ""  type = "comb">
         <pins>
         <pitem  name = "i"  direction = "in"  />
         <pitem  name = "o"  direction = "out"  />
@@ -213,11 +213,11 @@
 
         <nets>
         <nitem  name = "previousTS_N"  />
-        <nitem  name = "previousTS_N_N_8"  />
+        <nitem  name = "previousTS_N_N_17"  />
         </nets>
     </instance>
 
-    <instance  name = "RAM_OE_N_I_0"  library = "work"  arch = ""  type = "comb">
+    <instance  name = "TS_N_N_14_I_0"  library = "work"  arch = ""  type = "comb">
         <pins>
         <pitem  name = "a0"  direction = "in"  />
         <pitem  name = "a1"  direction = "in"  />
@@ -225,13 +225,13 @@
         </pins>
 
         <nets>
-        <nitem  name = "TS_N_N_6"  />
-        <nitem  name = "previousTS_N_N_8"  />
-        <nitem  name = "RAM_OE_N_N_4"  />
+        <nitem  name = "TS_N_N_14"  />
+        <nitem  name = "previousTS_N_N_17"  />
+        <nitem  name = "romTrigger_N_15"  />
         </nets>
     </instance>
 
-    <instance  name = "ramTrigger_26"  library = "work"  arch = ""  type = "reg">
+    <instance  name = "ramTrigger_27"  library = "work"  arch = ""  type = "reg">
         <pins>
         <pitem  name = "d"  direction = "in"  />
         <pitem  name = "clk"  direction = "in"  />
@@ -241,14 +241,14 @@
         </pins>
 
         <nets>
-        <nitem  name = "ramTrigger_N_16"  />
+        <nitem  name = "ramTrigger_N_12"  />
         <nitem  name = "EARLY_CLK"  />
         <nitem  name = "gnd"  />
         <nitem  name = "ramTrigger"  />
         </nets>
     </instance>
 
-    <instance  name = "previousTS_N_27"  library = "work"  arch = ""  type = "reg">
+    <instance  name = "previousTS_N_28"  library = "work"  arch = ""  type = "reg">
         <pins>
         <pitem  name = "d"  direction = "in"  />
         <pitem  name = "clk"  direction = "in"  />
@@ -265,7 +265,7 @@
         </nets>
     </instance>
 
-    <instance  name = "romTrigger_28"  library = "work"  arch = ""  type = "reg">
+    <instance  name = "romTrigger_29"  library = "work"  arch = ""  type = "reg">
         <pins>
         <pitem  name = "d"  direction = "in"  />
         <pitem  name = "clk"  direction = "in"  />
@@ -275,10 +275,10 @@
         </pins>
 
         <nets>
-        <nitem  name = "RAM_OE_N_N_4"  />
+        <nitem  name = "romTrigger_N_15"  />
         <nitem  name = "EARLY_CLK"  />
         <nitem  name = "gnd"  />
-        <nitem  name = "RAM_OE_N"  />
+        <nitem  name = "romTrigger"  />
         </nets>
     </instance>
 
@@ -301,8 +301,22 @@
 
         <nets>
         <nitem  name = "A[29]"  />
+        <nitem  name = "u_decode/RAM_group2_N_25"  />
         <nitem  name = "u_decode/RAM_group2_N_24"  />
-        <nitem  name = "u_decode/RAM_group2_N_23"  />
+        </nets>
+    </instance>
+
+    <instance  name = "romTrigger_I_0"  library = "work"  arch = ""  type = "comb">
+        <pins>
+        <pitem  name = "a0"  direction = "in"  />
+        <pitem  name = "a1"  direction = "in"  />
+        <pitem  name = "o"  direction = "out"  />
+        </pins>
+
+        <nets>
+        <nitem  name = "romTrigger"  />
+        <nitem  name = "ROM_CS_ADDR"  />
+        <nitem  name = "romTap_15__N_1"  />
         </nets>
     </instance>
 
@@ -318,7 +332,7 @@
         <nitem  name = "ramTap[6]"  />
         <nitem  name = "ramTap[7]"  />
         <nitem  name = "sampledRW"  />
-        <nitem  name = "RAM_CS_N_N_3"  />
+        <nitem  name = "RAM_CS_N_N_4"  />
         </nets>
     </instance>
 
@@ -329,8 +343,8 @@
         </pins>
 
         <nets>
+        <nitem  name = "RAM_CS_N_N_4"  />
         <nitem  name = "RAM_CS_N_N_3"  />
-        <nitem  name = "RAM_CS_N_N_2"  />
         </nets>
     </instance>
 
@@ -343,8 +357,8 @@
 
         <nets>
         <nitem  name = "ramTap[0]"  />
+        <nitem  name = "RAM_CS_N_N_3"  />
         <nitem  name = "RAM_CS_N_N_2"  />
-        <nitem  name = "RAM_CS_N_N_1"  />
         </nets>
     </instance>
 
@@ -355,7 +369,7 @@
         </pins>
 
         <nets>
-        <nitem  name = "RAM_CS_N_N_1"  />
+        <nitem  name = "RAM_CS_N_N_2"  />
         <nitem  name = "RAM_CS_N"  />
         </nets>
     </instance>
@@ -368,7 +382,7 @@
 
         <nets>
         <nitem  name = "romTap[15]"  />
-        <nitem  name = "romTap_15__N_12"  />
+        <nitem  name = "romTap_15__N_8"  />
         </nets>
     </instance>
 
@@ -381,8 +395,8 @@
 
         <nets>
         <nitem  name = "romTap[0]"  />
-        <nitem  name = "romTap_15__N_12"  />
-        <nitem  name = "ROM_CS_N_N_10"  />
+        <nitem  name = "romTap_15__N_8"  />
+        <nitem  name = "ROM_CS_N_N_6"  />
         </nets>
     </instance>
 
@@ -393,24 +407,24 @@
         </pins>
 
         <nets>
-        <nitem  name = "ROM_CS_N_N_10"  />
-        <nitem  name = "ROM_CS_N_N_9"  />
+        <nitem  name = "ROM_CS_N_N_6"  />
+        <nitem  name = "ROM_CS_N_N_5"  />
         </nets>
     </instance>
 
-    <instance  name = "TA_N_I_0"  library = "work"  arch = ""  type = "comb">
+    <instance  name = "ROM_CS_ADDR_I_0"  library = "work"  arch = ""  type = "comb">
         <pins>
         <pitem  name = "i"  direction = "in"  />
         <pitem  name = "o"  direction = "out"  />
         </pins>
 
         <nets>
-        <nitem  name = "TA_N"  />
-        <nitem  name = "TA_N_N_15"  />
+        <nitem  name = "ROM_CS_ADDR"  />
+        <nitem  name = "ROM_CS_ADDR_N_11"  />
         </nets>
     </instance>
 
-    <instance  name = "previousTS_N_I_0"  library = "work"  arch = ""  type = "comb">
+    <instance  name = "previousTS_N_I_0_31"  library = "work"  arch = ""  type = "comb">
         <pins>
         <pitem  name = "a0"  direction = "in"  />
         <pitem  name = "a1"  direction = "in"  />
@@ -419,8 +433,8 @@
 
         <nets>
         <nitem  name = "previousTS_N"  />
-        <nitem  name = "TA_N_N_15"  />
-        <nitem  name = "ROM_CS_N_N_13"  />
+        <nitem  name = "ROM_CS_ADDR_N_11"  />
+        <nitem  name = "ROM_CS_N_N_9"  />
         </nets>
     </instance>
 
@@ -432,13 +446,13 @@
         </pins>
 
         <nets>
+        <nitem  name = "ROM_CS_N_N_5"  />
         <nitem  name = "ROM_CS_N_N_9"  />
-        <nitem  name = "ROM_CS_N_N_13"  />
         <nitem  name = "ROM_CS_N"  />
         </nets>
     </instance>
 
-    <instance  name = "sampledRW_25"  library = "work"  arch = ""  type = "reg">
+    <instance  name = "sampledRW_26"  library = "work"  arch = ""  type = "reg">
         <pins>
         <pitem  name = "d"  direction = "in"  />
         <pitem  name = "clk"  direction = "in"  />
@@ -465,7 +479,7 @@
         <nets>
         <nitem  name = "A[30]"  />
         <nitem  name = "u_decode/RAM_group2"  />
-        <nitem  name = "u_decode/RAM_group2_N_23"  />
+        <nitem  name = "u_decode/RAM_group2_N_24"  />
         </nets>
     </instance>
 
@@ -477,7 +491,7 @@
 
         <nets>
         <nitem  name = "A[28]"  />
-        <nitem  name = "u_decode/A_28__N_30"  />
+        <nitem  name = "u_decode/A_28__N_31"  />
         </nets>
     </instance>
 
@@ -490,8 +504,8 @@
 
         <nets>
         <nitem  name = "A[27]"  />
-        <nitem  name = "u_decode/A_28__N_30"  />
-        <nitem  name = "u_decode/ROM_group2_N_28"  />
+        <nitem  name = "u_decode/A_28__N_31"  />
+        <nitem  name = "u_decode/ROM_group2_N_29"  />
         </nets>
     </instance>
 
@@ -504,8 +518,8 @@
 
         <nets>
         <nitem  name = "A[29]"  />
+        <nitem  name = "u_decode/ROM_group2_N_29"  />
         <nitem  name = "u_decode/ROM_group2_N_28"  />
-        <nitem  name = "u_decode/ROM_group2_N_27"  />
         </nets>
     </instance>
 
@@ -519,7 +533,7 @@
         <nets>
         <nitem  name = "A[30]"  />
         <nitem  name = "u_decode/ROM_group2"  />
-        <nitem  name = "u_decode/ROM_group2_N_27"  />
+        <nitem  name = "u_decode/ROM_group2_N_28"  />
         </nets>
     </instance>
 
@@ -533,7 +547,7 @@
         <nets>
         <nitem  name = "u_decode/RAM_group1"  />
         <nitem  name = "u_decode/RAM_group2"  />
-        <nitem  name = "u_decode/RAM_ADDR_N_18"  />
+        <nitem  name = "u_decode/RAM_ADDR_N_19"  />
         </nets>
     </instance>
 
@@ -546,8 +560,8 @@
 
         <nets>
         <nitem  name = "A[31]"  />
+        <nitem  name = "u_decode/RAM_ADDR_N_19"  />
         <nitem  name = "u_decode/RAM_ADDR_N_18"  />
-        <nitem  name = "u_decode/RAM_ADDR_N_17"  />
         </nets>
     </instance>
 
@@ -559,7 +573,7 @@
 
         <nets>
         <nitem  name = "RAM_CS_ADDR"  />
-        <nitem  name = "u_decode/RAM_ADDR_N_17"  />
+        <nitem  name = "u_decode/RAM_ADDR_N_18"  />
         </nets>
     </instance>
 
@@ -573,7 +587,7 @@
         <nets>
         <nitem  name = "u_decode/RAM_group1"  />
         <nitem  name = "u_decode/ROM_group2"  />
-        <nitem  name = "u_decode/ROM_ADDR_N_20"  />
+        <nitem  name = "u_decode/ROM_ADDR_N_21"  />
         </nets>
     </instance>
 
@@ -586,8 +600,8 @@
 
         <nets>
         <nitem  name = "A[31]"  />
+        <nitem  name = "u_decode/ROM_ADDR_N_21"  />
         <nitem  name = "u_decode/ROM_ADDR_N_20"  />
-        <nitem  name = "u_decode/ROM_ADDR_N_19"  />
         </nets>
     </instance>
 
@@ -598,8 +612,8 @@
         </pins>
 
         <nets>
-        <nitem  name = "TA_N"  />
-        <nitem  name = "u_decode/ROM_ADDR_N_19"  />
+        <nitem  name = "ROM_CS_ADDR"  />
+        <nitem  name = "u_decode/ROM_ADDR_N_20"  />
         </nets>
     </instance>
 
@@ -911,7 +925,7 @@
         <nets>
         <nitem  name = "u_romdelay/gnd"  />
         <nitem  name = "HI_FREQ_TIMING_CLK"  />
-        <nitem  name = "RAM_OE_N"  />
+        <nitem  name = "romTap_15__N_1"  />
         <nitem  name = "u_romdelay/TAP[31]"  />
         <nitem  name = "u_romdelay/TAP[30]"  />
         <nitem  name = "u_romdelay/TAP[29]"  />
@@ -957,10 +971,10 @@
     -->
 
     <regs>
-        <reg  name = "ramTrigger_26"  />
-        <reg  name = "previousTS_N_27"  />
-        <reg  name = "romTrigger_28"  />
-        <reg  name = "sampledRW_25"  />
+        <reg  name = "ramTrigger_27"  />
+        <reg  name = "previousTS_N_28"  />
+        <reg  name = "romTrigger_29"  />
+        <reg  name = "sampledRW_26"  />
         <reg  name = "u_ramdelay/delay"  />
         <reg  name = "u_romdelay/delay"  />
     </regs>

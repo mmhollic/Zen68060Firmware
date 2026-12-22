@@ -11,14 +11,14 @@ I/O cells:      22
                             FD1S3JX         1          100.0
                                 GSR         1          100.0
                                  IB        13          100.0
-                               LUT4         8          100.0
+                               LUT4         9          100.0
                                  OB         9          100.0
 SUB MODULES
                    ZenAddressDecode         1
                        ZenDelayLine         1
                     ZenDelayLine_U0         1
                              ZenPLL         1
-                              TOTAL        64
+                              TOTAL        65
 ----------------------------------------------------------------------
 Report for cell ZenDelayLine_U0.v1
 Instance Path : u_ramdelay
@@ -31,8 +31,8 @@ Report for cell ZenAddressDecode.v1
 Instance Path : u_decode
                                   Cell usage:
                                cell     count   Res Usage(%)
-                               LUT4         4           50.0
-                              TOTAL         4
+                               LUT4         5           55.6
+                              TOTAL         5
 ----------------------------------------------------------------------
 Report for cell ZenDelayLine.v1
 Instance Path : u_romdelay

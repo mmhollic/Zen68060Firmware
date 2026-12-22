@@ -86,7 +86,6 @@ module mainLogic_tb;
 			TS_N = 1'b1;					// De-assert TS	
 			@(posedge CLK);
 			@(posedge CLK);
-			@(posedge CLK);
 			//@(posedge CLK);
 			#2;
 			/********************************************************************************/
@@ -103,7 +102,6 @@ module mainLogic_tb;
 			RW_IN = 1'b0;
 			#8.5;							// C2
 			TS_N = 1'b1;					// De-assert TS	
-			@(posedge CLK);
 			@(posedge CLK);
 			@(posedge CLK);
 			/********************************************************************************/

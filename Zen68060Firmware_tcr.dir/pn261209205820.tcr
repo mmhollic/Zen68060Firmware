@@ -1,22 +1,16 @@
-#Start recording tcl command: 10/7/2026 19:05:48
+#Start recording tcl command: 12/8/2026 12:48:04
 #Project Location: C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware; Project name: Zen68060Firmware
 prj_project open "C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/Zen68060Firmware.ldf"
 prj_run Map -impl impl1
 prj_run PAR -impl impl1
-prj_run Export -impl impl1
-prj_src add "C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/ZenSim/ZenSim.spf"
-prj_run Map -impl impl1
-prj_run PAR -impl impl1
-prj_run Export -impl impl1
-prj_run Map -impl impl1
-prj_run PAR -impl impl1
-prj_run Export -impl impl1
-prj_run Map -impl impl1
-prj_run Map -impl impl1 -forceOne
-prj_run PAR -impl impl1
-prj_run Export -impl impl1
 prj_run Map -impl impl1
 prj_run PAR -impl impl1
 prj_run Export -impl impl1
 prj_src add "C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/ZenSim/ZenSim.spf"
-#Stop recording: 10/7/2026 19:39:03
+prj_run Map -impl impl1
+prj_run PAR -impl impl1
+prj_run Map -impl impl1
+prj_run PAR -impl impl1
+prj_run Export -impl impl1
+prj_src add "C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/ZenSim/ZenSim.spf"
+#Stop recording: 12/9/2026 20:58:20

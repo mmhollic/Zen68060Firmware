@@ -38,6 +38,26 @@
             <Navigation>59</Navigation>
         </Message>
         <Message>
+            <ID>1101611</ID>
+            <Severity>Warning</Severity>
+            <Dynamic>C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/Zen68060Firmware.lpf(104): Semantic error in &quot;UGROUP &quot;R&quot; 
+	BLKNAME romTap_0__I_0_2_lut
+	BLKNAME i1
+	BLKNAME u_romdelay/delay__1_i15
+	BLKNAME u_romdelay/delay__1_i16
+	BLKNAME u_decode/i140_4_lut
+	BLKNAME u_decode/i2_3_lut
+	BLKNAME u_ramdelay/delay__0_i3
+	BLKNAME u_ramdelay/delay   ....   	BLKNAME u_romdelay/delay__1_i6
+	BLKNAME u_romdelay/delay__1_i9
+	BLKNAME u_romdelay/delay__1_i8
+	BLKNAME u_romdelay/delay__1_i14
+	BLKNAME u_romdelay/delay__1_i13;&quot;: </Dynamic>
+            <Dynamic>Block &quot;romTap_0__I_0_2_lut&quot; of UGROUP &quot;R&quot; not found in designBlock &quot;u_decode/i140_4_lut&quot; of UGROUP &quot;R&quot; not found in designBlock &quot;u_decode/i2_3_lut&quot; of UGROUP &quot;R&quot; not found in designBlock &quot;ramTap_0__I_0_33_4_lut&quot; of UGROUP &quot;R&quot; not found in designBlock &quot;i154_4_lut&quot; of UGROUP &quot;R&quot; not found in designBlock &quot;ramTrigger_I_0_4_lut&quot;   ....   ck &quot;u_decode/i4_4_lut&quot; of UGROUP &quot;R&quot; not found in designBlock &quot;romTrigger_32&quot; of UGROUP &quot;R&quot; not found in designBlock &quot;sampledRW_28&quot; of UGROUP &quot;R&quot; not found in design</Dynamic>
+            <Navigation>C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/Zen68060Firmware.lpf</Navigation>
+            <Navigation>104</Navigation>
+        </Message>
+        <Message>
             <ID>1166064</ID>
             <Severity>Warning</Severity>
             <Dynamic>input</Dynamic>
@@ -130,7 +150,17 @@
         <Message>
             <ID>35002005</ID>
             <Severity>Warning</Severity>
+            <Dynamic>TA_N</Dynamic>
+        </Message>
+        <Message>
+            <ID>35002005</ID>
+            <Severity>Warning</Severity>
             <Dynamic>CLA_N</Dynamic>
+        </Message>
+        <Message>
+            <ID>35002005</ID>
+            <Severity>Warning</Severity>
+            <Dynamic>RAM_OE_N</Dynamic>
         </Message>
         <Message>
             <ID>35002005</ID>
@@ -155,7 +185,7 @@
         <Message>
             <ID>35001779</ID>
             <Severity>Warning</Severity>
-            <Dynamic>romTrigger_28</Dynamic>
+            <Dynamic>romTrigger_29</Dynamic>
         </Message>
         <Message>
             <ID>35001611</ID>

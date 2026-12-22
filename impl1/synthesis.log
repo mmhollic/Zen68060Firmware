@@ -5,7 +5,7 @@ Copyright (c) 1995 AT&T Corp.   All rights reserved.
 Copyright (c) 1995-2001 Lucent Technologies Inc.  All rights reserved.
 Copyright (c) 2001 Agere Systems   All rights reserved.
 Copyright (c) 2002-2024 Lattice Semiconductor Corporation,  All rights reserved.
-Mon Dec 07 21:58:12 2026
+Tue Dec 22 13:37:09 2026
 
 
 Command Line:  synthesis -f Zen68060Firmware_impl1_lattice.synproj -gui -msgset C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/promote.xml 
@@ -108,10 +108,14 @@ Package Status:                     Final          Version 1.39.
 Top-level module name = ZenMainLogic.
 WARNING - synthesis: I/O Port SIZ0 's net has no driver and is unused.
 WARNING - synthesis: I/O Port SIZ1 's net has no driver and is unused.
+WARNING - synthesis: I/O Port TA_N 's net has no driver and is unused.
 WARNING - synthesis: I/O Port CLA_N 's net has no driver and is unused.
+WARNING - synthesis: I/O Port RAM_OE_N 's net has no driver and is unused.
 WARNING - synthesis: I/O Port ROM_OE_N 's net has no driver and is unused.
 WARNING - synthesis: I/O Port ROM_BUFFER_OE_N 's net has no driver and is unused.
+######## Missing driver on net TA_N. Patching with GND.
 ######## Missing driver on net CLA_N. Patching with GND.
+######## Missing driver on net RAM_OE_N. Patching with GND.
 ######## Missing driver on net ROM_OE_N. Patching with GND.
 ######## Missing driver on net ROM_BUFFER_OE_N. Patching with GND.
 
@@ -120,7 +124,7 @@ WARNING - synthesis: I/O Port ROM_BUFFER_OE_N 's net has no driver and is unused
 WARNING - synthesis: I/O Port SIZ0 's net has no driver and is unused.
 WARNING - synthesis: I/O Port SIZ1 's net has no driver and is unused.
 GSR will not be inferred because no asynchronous signal was found in the netlist.
-WARNING - synthesis: Initial value found on instance romTrigger_28 will be ignored.
+WARNING - synthesis: Initial value found on instance romTrigger_29 will be ignored.
 Applying 200.000000 MHz constraint to all clocks
 
 WARNING - synthesis: No user .sdc file.
@@ -147,7 +151,7 @@ FD1S3IX => 1
 FD1S3JX => 1
 GSR => 1
 IB => 13
-LUT4 => 8
+LUT4 => 9
 OB => 9
 ################### End Area Report ##################
 
@@ -166,16 +170,16 @@ Number of Clock Enables: 0
 Top 0 highest fanout Clock Enables:
 Highest fanout non-clock nets
 Top 10 highest fanout non-clock nets:
+  Net : A_c_28, loads : 3
+  Net : A_c_27, loads : 3
   Net : TS_N_c, loads : 3
-  Net : A_c_28, loads : 2
-  Net : A_c_27, loads : 2
+  Net : u_decode/n270, loads : 3
   Net : RW_OUT_c_c, loads : 2
-  Net : RAM_OE_N_c, loads : 2
   Net : previousTS_N, loads : 2
-  Net : u_decode/n197, loads : 2
   Net : RST_c, loads : 1
   Net : A_c_31, loads : 1
   Net : A_c_30, loads : 1
+  Net : A_c_29, loads : 1
 ################### End Clock Report ##################
 
 Timing Report Summary
@@ -185,10 +189,10 @@ Constraint                              |   Constraint|       Actual|Levels
 --------------------------------------------------------------------------------
                                         |             |             |
 create_clock -period 5.000000 -name     |             |             |
-clk1 [get_nets EARLY_CLK]               |  200.000 MHz|  415.628 MHz|     2  
+clk1 [get_nets HI_FREQ_TIMING_CLK]      |  200.000 MHz|  747.384 MHz|     1  
                                         |             |             |
 create_clock -period 5.000000 -name     |             |             |
-clk0 [get_nets HI_FREQ_TIMING_CLK]      |  200.000 MHz|  747.384 MHz|     1  
+clk0 [get_nets EARLY_CLK]               |  200.000 MHz|  415.628 MHz|     2  
                                         |             |             |
 --------------------------------------------------------------------------------
 
@@ -196,8 +200,8 @@ clk0 [get_nets HI_FREQ_TIMING_CLK]      |  200.000 MHz|  747.384 MHz|     1
 All constraints were met.
 
 
-Peak Memory Usage: 60.906  MB
+Peak Memory Usage: 62.125  MB
 
 --------------------------------------------------------------
-Elapsed CPU time for LSE flow : 0.422  secs
+Elapsed CPU time for LSE flow : 0.672  secs
 --------------------------------------------------------------
