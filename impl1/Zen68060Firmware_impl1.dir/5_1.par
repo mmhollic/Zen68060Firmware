@@ -1,6 +1,6 @@
 
 Lattice Place and Route Report for Design "Zen68060Firmware_impl1_map.ncd"
-Tue Dec 22 13:37:52 2026
+Wed Dec 23 19:23:41 2026
 
 PAR: Place And Route Diamond (64-bit) 3.14.0.75.2.
 Command Line: par -w -l 5 -i 6 -t 1 -c 0 -e 0 -gui -msgset C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/promote.xml -exp parUseNBR=1:parCDP=0:parCDR=0:parPathBased=OFF:parASE=1 Zen68060Firmware_impl1_map.ncd Zen68060Firmware_impl1.dir/5_1.ncd Zen68060Firmware_impl1.prf
@@ -24,27 +24,27 @@ License checked out.
 Ignore Preference Error(s):  True
 Device utilization summary:
 
-   PIO (prelim)   22+4(JTAG)/336     8% used
-                  22+4(JTAG)/115     23% bonded
+   PIO (prelim)   24+4(JTAG)/336     8% used
+                  24+4(JTAG)/115     24% bonded
 
-   SLICE             15/3432         <1% used
+   SLICE             18/3432         <1% used
 
    PLL                1/2            50% used
 
 
-Number of Signals: 54
-Number of Connections: 84
+Number of Signals: 72
+Number of Connections: 124
 WARNING - par: Placement timing preferences are hard to meet. However, placement will continue. Use static timing analysis to identify errors.
 
 Pin Constraint Summary:
-   22 out of 22 pins locked (100% locked).
+   24 out of 24 pins locked (100% locked).
 
 WARNING - par: The signal "CLK_c" (driven by PIO comp "CLK") is required to use a clock tree by the user preference.  However the only load of this signal is the CLKI input of a PLL comp "u_ZenPLL/PLLInst_0".  It is highly recommended that you don't assign this signal to any primary and/or secondary clock, so that the software can automatically choose a direct path for the PLL CLKI input.
 WARNING - par: RPLL must be put in reset state during background Flash programming. System design must take this into consideration when PLL is used during background Flash programming. Please see TN1204 MachXO2 Programming and Configuration Usage Guide for detailed information.
 The following 4 signals are selected to use the primary clock routing resources:
-    EARLY_CLK (driver: u_ZenPLL/PLLInst_0, clk load #: 3)
+    HI_FREQ_TIMING_CLK (driver: u_ZenPLL/PLLInst_0, clk load #: 13)
+    EARLY_CLK (driver: u_ZenPLL/PLLInst_0, clk load #: 5)
     CLK_c (driver: CLK, clk load #: 1)
-    HI_FREQ_TIMING_CLK (driver: u_ZenPLL/PLLInst_0, clk load #: 12)
     u_ZenPLL/CLKOP (driver: u_ZenPLL/PLLInst_0, clk load #: 0)
 
 
@@ -53,17 +53,17 @@ No signal is selected as secondary clock.
 No signal is selected as Global Set/Reset.
 Starting Placer Phase 0.
 
-Finished Placer Phase 0.  REAL time: 2 secs 
+Finished Placer Phase 0.  REAL time: 0 secs 
 
 Starting Placer Phase 1.
-...................
-Placer score = 209424.
-Finished Placer Phase 1.  REAL time: 4 secs 
+....................
+Placer score = 345390.
+Finished Placer Phase 1.  REAL time: 2 secs 
 
 Starting Placer Phase 2.
 .
-Placer score =  209424
-Finished Placer Phase 2.  REAL time: 4 secs 
+Placer score =  345390
+Finished Placer Phase 2.  REAL time: 2 secs 
 
 
 ------------------ Clock Report ------------------
@@ -75,9 +75,9 @@ Global Clock Resources:
   DCC        : 0 out of 8 (0%)
 
 Global Clocks:
-  PRIMARY "EARLY_CLK" from CLKOS on comp "u_ZenPLL/PLLInst_0" on PLL site "RPLL", clk load = 3
+  PRIMARY "HI_FREQ_TIMING_CLK" from CLKOS3 on comp "u_ZenPLL/PLLInst_0" on PLL site "RPLL", clk load = 13
+  PRIMARY "EARLY_CLK" from CLKOS on comp "u_ZenPLL/PLLInst_0" on PLL site "RPLL", clk load = 5
   PRIMARY "CLK_c" from comp "CLK" on CLK_PIN site "92 (PR12A)", clk load = 1
-  PRIMARY "HI_FREQ_TIMING_CLK" from CLKOS3 on comp "u_ZenPLL/PLLInst_0" on PLL site "RPLL", clk load = 12
   PRIMARY "u_ZenPLL/CLKOP" from CLKOP on comp "u_ZenPLL/PLLInst_0" on PLL site "RPLL", clk load = 0
 
   PRIMARY  : 4 out of 8 (50%)
@@ -90,16 +90,16 @@ Edge Clocks:
 
 
 I/O Usage Summary (final):
-   22 + 4(JTAG) out of 336 (7.7%) PIO sites used.
-   22 + 4(JTAG) out of 115 (22.6%) bonded PIO sites used.
-   Number of PIO comps: 22; differential: 0.
+   24 + 4(JTAG) out of 336 (8.3%) PIO sites used.
+   24 + 4(JTAG) out of 115 (24.3%) bonded PIO sites used.
+   Number of PIO comps: 24; differential: 0.
    Number of Vref pins used: 0.
 
 I/O Bank Usage Summary:
 +----------+----------------+------------+-----------+
 | I/O Bank | Usage          | Bank Vccio | Bank Vref |
 +----------+----------------+------------+-----------+
-| 0        | 13 / 28 ( 46%) | 3.3V       | -         |
+| 0        | 15 / 28 ( 53%) | 3.3V       | -         |
 | 1        | 5 / 29 ( 17%)  | 3.3V       | -         |
 | 2        | 1 / 29 (  3%)  | 3.3V       | -         |
 | 3        | 1 / 9 ( 11%)   | 3.3V       | -         |
@@ -111,12 +111,12 @@ Total placer CPU time: 2 secs
 
 Dumping design to file Zen68060Firmware_impl1.dir/5_1.ncd.
 
-0 connections routed; 84 unrouted.
+0 connections routed; 124 unrouted.
 Starting router resource preassignment
 
 Completed router resource preassignment. Real time: 5 secs 
 
-Start NBR router at 13:37:57 12/22/26
+Start NBR router at 19:23:46 12/23/26
 
 *****************************************************************
 Info: NBR allows conflicts(one node used by more than one signal)
@@ -131,63 +131,69 @@ Note: NBR uses a different method to calculate timing slacks. The
       your design.                                               
 *****************************************************************
 
-Start NBR special constraint process at 13:37:57 12/22/26
+Start NBR special constraint process at 19:23:46 12/23/26
 
-Start NBR section for initial routing at 13:37:57 12/22/26
+Start NBR section for initial routing at 19:23:46 12/23/26
 Level 1, iteration 1
-0(0.00%) conflict; 63(75.00%) untouched conns; 133393 (nbr) score; 
-Estimated worst slack/total negative slack<setup>: -18.371ns/-133.393ns; real time: 6 secs 
+0(0.00%) conflict; 95(76.61%) untouched conns; 189506 (nbr) score; 
+Estimated worst slack/total negative slack<setup>: -19.626ns/-189.506ns; real time: 5 secs 
 Level 2, iteration 1
-0(0.00%) conflict; 57(67.86%) untouched conns; 134783 (nbr) score; 
-Estimated worst slack/total negative slack<setup>: -18.371ns/-134.783ns; real time: 6 secs 
+1(0.00%) conflict; 86(69.35%) untouched conns; 189152 (nbr) score; 
+Estimated worst slack/total negative slack<setup>: -19.626ns/-189.152ns; real time: 5 secs 
 Level 3, iteration 1
-0(0.00%) conflict; 32(38.10%) untouched conns; 134588 (nbr) score; 
-Estimated worst slack/total negative slack<setup>: -18.371ns/-134.588ns; real time: 6 secs 
+0(0.00%) conflict; 85(68.55%) untouched conns; 189196 (nbr) score; 
+Estimated worst slack/total negative slack<setup>: -19.626ns/-189.196ns; real time: 5 secs 
 Level 4, iteration 1
-0(0.00%) conflict; 0(0.00%) untouched conn; 127684 (nbr) score; 
-Estimated worst slack/total negative slack<setup>: -17.614ns/-127.684ns; real time: 6 secs 
+2(0.00%) conflicts; 0(0.00%) untouched conn; 180917 (nbr) score; 
+Estimated worst slack/total negative slack<setup>: -18.867ns/-180.917ns; real time: 5 secs 
 
 Info: Initial congestion level at 75% usage is 0
 Info: Initial congestion area  at 75% usage is 0 (0.00%)
 
-Start NBR section for normal routing at 13:37:58 12/22/26
+Start NBR section for normal routing at 19:23:46 12/23/26
 Level 4, iteration 1
-0(0.00%) conflict; 0(0.00%) untouched conn; 127684 (nbr) score; 
-Estimated worst slack/total negative slack<setup>: -17.614ns/-127.684ns; real time: 6 secs 
+1(0.00%) conflict; 0(0.00%) untouched conn; 180911 (nbr) score; 
+Estimated worst slack/total negative slack<setup>: -18.865ns/-180.911ns; real time: 5 secs 
+Level 4, iteration 2
+1(0.00%) conflict; 0(0.00%) untouched conn; 180911 (nbr) score; 
+Estimated worst slack/total negative slack<setup>: -18.865ns/-180.911ns; real time: 5 secs 
+Level 4, iteration 3
+0(0.00%) conflict; 0(0.00%) untouched conn; 180911 (nbr) score; 
+Estimated worst slack/total negative slack<setup>: -18.865ns/-180.911ns; real time: 5 secs 
 
-Start NBR section for performance tuning (iteration 1) at 13:37:58 12/22/26
+Start NBR section for performance tuning (iteration 1) at 19:23:46 12/23/26
 Level 4, iteration 1
-0(0.00%) conflict; 0(0.00%) untouched conn; 127684 (nbr) score; 
-Estimated worst slack/total negative slack<setup>: -17.614ns/-127.684ns; real time: 6 secs 
+0(0.00%) conflict; 0(0.00%) untouched conn; 180911 (nbr) score; 
+Estimated worst slack/total negative slack<setup>: -18.865ns/-180.911ns; real time: 5 secs 
 
-Start NBR section for re-routing at 13:37:58 12/22/26
+Start NBR section for re-routing at 19:23:46 12/23/26
 Level 4, iteration 1
-0(0.00%) conflict; 0(0.00%) untouched conn; 127684 (nbr) score; 
-Estimated worst slack/total negative slack<setup>: -17.614ns/-127.684ns; real time: 6 secs 
+0(0.00%) conflict; 0(0.00%) untouched conn; 180911 (nbr) score; 
+Estimated worst slack/total negative slack<setup>: -18.865ns/-180.911ns; real time: 5 secs 
 
-Start NBR section for post-routing at 13:37:58 12/22/26
+Start NBR section for post-routing at 19:23:46 12/23/26
 
 End NBR router with 0 unrouted connection
 
 NBR Summary
 -----------
   Number of unrouted connections : 0 (0.00%)
-  Number of connections with timing violations : 12 (14.29%)
-  Estimated worst slack<setup> : -17.614ns
-  Timing score<setup> : 80688
+  Number of connections with timing violations : 15 (12.10%)
+  Estimated worst slack<setup> : -18.865ns
+  Timing score<setup> : 101185
 -----------
 Notes: The timing info is calculated for SETUP only and all PAR_ADJs are ignored.
 
 
 
-Total CPU time 4 secs 
+Total CPU time 5 secs 
 Total REAL time: 6 secs 
 Completely routed.
-End of route.  84 routed (100.00%); 0 unrouted.
+End of route.  124 routed (100.00%); 0 unrouted.
 
-Hold time timing score: 44, hold timing errors: 3
+Hold time timing score: 73, hold timing errors: 5
 
-Timing score: 80688 
+Timing score: 101185 
 
 Dumping design to file Zen68060Firmware_impl1.dir/5_1.ncd.
 
@@ -197,13 +203,13 @@ All signals are completely routed.
 
 PAR_SUMMARY::Run status = Completed
 PAR_SUMMARY::Number of unrouted conns = 0
-PAR_SUMMARY::Worst  slack<setup/<ns>> = -17.614
-PAR_SUMMARY::Timing score<setup/<ns>> = 80.688
-PAR_SUMMARY::Worst  slack<hold /<ns>> = -14.834
-PAR_SUMMARY::Timing score<hold /<ns>> = 44.434
+PAR_SUMMARY::Worst  slack<setup/<ns>> = -18.865
+PAR_SUMMARY::Timing score<setup/<ns>> = 101.185
+PAR_SUMMARY::Worst  slack<hold /<ns>> = -14.910
+PAR_SUMMARY::Timing score<hold /<ns>> = 73.574
 PAR_SUMMARY::Number of errors = 0
 
-Total CPU  time to completion: 4 secs 
+Total CPU  time to completion: 5 secs 
 Total REAL time to completion: 6 secs 
 
 par done!

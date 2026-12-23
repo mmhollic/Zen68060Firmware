@@ -8,14 +8,10 @@ WARNING - synthesis: Port 'CLKOS2' has no signal connected to it. Property 'FREQ
 
 Running DRC...
 
-WARNING - synthesis: logical net 'SIZ0' has no load.
-WARNING - synthesis: input pad net 'SIZ0' has no legal load.
-WARNING - synthesis: logical net 'SIZ1' has no load.
-WARNING - synthesis: input pad net 'SIZ1' has no legal load.
-WARNING - synthesis: DRC complete with 4 warnings.
+DRC complete with no errors or warnings
 
 Design Results:
-     64 blocks expanded
+     82 blocks expanded
 completed the first expansion
 All blocks are expanded and NGD expansion is successful.
 Writing NGD file Zen68060Firmware_impl1.ngd.

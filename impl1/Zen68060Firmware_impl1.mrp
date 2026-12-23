@@ -15,24 +15,24 @@ Target Vendor:  LATTICE
 Target Device:  LCMXO2-7000HCTQFP144
 Target Performance:   6
 Mapper:  xo2c00,  version:  Diamond (64-bit) 3.14.0.75.2
-Mapped on:  12/22/26  13:37:11
+Mapped on:  12/23/26  19:23:28
 
 Design Summary
 --------------
 
-   Number of registers:     28 out of  7209 (0%)
-      PFU registers:           28 out of  6864 (0%)
+   Number of registers:     33 out of  7209 (0%)
+      PFU registers:           33 out of  6864 (0%)
       PIO registers:            0 out of   345 (0%)
-   Number of SLICEs:        15 out of  3432 (0%)
-      SLICEs as Logic/ROM:     15 out of  3432 (0%)
+   Number of SLICEs:        18 out of  3432 (1%)
+      SLICEs as Logic/ROM:     18 out of  3432 (1%)
       SLICEs as RAM:            0 out of  2574 (0%)
       SLICEs as Carry:          0 out of  3432 (0%)
-   Number of LUT4s:          9 out of  6864 (0%)
-      Number used as logic LUTs:          9
+   Number of LUT4s:         20 out of  6864 (0%)
+      Number used as logic LUTs:         20
       Number used as distributed RAM:     0
       Number used as ripple logic:        0
       Number used as shift registers:     0
-   Number of PIO sites used: 22 + 4(JTAG) out of 115 (23%)
+   Number of PIO sites used: 24 + 4(JTAG) out of 115 (24%)
    Number of block RAMs:  0 out of 26 (0%)
    Number of GSRs:        0 out of 1 (0%)
    EFB used :        No
@@ -58,41 +58,41 @@ Design Summary
       2. Number of logic LUT4s does not include count of distributed RAM and
      ripple logic.
    Number of clocks:  3
-     Net EARLY_CLK: 3 loads, 3 rising, 0 falling (Driver: u_ZenPLL/PLLInst_0 )
-     Net CLK_c: 1 loads, 1 rising, 0 falling (Driver: PIO CLK )
+     Net HI_FREQ_TIMING_CLK: 13 loads, 13 rising, 0 falling (Driver:
+     u_ZenPLL/PLLInst_0 )
 
                                     Page 1
 
 
 
 
-Design:  ZenMainLogic                                  Date:  12/22/26  13:37:11
+Design:  ZenMainLogic                                  Date:  12/23/26  19:23:28
 
 Design Summary (cont)
 ---------------------
-     Net HI_FREQ_TIMING_CLK: 12 loads, 12 rising, 0 falling (Driver:
-     u_ZenPLL/PLLInst_0 )
+     Net EARLY_CLK: 5 loads, 5 rising, 0 falling (Driver: u_ZenPLL/PLLInst_0 )
+     Net CLK_c: 1 loads, 1 rising, 0 falling (Driver: PIO CLK )
    Number of Clock Enables:  0
    Number of LSRs:  2
+     Net TS_N_c: 1 loads, 1 LSLICEs
      Net RST_c: 1 loads, 0 LSLICEs
-     Net TS_N_c: 2 loads, 2 LSLICEs
    Number of nets driven by tri-state buffers:  0
    Top 10 highest fanout non-clock nets:
-     Net A_c_27: 3 loads
-     Net A_c_28: 3 loads
-     Net TS_N_c: 3 loads
-     Net u_decode/n270: 3 loads
-     Net previousTS_N: 2 loads
-     Net ramTap_0: 2 loads
-     Net ramTap_6: 2 loads
-     Net romTap_0: 2 loads
-     Net RW_OUT_c_c: 2 loads
-     Net A_c_31: 1 loads
+     Net A_c_27: 4 loads
+     Net A_c_28: 4 loads
+     Net previousTS_N: 4 loads
+     Net TS_N_c: 4 loads
+     Net u_decode/n499: 4 loads
+     Net ramTap_0: 3 loads
+     Net ramTap_7: 3 loads
+     Net ROM_BUFFER_OE_N_c: 3 loads
+     Net sampledRW: 3 loads
+     Net n537: 2 loads
 
 
 
 
-   Number of warnings:  7
+   Number of warnings:  1
    Number of errors:    0
      
 
@@ -100,51 +100,39 @@ Design Errors/Warnings
 ----------------------
 
 WARNING - map:
-     C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/Zen68060Firmware.lpf(58):
-     Semantic error in "IOBUF PORT "SIZ0" IO_TYPE=LVCMOS33 ;": Port "SIZ0" does
-     not exist in the design. This preference has been disabled.
-WARNING - map:
-     C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/Zen68060Firmware.lpf(59):
-     Semantic error in "IOBUF PORT "SIZ1" IO_TYPE=LVCMOS33 ;": Port "SIZ1" does
-     not exist in the design. This preference has been disabled.
-WARNING - map:
-     C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/Zen68060Firmware.lpf(104):
-     Semantic error in "UGROUP "R" 
-     	BLKNAME romTap_0__I_0_2_lut
-     	BLKNAME i1
-     	BLKNAME u_romdelay/delay__1_i15
-     	BLKNAME u_romdelay/delay__1_i16
-     	BLKNAME u_decode/i140_4_lut
-     	BLKNAME u_decode/i2_3_lut
-     	BLKNAME u_ramdelay/delay__0_i3
-     	BLKNAME u_ramdelay/delay   ....   	BLKNAME u_romdelay/delay__1_i6
-     	BLKNAME u_romdelay/delay__1_i9
+     C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/Zen68060Firmware.lpf(120):
+     Semantic error in "UGROUP "CS" 
+     	BLKNAME i1_2_lut_4_lut
+     	BLKNAME i1_2_lut_rep_4
+     	BLKNAME INT_CLA_N_73
+     	BLKNAME previousTS_N_66
+     	BLKNAME previousTS_N_I_0_76_1_lut
+     	BLKNAME romTrigger_67
+     	BLKNAME sampledRW_64
+     	BLKNAME ROM_CS_N_I_0_77_4_lut
+     	BLKNAME u_de   ....   3
+     	BLKNAME u_romdelay/delay__1_i6
+     	BLKNAME u_romdelay/delay__1_i5
      	BLKNAME u_romdelay/delay__1_i8
-     	BLKNAME u_romdelay/delay__1_i14
-     	BLKNAME u_romdelay/delay__1_i13;": Block "romTap_0__I_0_2_lut" of UGROUP
-     "R" not found in designBlock "u_decode/i140_4_lut" of UGROUP "R" not found
-     in designBlock "u_decode/i2_3_lut" of UGROUP "R" not found in designBlock
-     "ramTap_0__I_0_33_4_lut" of UGROUP "R" not found in designBlock
-     "i154_4_lut" of UGROUP "R" not found in designBlock "ramTrigger_I_0_4_lut"
+     	BLKNAME u_romdelay/delay__1_i7
+     	BLKNAME u_romdelay/delay__1_i9;": Block "i1_2_lut_4_lut" of UGROUP "CS"
+     not found in designBlock "i1_2_lut_rep_4" of UGROUP "CS" not found in
+     designBlock "INT_CLA_N_73" of UGROUP "CS" not found in designBlock
+     "previousTS_N_66" of UGROUP "CS" not found in designBlock
+     "previousTS_N_I_0_76_1_lut" of UGROUP "CS" not found in designBlock
+     "romTrigger_67" of UGROU   ....   nBlock "ramTrigger_65" of UGROUP "CS" not
+     found in designBlock "prevTS_3_N_71" of UGROUP "CS" not found in
+     designBlock "romEnd_74" of UGROUP "CS" not found in design This preference
+     has been disabled.
+
+
 
                                     Page 2
 
 
 
 
-Design:  ZenMainLogic                                  Date:  12/22/26  13:37:11
-
-Design Errors/Warnings (cont)
------------------------------
-     ....   ck "u_decode/i4_4_lut" of UGROUP "R" not found in designBlock
-     "romTrigger_32" of UGROUP "R" not found in designBlock "sampledRW_28" of
-     UGROUP "R" not found in design This preference has been disabled.
-WARNING - map: input pad net 'SIZ0' has no legal load.
-WARNING - map: input pad net 'SIZ1' has no legal load.
-WARNING - map: IO buffer missing for top level port SIZ0...logic will be
-     discarded.
-WARNING - map: IO buffer missing for top level port SIZ1...logic will be
-     discarded.
+Design:  ZenMainLogic                                  Date:  12/23/26  19:23:28
 
 IO (PIO) Attributes
 -------------------
@@ -155,21 +143,21 @@ IO (PIO) Attributes
 +---------------------+-----------+-----------+------------+
 | CLA_N               | OUTPUT    | LVCMOS33  |            |
 +---------------------+-----------+-----------+------------+
-| TA_N                | OUTPUT    | LVCMOS33  |            |
-+---------------------+-----------+-----------+------------+
-| RW_OUT              | OUTPUT    | LVCMOS33  |            |
+| ROM_CS_N            | OUTPUT    | LVCMOS33  |            |
 +---------------------+-----------+-----------+------------+
 | A[31]               | INPUT     | LVCMOS33  |            |
 +---------------------+-----------+-----------+------------+
-| ROM_CS_N            | OUTPUT    | LVCMOS33  |            |
-+---------------------+-----------+-----------+------------+
-| RAM_OE_N            | OUTPUT    | LVCMOS33  |            |
+| TA_N                | OUTPUT    | LVCMOS33  |            |
 +---------------------+-----------+-----------+------------+
 | RST                 | INPUT     | LVCMOS33  |            |
 +---------------------+-----------+-----------+------------+
 | ROM_BUFFER_OE_N     | OUTPUT    | LVCMOS33  |            |
 +---------------------+-----------+-----------+------------+
 | ROM_OE_N            | OUTPUT    | LVCMOS33  |            |
++---------------------+-----------+-----------+------------+
+| RAM_OE_N            | OUTPUT    | LVCMOS33  |            |
++---------------------+-----------+-----------+------------+
+| RW_OUT              | OUTPUT    | LVCMOS33  |            |
 +---------------------+-----------+-----------+------------+
 | LOCK                | OUTPUT    | LVCMOS33  |            |
 +---------------------+-----------+-----------+------------+
@@ -192,30 +180,34 @@ IO (PIO) Attributes
 | A[23]               | INPUT     | LVCMOS33  |            |
 +---------------------+-----------+-----------+------------+
 | CLK                 | INPUT     | LVCMOS33  |            |
++---------------------+-----------+-----------+------------+
+| TS_N                | INPUT     | LVCMOS33  |            |
++---------------------+-----------+-----------+------------+
+| RW_IN               | INPUT     | LVCMOS33  |            |
++---------------------+-----------+-----------+------------+
+| SIZ0                | INPUT     | LVCMOS33  |            |
++---------------------+-----------+-----------+------------+
+| SIZ1                | INPUT     | LVCMOS33  |            |
++---------------------+-----------+-----------+------------+
+
+
+
 
                                     Page 3
 
 
 
 
-Design:  ZenMainLogic                                  Date:  12/22/26  13:37:11
-
-IO (PIO) Attributes (cont)
---------------------------
-+---------------------+-----------+-----------+------------+
-| TS_N                | INPUT     | LVCMOS33  |            |
-+---------------------+-----------+-----------+------------+
-| RW_IN               | INPUT     | LVCMOS33  |            |
-+---------------------+-----------+-----------+------------+
+Design:  ZenMainLogic                                  Date:  12/23/26  19:23:28
 
 Removed logic
 -------------
 
-Block i84 undriven or does not drive anything - clipped.
+Block i2 undriven or does not drive anything - clipped.
 Block GSR_INST undriven or does not drive anything - clipped.
-Signal TS_N_N_14 was merged into signal TS_N_c
+Signal GND_net undriven or does not drive anything - clipped.
 Signal VCC_net undriven or does not drive anything - clipped.
-Block TS_N_I_0_1_lut was optimized away.
+Block i1 was optimized away.
 
      
 
@@ -258,16 +250,6 @@ PLL 1:                                     Pin/Node Value
   PLL Data Out bus Data0:                           NONE
   PLL Data Out bus Data1:                           NONE
   PLL Data Out bus Data2:                           NONE
-
-                                    Page 4
-
-
-
-
-Design:  ZenMainLogic                                  Date:  12/22/26  13:37:11
-
-PLL/DLL Summary (cont)
-----------------------
   PLL Data Out bus Data3:                           NONE
   PLL Data Out bus Data4:                           NONE
   PLL Data Out bus Data5:                           NONE
@@ -276,6 +258,16 @@ PLL/DLL Summary (cont)
   Input Clock Frequency (MHz):                      50.0000
   Output Clock(P) Frequency (MHz):                  50.0000
   Output Clock(S) Frequency (MHz):                  50.0000
+
+                                    Page 4
+
+
+
+
+Design:  ZenMainLogic                                  Date:  12/23/26  19:23:28
+
+PLL/DLL Summary (cont)
+----------------------
   Output Clock(S2) Frequency (MHz):                 NA
   Output Clock(S3) Frequency (MHz):                 400.0000
   CLKOP Post Divider A Input:                       DIVA
@@ -318,8 +310,16 @@ Run Time and Memory Usage
 
    Total CPU Time: 0 secs  
    Total REAL Time: 0 secs  
-   Peak Memory Usage: 62 MB
+   Peak Memory Usage: 61 MB
         
+
+
+
+
+
+
+
+
 
 
 

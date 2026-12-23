@@ -22,62 +22,26 @@
     </Task>
     <Task name="Map">
         <Message>
-            <ID>1100644</ID>
-            <Severity>Warning</Severity>
-            <Dynamic>C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/Zen68060Firmware.lpf(58): Semantic error in &quot;IOBUF PORT &quot;SIZ0&quot; IO_TYPE=LVCMOS33 ;&quot;: </Dynamic>
-            <Dynamic>SIZ0</Dynamic>
-            <Navigation>C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/Zen68060Firmware.lpf</Navigation>
-            <Navigation>58</Navigation>
-        </Message>
-        <Message>
-            <ID>1100644</ID>
-            <Severity>Warning</Severity>
-            <Dynamic>C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/Zen68060Firmware.lpf(59): Semantic error in &quot;IOBUF PORT &quot;SIZ1&quot; IO_TYPE=LVCMOS33 ;&quot;: </Dynamic>
-            <Dynamic>SIZ1</Dynamic>
-            <Navigation>C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/Zen68060Firmware.lpf</Navigation>
-            <Navigation>59</Navigation>
-        </Message>
-        <Message>
             <ID>1101611</ID>
             <Severity>Warning</Severity>
-            <Dynamic>C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/Zen68060Firmware.lpf(104): Semantic error in &quot;UGROUP &quot;R&quot; 
-	BLKNAME romTap_0__I_0_2_lut
-	BLKNAME i1
-	BLKNAME u_romdelay/delay__1_i15
-	BLKNAME u_romdelay/delay__1_i16
-	BLKNAME u_decode/i140_4_lut
-	BLKNAME u_decode/i2_3_lut
-	BLKNAME u_ramdelay/delay__0_i3
-	BLKNAME u_ramdelay/delay   ....   	BLKNAME u_romdelay/delay__1_i6
-	BLKNAME u_romdelay/delay__1_i9
+            <Dynamic>C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/Zen68060Firmware.lpf(120): Semantic error in &quot;UGROUP &quot;CS&quot; 
+	BLKNAME i1_2_lut_4_lut
+	BLKNAME i1_2_lut_rep_4
+	BLKNAME INT_CLA_N_73
+	BLKNAME previousTS_N_66
+	BLKNAME previousTS_N_I_0_76_1_lut
+	BLKNAME romTrigger_67
+	BLKNAME sampledRW_64
+	BLKNAME ROM_CS_N_I_0_77_4_lut
+	BLKNAME u_de   ....   3
+	BLKNAME u_romdelay/delay__1_i6
+	BLKNAME u_romdelay/delay__1_i5
 	BLKNAME u_romdelay/delay__1_i8
-	BLKNAME u_romdelay/delay__1_i14
-	BLKNAME u_romdelay/delay__1_i13;&quot;: </Dynamic>
-            <Dynamic>Block &quot;romTap_0__I_0_2_lut&quot; of UGROUP &quot;R&quot; not found in designBlock &quot;u_decode/i140_4_lut&quot; of UGROUP &quot;R&quot; not found in designBlock &quot;u_decode/i2_3_lut&quot; of UGROUP &quot;R&quot; not found in designBlock &quot;ramTap_0__I_0_33_4_lut&quot; of UGROUP &quot;R&quot; not found in designBlock &quot;i154_4_lut&quot; of UGROUP &quot;R&quot; not found in designBlock &quot;ramTrigger_I_0_4_lut&quot;   ....   ck &quot;u_decode/i4_4_lut&quot; of UGROUP &quot;R&quot; not found in designBlock &quot;romTrigger_32&quot; of UGROUP &quot;R&quot; not found in designBlock &quot;sampledRW_28&quot; of UGROUP &quot;R&quot; not found in design</Dynamic>
+	BLKNAME u_romdelay/delay__1_i7
+	BLKNAME u_romdelay/delay__1_i9;&quot;: </Dynamic>
+            <Dynamic>Block &quot;i1_2_lut_4_lut&quot; of UGROUP &quot;CS&quot; not found in designBlock &quot;i1_2_lut_rep_4&quot; of UGROUP &quot;CS&quot; not found in designBlock &quot;INT_CLA_N_73&quot; of UGROUP &quot;CS&quot; not found in designBlock &quot;previousTS_N_66&quot; of UGROUP &quot;CS&quot; not found in designBlock &quot;previousTS_N_I_0_76_1_lut&quot; of UGROUP &quot;CS&quot; not found in designBlock &quot;romTrigger_67&quot; of UGROU   ....   nBlock &quot;ramTrigger_65&quot; of UGROUP &quot;CS&quot; not found in designBlock &quot;prevTS_3_N_71&quot; of UGROUP &quot;CS&quot; not found in designBlock &quot;romEnd_74&quot; of UGROUP &quot;CS&quot; not found in design</Dynamic>
             <Navigation>C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/Zen68060Firmware.lpf</Navigation>
-            <Navigation>104</Navigation>
-        </Message>
-        <Message>
-            <ID>1166064</ID>
-            <Severity>Warning</Severity>
-            <Dynamic>input</Dynamic>
-            <Dynamic>SIZ0</Dynamic>
-        </Message>
-        <Message>
-            <ID>1166064</ID>
-            <Severity>Warning</Severity>
-            <Dynamic>input</Dynamic>
-            <Dynamic>SIZ1</Dynamic>
-        </Message>
-        <Message>
-            <ID>51001046</ID>
-            <Severity>Warning</Severity>
-            <Dynamic>SIZ0</Dynamic>
-        </Message>
-        <Message>
-            <ID>51001046</ID>
-            <Severity>Warning</Severity>
-            <Dynamic>SIZ1</Dynamic>
+            <Navigation>120</Navigation>
         </Message>
     </Task>
     <Task name="Lattice_Synthesis">
@@ -88,6 +52,21 @@
         <Message>
             <ID>35001781</ID>
             <Severity>Info</Severity>
+        </Message>
+        <Message>
+            <ID>35901864</ID>
+            <Severity>Warning</Severity>
+            <Dynamic>c:/lscc/diamond/3.14/bin/nt64/zen68060firmware/zen68060machmainlogic.v(85): </Dynamic>
+            <Navigation>c:/lscc/diamond/3.14/bin/nt64/zen68060firmware/zen68060machmainlogic.v</Navigation>
+            <Navigation>85</Navigation>
+        </Message>
+        <Message>
+            <ID>35901875</ID>
+            <Severity>Warning</Severity>
+            <Dynamic>c:/lscc/diamond/3.14/bin/nt64/zen68060firmware/zen68060machmainlogic.v(59): </Dynamic>
+            <Dynamic>INT_CLA</Dynamic>
+            <Navigation>c:/lscc/diamond/3.14/bin/nt64/zen68060firmware/zen68060machmainlogic.v</Navigation>
+            <Navigation>59</Navigation>
         </Message>
         <Message>
             <ID>35901018</ID>
@@ -138,54 +117,17 @@
             <Navigation>1</Navigation>
         </Message>
         <Message>
-            <ID>35002005</ID>
+            <ID>35935034</ID>
             <Severity>Warning</Severity>
-            <Dynamic>SIZ0</Dynamic>
-        </Message>
-        <Message>
-            <ID>35002005</ID>
-            <Severity>Warning</Severity>
-            <Dynamic>SIZ1</Dynamic>
-        </Message>
-        <Message>
-            <ID>35002005</ID>
-            <Severity>Warning</Severity>
-            <Dynamic>TA_N</Dynamic>
-        </Message>
-        <Message>
-            <ID>35002005</ID>
-            <Severity>Warning</Severity>
-            <Dynamic>CLA_N</Dynamic>
-        </Message>
-        <Message>
-            <ID>35002005</ID>
-            <Severity>Warning</Severity>
-            <Dynamic>RAM_OE_N</Dynamic>
-        </Message>
-        <Message>
-            <ID>35002005</ID>
-            <Severity>Warning</Severity>
-            <Dynamic>ROM_OE_N</Dynamic>
-        </Message>
-        <Message>
-            <ID>35002005</ID>
-            <Severity>Warning</Severity>
-            <Dynamic>ROM_BUFFER_OE_N</Dynamic>
-        </Message>
-        <Message>
-            <ID>35002005</ID>
-            <Severity>Warning</Severity>
-            <Dynamic>SIZ0</Dynamic>
-        </Message>
-        <Message>
-            <ID>35002005</ID>
-            <Severity>Warning</Severity>
-            <Dynamic>SIZ1</Dynamic>
+            <Dynamic>c:/lscc/diamond/3.14/bin/nt64/zen68060firmware/zen68060machmainlogic.v(125): </Dynamic>
+            <Dynamic>u_ramLinedelay</Dynamic>
+            <Navigation>c:/lscc/diamond/3.14/bin/nt64/zen68060firmware/zen68060machmainlogic.v</Navigation>
+            <Navigation>125</Navigation>
         </Message>
         <Message>
             <ID>35001779</ID>
             <Severity>Warning</Severity>
-            <Dynamic>romTrigger_29</Dynamic>
+            <Dynamic>romTrigger_68</Dynamic>
         </Message>
         <Message>
             <ID>35001611</ID>
@@ -197,37 +139,6 @@
             <Dynamic>CLKOS2</Dynamic>
             <Dynamic>FREQUENCY_PIN_CLKOS2</Dynamic>
             <Dynamic>PLLInst_0</Dynamic>
-        </Message>
-        <Message>
-            <ID>1166052</ID>
-            <Severity>Warning</Severity>
-            <Dynamic>logical</Dynamic>
-            <Dynamic>SIZ0</Dynamic>
-            <Navigation>SIZ0</Navigation>
-        </Message>
-        <Message>
-            <ID>1166064</ID>
-            <Severity>Warning</Severity>
-            <Dynamic>input</Dynamic>
-            <Dynamic>SIZ0</Dynamic>
-        </Message>
-        <Message>
-            <ID>1166052</ID>
-            <Severity>Warning</Severity>
-            <Dynamic>logical</Dynamic>
-            <Dynamic>SIZ1</Dynamic>
-            <Navigation>SIZ1</Navigation>
-        </Message>
-        <Message>
-            <ID>1166064</ID>
-            <Severity>Warning</Severity>
-            <Dynamic>input</Dynamic>
-            <Dynamic>SIZ1</Dynamic>
-        </Message>
-        <Message>
-            <ID>1163101</ID>
-            <Severity>Warning</Severity>
-            <Dynamic>4</Dynamic>
         </Message>
     </Task>
     <Task name="PAR">

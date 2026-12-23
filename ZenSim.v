@@ -71,6 +71,7 @@ module mainLogic_tb;
 			// Address outside ROM region
 			A = 9'b000000000;
 			#1000;
+			@(posedge CLK);
 			/*********************************** ROM READ ************************************/
 			RW_IN = 1'b1;					// C1
 			// Address outside ROM region
@@ -86,8 +87,6 @@ module mainLogic_tb;
 			TS_N = 1'b1;					// De-assert TS	
 			@(posedge CLK);
 			@(posedge CLK);
-			//@(posedge CLK);
-			#2;
 			/********************************************************************************/
 			/*********************************** ROM WRITE **********************************/
 			RW_IN = 1'b1;					// C1

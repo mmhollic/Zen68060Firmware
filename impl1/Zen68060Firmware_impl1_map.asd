@@ -3,13 +3,13 @@ Device = LCMXO2-7000HC;
 Package = TQFP144;
 Performance = 6;
 LUTS_avail = 6864;
-LUTS_used = 9;
+LUTS_used = 20;
 FF_avail = 6979;
-FF_used = 28;
-INPUT_LVCMOS33 = 13;
+FF_used = 33;
+INPUT_LVCMOS33 = 15;
 OUTPUT_LVCMOS33 = 9;
 IO_avail = 115;
-IO_used = 22;
+IO_used = 24;
 EBR_avail = 26;
 EBR_used = 0;
 ; Begin PLL Section
