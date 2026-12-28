@@ -5,7 +5,7 @@ Copyright (c) 1995 AT&T Corp.   All rights reserved.
 Copyright (c) 1995-2001 Lucent Technologies Inc.  All rights reserved.
 Copyright (c) 2001 Agere Systems   All rights reserved.
 Copyright (c) 2002-2024 Lattice Semiconductor Corporation,  All rights reserved.
-Wed Dec 23 19:23:27 2026
+Mon Dec 28 14:23:54 2026
 
 
 Command Line:  synthesis -f Zen68060Firmware_impl1_lattice.synproj -gui -msgset C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/promote.xml 
@@ -84,8 +84,7 @@ Analyzing Verilog file C:/lscc/diamond/3.14/ispfpga/userware/NT/SYNTHESIS_HEADER
 Compile design.
 Compile Design Begin
 Analyzing Verilog file c:/lscc/diamond/3.14/bin/nt64/zen68060firmware/zen68060machmainlogic.v. VERI-1482
-WARNING - synthesis: c:/lscc/diamond/3.14/bin/nt64/zen68060firmware/zen68060machmainlogic.v(85): invalid size of integer constant literal. VERI-1864
-WARNING - synthesis: c:/lscc/diamond/3.14/bin/nt64/zen68060firmware/zen68060machmainlogic.v(59): identifier INT_CLA is used before its declaration. VERI-1875
+WARNING - synthesis: c:/lscc/diamond/3.14/bin/nt64/zen68060firmware/zen68060machmainlogic.v(60): identifier INT_CLA is used before its declaration. VERI-1875
 Analyzing Verilog file c:/lscc/diamond/3.14/bin/nt64/zen68060firmware/zenpll.v. VERI-1482
 Analyzing Verilog file c:/lscc/diamond/3.14/bin/nt64/zen68060firmware/zenaddressdecode.v. VERI-1482
 Analyzing Verilog file c:/lscc/diamond/3.14/bin/nt64/zen68060firmware/zenram_cs_ta.v. VERI-1482
@@ -108,12 +107,11 @@ Loading NGL library 'C:/lscc/diamond/3.14/ispfpga/or5g00/data/orc5glib.ngl'...
 Loading device for application map from file 'xo2c7000.nph' in environment: C:/lscc/diamond/3.14/ispfpga.
 Package Status:                     Final          Version 1.39.
 Top-level module name = ZenMainLogic.
-WARNING - synthesis: c:/lscc/diamond/3.14/bin/nt64/zen68060firmware/zen68060machmainlogic.v(125): Removing unused instance u_ramLinedelay. VDB-5034
 
 
 
 GSR will not be inferred because no asynchronous signal was found in the netlist.
-WARNING - synthesis: Initial value found on instance romTrigger_68 will be ignored.
+WARNING - synthesis: Initial value found on instance romTrigger_74 will be ignored.
 Applying 200.000000 MHz constraint to all clocks
 
 WARNING - synthesis: No user .sdc file.
@@ -127,14 +125,14 @@ All blocks are expanded and NGD expansion is successful.
 Writing NGD file Zen68060Firmware_impl1.ngd.
 
 ################### Begin Area Report (ZenMainLogic)######################
-Number of register bits => 33 of 7209 (0 % )
+Number of register bits => 42 of 7209 (0 % )
 EHXPLLJ => 1
-FD1S3AX => 28
-FD1S3AY => 4
+FD1S3AX => 36
+FD1S3AY => 5
 FD1S3JX => 1
 GSR => 1
 IB => 15
-LUT4 => 20
+LUT4 => 25
 OB => 9
 ################### End Area Report ##################
 
@@ -145,23 +143,23 @@ TSALL => 1
 ################### Begin Clock Report ######################
 Clock Nets
 Number of Clocks: 3
-  Net : u_ZenPLL/HI_FREQ_TIMING_CLK, loads : 25
-  Net : u_ZenPLL/EARLY_CLK, loads : 8
+  Net : u_ZenPLL/HI_FREQ_TIMING_CLK, loads : 33
+  Net : u_ZenPLL/EARLY_CLK, loads : 9
   Net : CLK_c, loads : 1
 Clock Enable Nets
 Number of Clock Enables: 0
 Top 0 highest fanout Clock Enables:
 Highest fanout non-clock nets
 Top 10 highest fanout non-clock nets:
-  Net : A_c_28, loads : 4
-  Net : A_c_27, loads : 4
+  Net : A_c_28, loads : 5
+  Net : A_c_27, loads : 5
+  Net : u_decode/n521, loads : 5
+  Net : SIZ0_c, loads : 4
+  Net : SIZ1_c, loads : 4
   Net : previousTS_N, loads : 4
-  Net : u_decode/n499, loads : 4
   Net : TS_N_c, loads : 3
   Net : ROM_BUFFER_OE_N_c, loads : 3
   Net : sampledRW, loads : 3
-  Net : SIZ0_c, loads : 2
-  Net : SIZ1_c, loads : 2
   Net : RW_OUT_c_c, loads : 2
 ################### End Clock Report ##################
 
@@ -183,8 +181,8 @@ clk0 [get_nets HI_FREQ_TIMING_CLK]      |  200.000 MHz|  415.628 MHz|     2
 All constraints were met.
 
 
-Peak Memory Usage: 61.297  MB
+Peak Memory Usage: 61.637  MB
 
 --------------------------------------------------------------
-Elapsed CPU time for LSE flow : 0.578  secs
+Elapsed CPU time for LSE flow : 0.422  secs
 --------------------------------------------------------------

@@ -23,6 +23,7 @@ module ZenMainLogic(
 	wire INT_ROM_CS_N;
 	wire INT_RAM_LINE_CS_N;
 	
+	
 	/******************************** Get clock signals **********************************/
 	wire CLKOP;
 	wire EARLY_CLK;
@@ -82,7 +83,8 @@ module ZenMainLogic(
 	reg prevTS_1_N = 1'b1;
 	reg prevTS_2_N = 1'b1;
 	reg prevTS_3_N = 1'b1;
-	reg INT_CLA = 0'b1;
+	reg INT_CLA = 1'b1;
+	reg INT_RAM_LINE_CS_FROM_TS_N = 1'b1;
 	
 
 	// EARLY_CLK domain - gets trigger for HIGH_SPEED_CLK driving the shift register, and RW
@@ -98,29 +100,30 @@ module ZenMainLogic(
 		prevTS_2_N <= prevTS_1_N;
 		prevTS_3_N <= prevTS_2_N;
 		
-		ramLineTrigger <= ((!TS_N)|(!prevTS_1_N)|(!prevTS_2_N)|(!prevTS_3_N))&LINE;
+		ramLineTrigger <= !prevTS_3_N;
+		INT_RAM_LINE_CS_FROM_TS_N <= !((!TS_N)|(!prevTS_1_N)|(!prevTS_2_N))&LINE;
 		INT_CLA <= ((!TS_N)|(!prevTS_1_N)|(!prevTS_2_N))&LINE;
 		
 	end
 	
 	
-	wire [31:0] ramTap;
+	wire [30:0] ramTap;
 	ZenDelayLine u_ramdelay (
 		.CLK400(HI_FREQ_TIMING_CLK),
 		.IN(ramTrigger&RAM_CS_ADDR),
 		.TAP(ramTap)
 	);
 	
-	wire [31:0] romTap;
+	wire [30:0] romTap;
 	ZenDelayLine u_romdelay (
 		.CLK400(HI_FREQ_TIMING_CLK),
 		.IN(romTrigger & ROM_CS_ADDR),
 		.TAP(romTap)
 	);
-	wire [31:0] ramLineTap;
+	wire [30:0] ramLineTap;
 	ZenDelayLine u_ramLinedelay (
 		.CLK400(HI_FREQ_TIMING_CLK),
-		.IN(ramLineTrigger&RAM_CS_ADDR),
+		.IN(ramLineTrigger&RAM_CS_ADDR&LINE),
 		.TAP(ramLineTap)
 	);
 
@@ -133,7 +136,7 @@ module ZenMainLogic(
 		romEnd <= romTap[13] & romTap[14];
 	end
 
-	assign INT_RAM_LINE_CS_N = !ramLineTrigger;//(!(ramLineTap[0] & !ramLineTap[22]));// &	(sampledTS_N | !RAM_CS_ADDR|!LINE);
+	assign INT_RAM_LINE_CS_N = !((ramLineTap[0] & !ramLineTap[7])|(!INT_RAM_LINE_CS_FROM_TS_N&RAM_CS_ADDR&LINE));
 
 
 	assign RAM_OE_N = sampledRW ? INT_RAM_CS_N : 1'b1;
@@ -141,9 +144,9 @@ module ZenMainLogic(
 	assign ROM_BUFFER_OE_N = INT_ROM_CS_N;
 
 	assign INT_RAM_CS_N = !(ramTap[0] & !(sampledRW ? ramTap[7] : ramTap[6]));
-	assign RAM_TA_N = (!(ramTap[1] & !ramTap[7])) | !RAM_CS_ADDR;
-	assign ROM_TA_N = (!(romTap[11] & !romTap[15])) | !ROM_CS_ADDR;
-	assign INT_ROM_CS_N =(!(romTap[0] & !romEnd)) &	(sampledTS_N | !ROM_CS_ADDR);
+	assign RAM_TA_N = !((ramTap[1] & !ramTap[7]) & RAM_CS_ADDR);
+	assign ROM_TA_N = !((romTap[11] & !romTap[15]) & ROM_CS_ADDR);
+	assign INT_ROM_CS_N =!((romTap[0] & !romEnd) |	(!sampledTS_N & ROM_CS_ADDR));
 
 	
 endmodule

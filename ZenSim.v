@@ -106,10 +106,11 @@ module mainLogic_tb;
 			/********************************************************************************/
 			
 			/*********************************** RAM LINE READ **********************************/
+			#2;
 			RW_IN = 1'b1;					// C1
 			// Address outside ROM region
 			A = 9'b000000000;
-			#12.3;
+			#10.3;
 			TS_N = 1'b0;					// First assert TS
 			#1.2;
 			// Address inside ROM region:	// Assert SRAM address
@@ -124,6 +125,7 @@ module mainLogic_tb;
 			@(posedge CLK);
 			@(posedge CLK);
 			@(posedge CLK);
+			#2;
 			SIZ0 = 1'b0;
 			SIZ1 = 1'b0;
 			/*************************************************************************************/
@@ -131,7 +133,7 @@ module mainLogic_tb;
 			RW_IN = 1'b1;					// C1
 			// Address outside ROM region
 			A = 9'b000000000;
-			#12.3;
+			#10.3;
 			TS_N = 1'b0;					// First assert TS
 			#1.2;
 			// Address inside ROM region:	// Assert SRAM address
@@ -146,9 +148,10 @@ module mainLogic_tb;
 			@(posedge CLK);
 			@(posedge CLK);
 			@(posedge CLK);
+			#2;
 			SIZ0 = 1'b0;
 			SIZ1 = 1'b0;
-			#2;
+			
 			/********************************************************************************/
 
 			repeat (4) begin 

@@ -65,50 +65,64 @@ FREQUENCY PORT "CLK" 50.000000 MHz ;
 INPUT_SETUP PORT "TS_N" 7.000000 ns CLKPORT "CLK" ;
 CLOCK_TO_OUT PORT "ROM_CS_N" 6.000000 ns CLKPORT "CLK" ;
 UGROUP "CS" 
-	BLKNAME i1_2_lut_4_lut
-	BLKNAME i1_2_lut_rep_4
-	BLKNAME INT_CLA_N_73
-	BLKNAME previousTS_N_66
-	BLKNAME previousTS_N_I_0_76_1_lut
-	BLKNAME romTrigger_67
-	BLKNAME sampledRW_64
-	BLKNAME ROM_CS_N_I_0_77_4_lut
-	BLKNAME u_decode/i2_3_lut_rep_1
-	BLKNAME u_ramdelay/delay__0_i3
-	BLKNAME u_ramdelay/delay__0_i4
-	BLKNAME i2_4_lut
-	BLKNAME u_decode/i2_3_lut_rep_2
-	BLKNAME u_ramdelay/delay__0_i7
+	BLKNAME INT_CLA_I_0_83_2_lut_3_lut
+	BLKNAME INT_CLA_81
+	BLKNAME previousTS_N_73
+	BLKNAME INT_RAM_LINE_CS_FROM_TS_N_I_0_87_2_lut_3_lut
+	BLKNAME i2_3_lut
+	BLKNAME INT_RAM_LINE_CS_FROM_TS_N_80
+	BLKNAME sampledRW_71
+	BLKNAME romTap_13__I_0_2_lut
+	BLKNAME romEnd_82
 	BLKNAME u_ramdelay/delay__0_i8
+	BLKNAME u_decode/romTrigger_I_0_2_lut_4_lut
+	BLKNAME u_romdelay/delay__1_i1
+	BLKNAME u_romdelay/delay__1_i12
+	BLKNAME previousTS_N_I_0_1_lut
+	BLKNAME romTrigger_74
+	BLKNAME INT_CLA_I_0_1_lut
+	BLKNAME u_romdelay/delay__1_i13
+	BLKNAME u_ramLinedelay/delay__2_i2
+	BLKNAME i427_4_lut
+	BLKNAME u_decode/i2_3_lut_rep_4
+	BLKNAME u_ramdelay/delay__0_i6
+	BLKNAME u_ramdelay/delay__0_i7
+	BLKNAME i2_4_lut
+	BLKNAME u_decode/i2_3_lut_rep_3
+	BLKNAME u_ramLinedelay/delay__2_i5
+	BLKNAME u_ramLinedelay/delay__2_i6
+	BLKNAME i1_4_lut
+	BLKNAME INT_RAM_LINE_CS_N_I_6_4_lut
+	BLKNAME u_ramLinedelay/delay__2_i3
+	BLKNAME u_ramLinedelay/delay__2_i4
+	BLKNAME u_decode/i1_2_lut_rep_2_4_lut
+	BLKNAME SIZ0_I_0_2_lut_rep_5
+	BLKNAME u_romdelay/delay__1_i10
+	BLKNAME u_romdelay/delay__1_i11
 	BLKNAME u_decode/i5_4_lut
 	BLKNAME u_decode/i6_4_lut
 	BLKNAME u_romdelay/delay__1_i14
 	BLKNAME u_romdelay/delay__1_i15
-	BLKNAME i393_3_lut
+	BLKNAME i421_3_lut
 	BLKNAME ramTap_6__I_0_3_lut
-	BLKNAME u_romdelay/delay__1_i10
-	BLKNAME u_romdelay/delay__1_i11
-	BLKNAME i249_2_lut
-	BLKNAME i395_3_lut
+	BLKNAME u_ramLinedelay/delay__2_i7
+	BLKNAME u_ramdelay/delay__0_i3
+	BLKNAME i424_2_lut
+	BLKNAME i429_3_lut
+	BLKNAME u_ramdelay/delay__0_i4
 	BLKNAME u_ramdelay/delay__0_i5
-	BLKNAME u_ramdelay/delay__0_i6
-	BLKNAME i1_3_lut_4_lut
-	BLKNAME i2_3_lut_rep_3
-	BLKNAME ramLineTrigger_72
-	BLKNAME prevTS_2_N_70
+	BLKNAME i1_2_lut_3_lut_4_lut
+	BLKNAME u_ramLinedelay/delay__2_i1
+	BLKNAME u_ramLinedelay/delay__2_i8
+	BLKNAME prevTS_3_N_I_0_1_lut
+	BLKNAME ramLineTrigger_79
+	BLKNAME prevTS_2_N_77
 	BLKNAME u_decode/ramTrigger_I_0_2_lut_4_lut
 	BLKNAME u_ramdelay/delay__0_i1
 	BLKNAME u_ramdelay/delay__0_i2
 	BLKNAME TS_N_I_0_1_lut
-	BLKNAME ramTrigger_65
-	BLKNAME prevTS_3_N_71
-	BLKNAME romTap_13__I_0_2_lut
-	BLKNAME romEnd_74
-	BLKNAME u_romdelay/delay__1_i13
-	BLKNAME u_decode/romTrigger_I_0_2_lut_4_lut
-	BLKNAME i1_4_lut
-	BLKNAME u_romdelay/delay__1_i1
-	BLKNAME u_romdelay/delay__1_i12
+	BLKNAME ramTrigger_72
+	BLKNAME prevTS_3_N_78
 	BLKNAME u_romdelay/delay__1_i2
 	BLKNAME u_romdelay/delay__1_i16
 	BLKNAME u_romdelay/delay__1_i4
