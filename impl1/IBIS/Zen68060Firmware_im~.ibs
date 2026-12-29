@@ -1,6 +1,6 @@
 |************************************************************************
 | IBIS Models Generator: Lattice Diamond (64-bit) 3.14.0.75.2
-| Generate date: Tue Sep 29 20:27:15 2026
+| Generate date: Tue Dec 29 15:18:24 2026
 |************************************************************************
 | IBIS File LibisMaker.ibs
 | LibisGen v2.0.1.0, 02/25/2008, Lattice Semiconductor Corporation
@@ -210,18 +210,21 @@ C_pkg                1.22pF           1.06pF           1.38pF
 139           A[29]                lvc330axxxgfaaaaaain
 140           A[30]                lvc330axxxgfaaaaaain
 141           A[31]                lvc330axxxgfaaaaaain
+69            CLA_N                lvc330f080caaaaaaaou
 92            CLK                  lvc330axxxgfaaaaaain
 77            LOCK                 lvc330f080caaaaaaaou
 127           RAM_CS_N             lvc330f080caaaaaaaou
 143           RAM_OE_N             lvc330f080caaaaaaaou
 96            ROM_BUFFER_OE_N      lvc330f080caaaaaaaou
-35            ROM_CS_N             lvc330f080caaaaaaaou
+2             ROM_CS_N             lvc330f080caaaaaaaou
 34            ROM_OE_N             lvc330f080caaaaaaaou
 76            RST                  lvc330axxxgfaaaaaain
-75            RW_IN                lvc330axxxgfaaaaaain
+115           RW_IN                lvc330axxxgfaaaaaain
 73            RW_OUT               lvc330f080caaaaaaaou
+119           SIZ0                 lvc330axxxgfaaaaaain
+117           SIZ1                 lvc330axxxgfaaaaaain
 142           TA_N                 lvc330f080caaaaaaaou
-74            TS_N                 lvc330axxxgfaaaaaain
+1             TS_N                 lvc330axxxgfaaaaaain
 |************************************************************************
 [Model]           lvc330axxxgfaaaaaain
 Model_type        Input

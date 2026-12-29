@@ -32,10 +32,10 @@
         <Message>
             <ID>35901875</ID>
             <Severity>Warning</Severity>
-            <Dynamic>c:/lscc/diamond/3.14/bin/nt64/zen68060firmware/zen68060machmainlogic.v(60): </Dynamic>
+            <Dynamic>c:/lscc/diamond/3.14/bin/nt64/zen68060firmware/zen68060machmainlogic.v(58): </Dynamic>
             <Dynamic>INT_CLA</Dynamic>
             <Navigation>c:/lscc/diamond/3.14/bin/nt64/zen68060firmware/zen68060machmainlogic.v</Navigation>
-            <Navigation>60</Navigation>
+            <Navigation>58</Navigation>
         </Message>
         <Message>
             <ID>35901018</ID>
@@ -65,7 +65,7 @@
             <ID>35901018</ID>
             <Severity>Info</Severity>
             <Dynamic>C:/lscc/diamond/3.14/ispfpga/userware/NT/SYNTHESIS_HEADERS/machxo2.v(1730): </Dynamic>
-            <Dynamic>EHXPLLJ(CLKOS2_DIV=2,CLKOS3_DIV=1,CLKOP_CPHASE=7,CLKOS_CPHASE=12,CLKOS2_CPHASE=2,CLKOS_FPHASE=6,CLKOS2_FPHASE=2,CLKOS3_FPHASE=4,PLLRST_ENA=&quot;ENABLED&quot;)</Dynamic>
+            <Dynamic>EHXPLLJ(CLKOS2_DIV=2,CLKOS3_DIV=1,CLKOP_CPHASE=7,CLKOS_CPHASE=12,CLKOS2_CPHASE=2,CLKOS_FPHASE=6,CLKOS2_FPHASE=1,CLKOS3_FPHASE=4,PLLRST_ENA=&quot;ENABLED&quot;)</Dynamic>
             <Navigation>C:/lscc/diamond/3.14/ispfpga/userware/NT/SYNTHESIS_HEADERS/machxo2.v</Navigation>
             <Navigation>1730</Navigation>
         </Message>
@@ -86,9 +86,17 @@
             <Navigation>1</Navigation>
         </Message>
         <Message>
+            <ID>35901018</ID>
+            <Severity>Info</Severity>
+            <Dynamic>c:/lscc/diamond/3.14/bin/nt64/zen68060firmware/zendelaylineta.v(1): </Dynamic>
+            <Dynamic>ZenDelayLineTA</Dynamic>
+            <Navigation>c:/lscc/diamond/3.14/bin/nt64/zen68060firmware/zendelaylineta.v</Navigation>
+            <Navigation>1</Navigation>
+        </Message>
+        <Message>
             <ID>35001779</ID>
             <Severity>Warning</Severity>
-            <Dynamic>romTrigger_74</Dynamic>
+            <Dynamic>romTrigger_100</Dynamic>
         </Message>
         <Message>
             <ID>35001611</ID>

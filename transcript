@@ -17,82 +17,104 @@
 # Loading project ZenSim
 # ** Warning: (vdel-134) Unable to remove locked optimized design "_opt".  Locker is hollo@DESKTOP-LK95KVP.
 # Questa Lattice OEM Edition-64 vlog 2024.2 Compiler 2024.05 May 20 2024
-# Start time: 14:26:16 on Dec 28,2026
+# Start time: 18:41:03 on Dec 29,2026
 # vlog -reportprogress 300 "+incdir+C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/impl1" -work work C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/impl1/Zen68060Firmware_impl1_vo.vo 
 # -- Compiling module ZenMainLogic
 # -- Compiling module SLICE_0
 # -- Compiling module lut4
 # -- Compiling module gnd
+# -- Compiling module lut40001
 # -- Compiling module vmuxregsre
 # -- Compiling module vcc
+# -- Compiling module vmuxregsre0002
 # -- Compiling module SLICE_1
-# -- Compiling module lut40001
-# -- Compiling module lut40002
-# -- Compiling module vmuxregsre0003
+# -- Compiling module lut40003
+# -- Compiling module vmuxregsre0004
 # -- Compiling module SLICE_5
-# -- Compiling module lut40004
-# -- Compiling module SLICE_6
 # -- Compiling module lut40005
-# -- Compiling module SLICE_7
+# -- Compiling module SLICE_6
 # -- Compiling module lut40006
-# -- Compiling module SLICE_9
-# -- Compiling module SLICE_10
+# -- Compiling module SLICE_7
+# -- Compiling module SLICE_8
 # -- Compiling module lut40007
-# -- Compiling module SLICE_11
+# -- Compiling module SLICE_9
 # -- Compiling module lut40008
-# -- Compiling module SLICE_14
+# -- Compiling module SLICE_11
 # -- Compiling module lut40009
-# -- Compiling module vmuxregsre0010
+# -- Compiling module SLICE_13
+# -- Compiling module SLICE_14
+# -- Compiling module SLICE_15
+# -- Compiling module lut40010
+# -- Compiling module SLICE_18
 # -- Compiling module inverter
-# -- Compiling module u_romdelay_SLICE_21
-# -- Compiling module u_romdelay_SLICE_22
-# -- Compiling module u_romdelay_SLICE_23
-# -- Compiling module u_romdelay_SLICE_24
-# -- Compiling module SLICE_26
+# -- Compiling module SLICE_19
 # -- Compiling module lut40011
-# -- Compiling module SLICE_27
 # -- Compiling module lut40012
+# -- Compiling module SLICE_20
 # -- Compiling module lut40013
-# -- Compiling module SLICE_28
 # -- Compiling module lut40014
+# -- Compiling module SLICE_22
 # -- Compiling module lut40015
-# -- Compiling module SLICE_29
-# -- Compiling module lut40016
-# -- Compiling module lut40017
-# -- Compiling module SLICE_30
-# -- Compiling module lut40018
-# -- Compiling module lut40019
-# -- Compiling module SLICE_31
-# -- Compiling module lut40020
-# -- Compiling module lut40021
-# -- Compiling module SLICE_32
-# -- Compiling module lut40022
-# -- Compiling module lut40023
-# -- Compiling module SLICE_33
-# -- Compiling module lut40024
-# -- Compiling module lut40025
+# -- Compiling module SLICE_23
+# -- Compiling module u_ramdelayCS2_SLICE_30
+# -- Compiling module u_ramdelayCS2_SLICE_31
+# -- Compiling module SLICE_35
+# -- Compiling module u_ramdelayCS4_SLICE_36
+# -- Compiling module u_ramdelayCS4_SLICE_37
 # -- Compiling module u_romdelay_SLICE_45
-# -- Compiling module ROM_CS_N
-# -- Compiling module xo2iobuf
-# -- Compiling module A_31_
-# -- Compiling module xo2iobuf0026
-# -- Compiling module RST
-# -- Compiling module ROM_BUFFER_OE_N
+# -- Compiling module SLICE_46
+# -- Compiling module lut40016
+# -- Compiling module i494_SLICE_47
+# -- Compiling module lut40017
+# -- Compiling module lut40018
+# -- Compiling module selmux2
+# -- Compiling module SLICE_48
+# -- Compiling module lut40019
+# -- Compiling module lut40020
+# -- Compiling module SLICE_49
+# -- Compiling module lut40021
+# -- Compiling module lut40022
+# -- Compiling module SLICE_50
+# -- Compiling module lut40023
+# -- Compiling module lut40024
+# -- Compiling module SLICE_51
+# -- Compiling module lut40025
+# -- Compiling module lut40026
+# -- Compiling module SLICE_52
+# -- Compiling module lut40027
+# -- Compiling module lut40028
+# -- Compiling module u_romdelay_SLICE_55
+# -- Compiling module u_ramdelayCS3_SLICE_62
+# -- Compiling module u_ramdelayCS3_SLICE_63
+# -- Compiling module u_ramdelayTA_SLICE_66
+# -- Compiling module u_ramdelayTA_SLICE_67
+# -- Compiling module u_ramdelayTA_SLICE_68
+# -- Compiling module u_romdelay_SLICE_69
+# -- Compiling module u_romdelay_SLICE_70
+# -- Compiling module u_romdelay_SLICE_71
+# -- Compiling module u_romdelay_SLICE_72
+# -- Compiling module u_romdelay_SLICE_73
 # -- Compiling module ROM_OE_N
+# -- Compiling module xo2iobuf
 # -- Compiling module CLA_N
+# -- Compiling module ROM_CS_N
 # -- Compiling module TA_N
 # -- Compiling module RAM_OE_N
-# -- Compiling module RAM_CS_N
 # -- Compiling module RW_OUT
-# -- Compiling module LOCK
-# -- Compiling module A_30_
-# -- Compiling module A_29_
-# -- Compiling module A_28_
-# -- Compiling module A_27_
-# -- Compiling module A_26_
-# -- Compiling module A_25_
-# -- Compiling module A_24_
+# -- Compiling module RAM_CS_N
 # -- Compiling module A_23_
+# -- Compiling module xo2iobuf0029
+# -- Compiling module A_24_
+# -- Compiling module A_25_
+# -- Compiling module A_26_
+# -- Compiling module LOCK
+# -- Compiling module A_27_
+# -- Compiling module A_28_
+# -- Compiling module A_29_
+# -- Compiling module A_30_
+# -- Compiling module A_31_
+# -- Compiling module RST
+# -- Compiling module ROM_BUFFER_OE_N
 # -- Compiling module CLK
 # -- Compiling module TS_N
 # -- Compiling module RW_IN
@@ -103,19 +125,19 @@
 # 
 # Top level modules:
 # 	ZenMainLogic
-# End time: 14:26:16 on Dec 28,2026, Elapsed time: 0:00:00
+# End time: 18:41:03 on Dec 29,2026, Elapsed time: 0:00:00
 # Errors: 0, Warnings: 0
 # Questa Lattice OEM Edition-64 vlog 2024.2 Compiler 2024.05 May 20 2024
-# Start time: 14:26:16 on Dec 28,2026
+# Start time: 18:41:03 on Dec 29,2026
 # vlog -reportprogress 300 "+incdir+C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware" -work work C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/ZenSim.v 
 # -- Compiling module mainLogic_tb
 # 
 # Top level modules:
 # 	mainLogic_tb
-# End time: 14:26:16 on Dec 28,2026, Elapsed time: 0:00:00
+# End time: 18:41:03 on Dec 29,2026, Elapsed time: 0:00:00
 # Errors: 0, Warnings: 0
 # vsim -voptargs="+acc" -L work -L pmi_work -L ovi_machxo2 "+transport_path_delays" "+transport_int_delays" mainLogic_tb -sdfmax "/mainLogic_tb/dut=C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/impl1/Zen68060Firmware_impl1_vo.sdf" 
-# Start time: 14:26:16 on Dec 28,2026
+# Start time: 18:41:03 on Dec 29,2026
 # ** Note: (vsim-3812) Design is being optimized...
 # ** Warning: (vopt-10587) Some optimizations are turned off because the +acc switch is in effect. This will cause your simulation to run slowly. Please use -access/-debug to maintain needed visibility. The +acc switch would be deprecated in a future release.
 # ** Note: (vsim-12126) Error and warning message counts have been restored: Errors=0, Warnings=1.
@@ -126,106 +148,133 @@
 # Loading ovi_machxo2.ROM16X1A(fast)
 # Loading work.gnd(fast)
 # Loading ovi_machxo2.VLO(fast)
-# Loading work.vmuxregsre(fast)
-# Loading ovi_machxo2.FL1P3BX(fast)
-# Loading work.vcc(fast)
-# Loading ovi_machxo2.VHI(fast)
-# Loading work.SLICE_1(fast)
 # Loading work.lut40001(fast)
 # Loading ovi_machxo2.ROM16X1A(fast__1)
-# Loading work.lut40002(fast)
-# Loading work.vmuxregsre0003(fast)
+# Loading work.vmuxregsre(fast)
 # Loading ovi_machxo2.FL1P3DX(fast)
-# Loading work.SLICE_5(fast)
-# Loading work.lut40004(fast)
+# Loading work.vcc(fast)
+# Loading ovi_machxo2.VHI(fast)
+# Loading work.vmuxregsre0002(fast)
+# Loading ovi_machxo2.FL1P3BX(fast)
+# Loading work.SLICE_1(fast)
+# Loading work.lut40003(fast)
 # Loading ovi_machxo2.ROM16X1A(fast__2)
-# Loading work.SLICE_6(fast)
+# Loading work.vmuxregsre0004(fast)
+# Loading ovi_machxo2.FL1P3JY(fast)
+# Loading work.SLICE_5(fast)
 # Loading work.lut40005(fast)
 # Loading ovi_machxo2.ROM16X1A(fast__3)
-# Loading work.SLICE_7(fast)
+# Loading work.SLICE_6(fast)
 # Loading work.lut40006(fast)
 # Loading ovi_machxo2.ROM16X1A(fast__4)
-# Loading work.SLICE_9(fast)
-# Loading work.SLICE_10(fast)
+# Loading work.SLICE_7(fast)
+# Loading work.SLICE_8(fast)
 # Loading work.lut40007(fast)
 # Loading ovi_machxo2.ROM16X1A(fast__5)
-# Loading work.SLICE_11(fast)
+# Loading work.SLICE_9(fast)
 # Loading work.lut40008(fast)
 # Loading ovi_machxo2.ROM16X1A(fast__6)
-# Loading work.SLICE_14(fast)
+# Loading work.SLICE_11(fast)
 # Loading work.lut40009(fast)
 # Loading ovi_machxo2.ROM16X1A(fast__7)
-# Loading work.vmuxregsre0010(fast)
-# Loading ovi_machxo2.FL1P3JY(fast)
+# Loading work.SLICE_13(fast)
+# Loading work.SLICE_14(fast)
+# Loading work.SLICE_15(fast)
+# Loading work.lut40010(fast)
+# Loading ovi_machxo2.ROM16X1A(fast__8)
+# Loading work.SLICE_18(fast)
 # Loading work.inverter(fast)
 # Loading ovi_machxo2.INV(fast)
-# Loading work.u_romdelay_SLICE_21(fast)
-# Loading work.u_romdelay_SLICE_22(fast)
-# Loading work.u_romdelay_SLICE_23(fast)
-# Loading work.u_romdelay_SLICE_24(fast)
-# Loading work.SLICE_26(fast)
+# Loading work.SLICE_19(fast)
 # Loading work.lut40011(fast)
-# Loading ovi_machxo2.ROM16X1A(fast__8)
-# Loading work.SLICE_27(fast)
-# Loading work.lut40012(fast)
 # Loading ovi_machxo2.ROM16X1A(fast__9)
-# Loading work.lut40013(fast)
+# Loading work.lut40012(fast)
 # Loading ovi_machxo2.ROM16X1A(fast__10)
-# Loading work.SLICE_28(fast)
-# Loading work.lut40014(fast)
+# Loading work.SLICE_20(fast)
+# Loading work.lut40013(fast)
 # Loading ovi_machxo2.ROM16X1A(fast__11)
-# Loading work.lut40015(fast)
+# Loading work.lut40014(fast)
 # Loading ovi_machxo2.ROM16X1A(fast__12)
-# Loading work.SLICE_29(fast)
-# Loading work.lut40016(fast)
+# Loading work.SLICE_22(fast)
+# Loading work.lut40015(fast)
 # Loading ovi_machxo2.ROM16X1A(fast__13)
+# Loading work.SLICE_23(fast)
+# Loading work.u_ramdelayCS2_SLICE_30(fast)
+# Loading work.u_ramdelayCS2_SLICE_31(fast)
+# Loading work.SLICE_35(fast)
+# Loading work.u_ramdelayCS4_SLICE_36(fast)
+# Loading work.u_ramdelayCS4_SLICE_37(fast)
+# Loading work.u_romdelay_SLICE_45(fast)
+# Loading work.SLICE_46(fast)
+# Loading work.lut40016(fast)
+# Loading work.i494_SLICE_47(fast)
 # Loading work.lut40017(fast)
 # Loading ovi_machxo2.ROM16X1A(fast__14)
-# Loading work.SLICE_30(fast)
 # Loading work.lut40018(fast)
 # Loading ovi_machxo2.ROM16X1A(fast__15)
+# Loading work.selmux2(fast)
+# Loading ovi_machxo2.MUX21(fast)
+# Loading work.SLICE_48(fast)
 # Loading work.lut40019(fast)
 # Loading ovi_machxo2.ROM16X1A(fast__16)
-# Loading work.SLICE_31(fast)
 # Loading work.lut40020(fast)
 # Loading ovi_machxo2.ROM16X1A(fast__17)
+# Loading work.SLICE_49(fast)
 # Loading work.lut40021(fast)
-# Loading work.SLICE_32(fast)
-# Loading work.lut40022(fast)
 # Loading ovi_machxo2.ROM16X1A(fast__18)
-# Loading work.lut40023(fast)
+# Loading work.lut40022(fast)
 # Loading ovi_machxo2.ROM16X1A(fast__19)
-# Loading work.SLICE_33(fast)
-# Loading work.lut40024(fast)
+# Loading work.SLICE_50(fast)
+# Loading work.lut40023(fast)
 # Loading ovi_machxo2.ROM16X1A(fast__20)
-# Loading work.lut40025(fast)
+# Loading work.lut40024(fast)
 # Loading ovi_machxo2.ROM16X1A(fast__21)
-# Loading work.u_romdelay_SLICE_45(fast)
-# Loading work.ROM_CS_N(fast)
+# Loading work.SLICE_51(fast)
+# Loading work.lut40025(fast)
+# Loading ovi_machxo2.ROM16X1A(fast__22)
+# Loading work.lut40026(fast)
+# Loading ovi_machxo2.ROM16X1A(fast__23)
+# Loading work.SLICE_52(fast)
+# Loading work.lut40027(fast)
+# Loading ovi_machxo2.ROM16X1A(fast__24)
+# Loading work.lut40028(fast)
+# Loading ovi_machxo2.ROM16X1A(fast__25)
+# Loading work.u_romdelay_SLICE_55(fast)
+# Loading work.u_ramdelayCS3_SLICE_62(fast)
+# Loading work.u_ramdelayCS3_SLICE_63(fast)
+# Loading work.u_ramdelayTA_SLICE_66(fast)
+# Loading work.u_ramdelayTA_SLICE_67(fast)
+# Loading work.u_ramdelayTA_SLICE_68(fast)
+# Loading work.u_romdelay_SLICE_69(fast)
+# Loading work.u_romdelay_SLICE_70(fast)
+# Loading work.u_romdelay_SLICE_71(fast)
+# Loading work.u_romdelay_SLICE_72(fast)
+# Loading work.u_romdelay_SLICE_73(fast)
+# Loading work.ROM_OE_N(fast)
 # Loading work.xo2iobuf(fast)
 # Loading ovi_machxo2.OBZPD(fast)
-# Loading work.A_31_(fast)
-# Loading work.xo2iobuf0026(fast)
-# Loading ovi_machxo2.IBPD(fast)
-# Loading work.RST(fast)
-# Loading work.ROM_BUFFER_OE_N(fast)
-# Loading work.ROM_OE_N(fast)
 # Loading work.CLA_N(fast)
+# Loading work.ROM_CS_N(fast)
 # Loading work.TA_N(fast)
 # Loading work.RAM_OE_N(fast)
-# Loading work.RAM_CS_N(fast)
 # Loading work.RW_OUT(fast)
-# Loading work.LOCK(fast)
-# Loading work.A_30_(fast)
-# Loading work.A_29_(fast)
-# Loading work.A_28_(fast)
-# Loading work.A_27_(fast)
-# Loading work.A_26_(fast)
-# Loading work.A_25_(fast)
-# Loading work.A_24_(fast)
+# Loading work.RAM_CS_N(fast)
 # Loading work.A_23_(fast)
+# Loading work.xo2iobuf0029(fast)
+# Loading ovi_machxo2.IBPD(fast)
+# Loading work.A_24_(fast)
+# Loading work.A_25_(fast)
+# Loading work.A_26_(fast)
+# Loading work.LOCK(fast)
+# Loading work.A_27_(fast)
+# Loading work.A_28_(fast)
+# Loading work.A_29_(fast)
+# Loading work.A_30_(fast)
+# Loading work.A_31_(fast)
+# Loading work.RST(fast)
+# Loading work.ROM_BUFFER_OE_N(fast)
 # Loading work.CLK(fast)
-# Loading work.xo2iobuf0026(fast__1)
+# Loading work.xo2iobuf0029(fast__1)
 # Loading ovi_machxo2.IBPD(fast__1)
 # Loading work.TS_N(fast)
 # Loading work.RW_IN(fast)
@@ -243,9 +292,9 @@
 # .main_pane.wave.interior.cs.body.pw.wf
 # ** Warning: (vsim-WLF-5000) WLF file currently in use: vsim.wlf
 #           File in use by: hollo  Hostname: DESKTOP-LK95KVP  ProcessID: 34904
-#           Attempting to use alternate WLF file "./wlftmsc9st".
+#           Attempting to use alternate WLF file "./wlftbgvmbs".
 # ** Warning: (vsim-WLF-5001) Could not open WLF file: vsim.wlf
-#           Using alternate file: ./wlftmsc9st
+#           Using alternate file: ./wlftbgvmbs
 add wave sim:/mainLogic_tb/dut/CLK
 add wave sim:/mainLogic_tb/dut/EARLY_CLK
 add wave sim:/mainLogic_tb/dut/HI_FREQ_TIMING_CLK
@@ -256,488 +305,168 @@ when {/mainLogic_tb/dut/LOCK == 1} {
 }
 run 0.1 ms
 # Logging started at PLL lock
-# ** Error: $setup( DI0:3390178 ps, posedge CLK:3390257 ps, 133 ps );
-#    Time: 3390257 ps  Iteration: 2  Process: /mainLogic_tb/dut/SLICE_5/#Setuphold# File: C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/impl1/Zen68060Firmware_impl1_vo.vo Line: 262
-# ** Error: $setup( DI0:3410178 ps, posedge CLK:3410257 ps, 133 ps );
-#    Time: 3410257 ps  Iteration: 2  Process: /mainLogic_tb/dut/SLICE_5/#Setuphold# File: C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/impl1/Zen68060Firmware_impl1_vo.vo Line: 262
-# ** Error: $setup( DI0:3450178 ps, posedge CLK:3450257 ps, 133 ps );
-#    Time: 3450257 ps  Iteration: 2  Process: /mainLogic_tb/dut/SLICE_5/#Setuphold# File: C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/impl1/Zen68060Firmware_impl1_vo.vo Line: 262
-# ** Error: $setup( DI0:3470178 ps, posedge CLK:3470257 ps, 133 ps );
-#    Time: 3470257 ps  Iteration: 2  Process: /mainLogic_tb/dut/SLICE_5/#Setuphold# File: C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/impl1/Zen68060Firmware_impl1_vo.vo Line: 262
-# ** Error: $setup( DI0:3550178 ps, posedge CLK:3550257 ps, 133 ps );
-#    Time: 3550257 ps  Iteration: 2  Process: /mainLogic_tb/dut/SLICE_5/#Setuphold# File: C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/impl1/Zen68060Firmware_impl1_vo.vo Line: 262
-# ** Error: $setup( DI0:3570178 ps, posedge CLK:3570257 ps, 133 ps );
-#    Time: 3570257 ps  Iteration: 2  Process: /mainLogic_tb/dut/SLICE_5/#Setuphold# File: C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/impl1/Zen68060Firmware_impl1_vo.vo Line: 262
-# ** Error: $setup( DI0:5050178 ps, posedge CLK:5050257 ps, 133 ps );
-#    Time: 5050257 ps  Iteration: 2  Process: /mainLogic_tb/dut/SLICE_5/#Setuphold# File: C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/impl1/Zen68060Firmware_impl1_vo.vo Line: 262
-# ** Error: $setup( DI0:5070178 ps, posedge CLK:5070257 ps, 133 ps );
-#    Time: 5070257 ps  Iteration: 2  Process: /mainLogic_tb/dut/SLICE_5/#Setuphold# File: C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/impl1/Zen68060Firmware_impl1_vo.vo Line: 262
-# ** Error: $setup( DI0:5110178 ps, posedge CLK:5110257 ps, 133 ps );
-#    Time: 5110257 ps  Iteration: 2  Process: /mainLogic_tb/dut/SLICE_5/#Setuphold# File: C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/impl1/Zen68060Firmware_impl1_vo.vo Line: 262
-# ** Error: $setup( DI0:5130178 ps, posedge CLK:5130257 ps, 133 ps );
-#    Time: 5130257 ps  Iteration: 2  Process: /mainLogic_tb/dut/SLICE_5/#Setuphold# File: C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/impl1/Zen68060Firmware_impl1_vo.vo Line: 262
-# ** Error: $setup( DI0:5210178 ps, posedge CLK:5210257 ps, 133 ps );
-#    Time: 5210257 ps  Iteration: 2  Process: /mainLogic_tb/dut/SLICE_5/#Setuphold# File: C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/impl1/Zen68060Firmware_impl1_vo.vo Line: 262
-# ** Error: $setup( DI0:5230178 ps, posedge CLK:5230257 ps, 133 ps );
-#    Time: 5230257 ps  Iteration: 2  Process: /mainLogic_tb/dut/SLICE_5/#Setuphold# File: C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/impl1/Zen68060Firmware_impl1_vo.vo Line: 262
-# ** Error: $setup( DI0:6710178 ps, posedge CLK:6710257 ps, 133 ps );
-#    Time: 6710257 ps  Iteration: 2  Process: /mainLogic_tb/dut/SLICE_5/#Setuphold# File: C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/impl1/Zen68060Firmware_impl1_vo.vo Line: 262
-# ** Error: $setup( DI0:6730178 ps, posedge CLK:6730257 ps, 133 ps );
-#    Time: 6730257 ps  Iteration: 2  Process: /mainLogic_tb/dut/SLICE_5/#Setuphold# File: C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/impl1/Zen68060Firmware_impl1_vo.vo Line: 262
-# ** Error: $setup( DI0:6770178 ps, posedge CLK:6770257 ps, 133 ps );
-#    Time: 6770257 ps  Iteration: 2  Process: /mainLogic_tb/dut/SLICE_5/#Setuphold# File: C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/impl1/Zen68060Firmware_impl1_vo.vo Line: 262
-# ** Error: $setup( DI0:6790178 ps, posedge CLK:6790257 ps, 133 ps );
-#    Time: 6790257 ps  Iteration: 2  Process: /mainLogic_tb/dut/SLICE_5/#Setuphold# File: C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/impl1/Zen68060Firmware_impl1_vo.vo Line: 262
-# ** Error: $setup( DI0:6870178 ps, posedge CLK:6870257 ps, 133 ps );
-#    Time: 6870257 ps  Iteration: 2  Process: /mainLogic_tb/dut/SLICE_5/#Setuphold# File: C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/impl1/Zen68060Firmware_impl1_vo.vo Line: 262
-# ** Error: $setup( DI0:6890178 ps, posedge CLK:6890257 ps, 133 ps );
-#    Time: 6890257 ps  Iteration: 2  Process: /mainLogic_tb/dut/SLICE_5/#Setuphold# File: C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/impl1/Zen68060Firmware_impl1_vo.vo Line: 262
-# ** Error: $setup( DI0:8370178 ps, posedge CLK:8370257 ps, 133 ps );
-#    Time: 8370257 ps  Iteration: 2  Process: /mainLogic_tb/dut/SLICE_5/#Setuphold# File: C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/impl1/Zen68060Firmware_impl1_vo.vo Line: 262
-# ** Error: $setup( DI0:8390178 ps, posedge CLK:8390257 ps, 133 ps );
-#    Time: 8390257 ps  Iteration: 2  Process: /mainLogic_tb/dut/SLICE_5/#Setuphold# File: C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/impl1/Zen68060Firmware_impl1_vo.vo Line: 262
-# ** Error: $setup( DI0:8430178 ps, posedge CLK:8430257 ps, 133 ps );
-#    Time: 8430257 ps  Iteration: 2  Process: /mainLogic_tb/dut/SLICE_5/#Setuphold# File: C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/impl1/Zen68060Firmware_impl1_vo.vo Line: 262
-# ** Error: $setup( DI0:8450178 ps, posedge CLK:8450257 ps, 133 ps );
-#    Time: 8450257 ps  Iteration: 2  Process: /mainLogic_tb/dut/SLICE_5/#Setuphold# File: C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/impl1/Zen68060Firmware_impl1_vo.vo Line: 262
-# ** Error: $setup( DI0:8530178 ps, posedge CLK:8530257 ps, 133 ps );
-#    Time: 8530257 ps  Iteration: 2  Process: /mainLogic_tb/dut/SLICE_5/#Setuphold# File: C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/impl1/Zen68060Firmware_impl1_vo.vo Line: 262
-# ** Error: $setup( DI0:8550178 ps, posedge CLK:8550257 ps, 133 ps );
-#    Time: 8550257 ps  Iteration: 2  Process: /mainLogic_tb/dut/SLICE_5/#Setuphold# File: C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/impl1/Zen68060Firmware_impl1_vo.vo Line: 262
-# ** Error: $setup( DI0:10030178 ps, posedge CLK:10030257 ps, 133 ps );
-#    Time: 10030257 ps  Iteration: 2  Process: /mainLogic_tb/dut/SLICE_5/#Setuphold# File: C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/impl1/Zen68060Firmware_impl1_vo.vo Line: 262
-# ** Error: $setup( DI0:10050178 ps, posedge CLK:10050257 ps, 133 ps );
-#    Time: 10050257 ps  Iteration: 2  Process: /mainLogic_tb/dut/SLICE_5/#Setuphold# File: C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/impl1/Zen68060Firmware_impl1_vo.vo Line: 262
-# ** Error: $setup( DI0:10090178 ps, posedge CLK:10090257 ps, 133 ps );
-#    Time: 10090257 ps  Iteration: 2  Process: /mainLogic_tb/dut/SLICE_5/#Setuphold# File: C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/impl1/Zen68060Firmware_impl1_vo.vo Line: 262
-# ** Error: $setup( DI0:10110178 ps, posedge CLK:10110257 ps, 133 ps );
-#    Time: 10110257 ps  Iteration: 2  Process: /mainLogic_tb/dut/SLICE_5/#Setuphold# File: C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/impl1/Zen68060Firmware_impl1_vo.vo Line: 262
-# ** Error: $setup( DI0:10190178 ps, posedge CLK:10190257 ps, 133 ps );
-#    Time: 10190257 ps  Iteration: 2  Process: /mainLogic_tb/dut/SLICE_5/#Setuphold# File: C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/impl1/Zen68060Firmware_impl1_vo.vo Line: 262
-# ** Error: $setup( DI0:10210178 ps, posedge CLK:10210257 ps, 133 ps );
-#    Time: 10210257 ps  Iteration: 2  Process: /mainLogic_tb/dut/SLICE_5/#Setuphold# File: C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/impl1/Zen68060Firmware_impl1_vo.vo Line: 262
-# ** Error: $setup( DI0:11690178 ps, posedge CLK:11690257 ps, 133 ps );
-#    Time: 11690257 ps  Iteration: 2  Process: /mainLogic_tb/dut/SLICE_5/#Setuphold# File: C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/impl1/Zen68060Firmware_impl1_vo.vo Line: 262
-# ** Error: $setup( DI0:11710178 ps, posedge CLK:11710257 ps, 133 ps );
-#    Time: 11710257 ps  Iteration: 2  Process: /mainLogic_tb/dut/SLICE_5/#Setuphold# File: C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/impl1/Zen68060Firmware_impl1_vo.vo Line: 262
-# ** Error: $setup( DI0:11750178 ps, posedge CLK:11750257 ps, 133 ps );
-#    Time: 11750257 ps  Iteration: 2  Process: /mainLogic_tb/dut/SLICE_5/#Setuphold# File: C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/impl1/Zen68060Firmware_impl1_vo.vo Line: 262
-# ** Error: $setup( DI0:11770178 ps, posedge CLK:11770257 ps, 133 ps );
-#    Time: 11770257 ps  Iteration: 2  Process: /mainLogic_tb/dut/SLICE_5/#Setuphold# File: C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/impl1/Zen68060Firmware_impl1_vo.vo Line: 262
-# ** Error: $setup( DI0:11850178 ps, posedge CLK:11850257 ps, 133 ps );
-#    Time: 11850257 ps  Iteration: 2  Process: /mainLogic_tb/dut/SLICE_5/#Setuphold# File: C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/impl1/Zen68060Firmware_impl1_vo.vo Line: 262
-# ** Error: $setup( DI0:11870178 ps, posedge CLK:11870257 ps, 133 ps );
-#    Time: 11870257 ps  Iteration: 2  Process: /mainLogic_tb/dut/SLICE_5/#Setuphold# File: C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/impl1/Zen68060Firmware_impl1_vo.vo Line: 262
-# ** Error: $setup( DI0:13350178 ps, posedge CLK:13350257 ps, 133 ps );
-#    Time: 13350257 ps  Iteration: 2  Process: /mainLogic_tb/dut/SLICE_5/#Setuphold# File: C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/impl1/Zen68060Firmware_impl1_vo.vo Line: 262
-# ** Error: $setup( DI0:13370178 ps, posedge CLK:13370257 ps, 133 ps );
-#    Time: 13370257 ps  Iteration: 2  Process: /mainLogic_tb/dut/SLICE_5/#Setuphold# File: C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/impl1/Zen68060Firmware_impl1_vo.vo Line: 262
-# ** Error: $setup( DI0:13410178 ps, posedge CLK:13410257 ps, 133 ps );
-#    Time: 13410257 ps  Iteration: 2  Process: /mainLogic_tb/dut/SLICE_5/#Setuphold# File: C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/impl1/Zen68060Firmware_impl1_vo.vo Line: 262
-# ** Error: $setup( DI0:13430178 ps, posedge CLK:13430257 ps, 133 ps );
-#    Time: 13430257 ps  Iteration: 2  Process: /mainLogic_tb/dut/SLICE_5/#Setuphold# File: C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/impl1/Zen68060Firmware_impl1_vo.vo Line: 262
-# ** Error: $setup( DI0:13510178 ps, posedge CLK:13510257 ps, 133 ps );
-#    Time: 13510257 ps  Iteration: 2  Process: /mainLogic_tb/dut/SLICE_5/#Setuphold# File: C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/impl1/Zen68060Firmware_impl1_vo.vo Line: 262
-# ** Error: $setup( DI0:13530178 ps, posedge CLK:13530257 ps, 133 ps );
-#    Time: 13530257 ps  Iteration: 2  Process: /mainLogic_tb/dut/SLICE_5/#Setuphold# File: C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/impl1/Zen68060Firmware_impl1_vo.vo Line: 262
-# ** Error: $setup( DI0:15010178 ps, posedge CLK:15010257 ps, 133 ps );
-#    Time: 15010257 ps  Iteration: 2  Process: /mainLogic_tb/dut/SLICE_5/#Setuphold# File: C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/impl1/Zen68060Firmware_impl1_vo.vo Line: 262
-# ** Error: $setup( DI0:15030178 ps, posedge CLK:15030257 ps, 133 ps );
-#    Time: 15030257 ps  Iteration: 2  Process: /mainLogic_tb/dut/SLICE_5/#Setuphold# File: C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/impl1/Zen68060Firmware_impl1_vo.vo Line: 262
-# ** Error: $setup( DI0:15070178 ps, posedge CLK:15070257 ps, 133 ps );
-#    Time: 15070257 ps  Iteration: 2  Process: /mainLogic_tb/dut/SLICE_5/#Setuphold# File: C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/impl1/Zen68060Firmware_impl1_vo.vo Line: 262
-# ** Error: $setup( DI0:15090178 ps, posedge CLK:15090257 ps, 133 ps );
-#    Time: 15090257 ps  Iteration: 2  Process: /mainLogic_tb/dut/SLICE_5/#Setuphold# File: C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/impl1/Zen68060Firmware_impl1_vo.vo Line: 262
-# ** Error: $setup( DI0:15170178 ps, posedge CLK:15170257 ps, 133 ps );
-#    Time: 15170257 ps  Iteration: 2  Process: /mainLogic_tb/dut/SLICE_5/#Setuphold# File: C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/impl1/Zen68060Firmware_impl1_vo.vo Line: 262
-# ** Error: $setup( DI0:15190178 ps, posedge CLK:15190257 ps, 133 ps );
-#    Time: 15190257 ps  Iteration: 2  Process: /mainLogic_tb/dut/SLICE_5/#Setuphold# File: C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/impl1/Zen68060Firmware_impl1_vo.vo Line: 262
-# ** Error: $setup( DI0:16670178 ps, posedge CLK:16670257 ps, 133 ps );
-#    Time: 16670257 ps  Iteration: 2  Process: /mainLogic_tb/dut/SLICE_5/#Setuphold# File: C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/impl1/Zen68060Firmware_impl1_vo.vo Line: 262
-# ** Error: $setup( DI0:16690178 ps, posedge CLK:16690257 ps, 133 ps );
-#    Time: 16690257 ps  Iteration: 2  Process: /mainLogic_tb/dut/SLICE_5/#Setuphold# File: C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/impl1/Zen68060Firmware_impl1_vo.vo Line: 262
-# ** Error: $setup( DI0:16730178 ps, posedge CLK:16730257 ps, 133 ps );
-#    Time: 16730257 ps  Iteration: 2  Process: /mainLogic_tb/dut/SLICE_5/#Setuphold# File: C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/impl1/Zen68060Firmware_impl1_vo.vo Line: 262
-# ** Error: $setup( DI0:16750178 ps, posedge CLK:16750257 ps, 133 ps );
-#    Time: 16750257 ps  Iteration: 2  Process: /mainLogic_tb/dut/SLICE_5/#Setuphold# File: C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/impl1/Zen68060Firmware_impl1_vo.vo Line: 262
-# ** Error: $setup( DI0:16830178 ps, posedge CLK:16830257 ps, 133 ps );
-#    Time: 16830257 ps  Iteration: 2  Process: /mainLogic_tb/dut/SLICE_5/#Setuphold# File: C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/impl1/Zen68060Firmware_impl1_vo.vo Line: 262
-# ** Error: $setup( DI0:16850178 ps, posedge CLK:16850257 ps, 133 ps );
-#    Time: 16850257 ps  Iteration: 2  Process: /mainLogic_tb/dut/SLICE_5/#Setuphold# File: C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/impl1/Zen68060Firmware_impl1_vo.vo Line: 262
-# ** Error: $setup( DI0:18330178 ps, posedge CLK:18330257 ps, 133 ps );
-#    Time: 18330257 ps  Iteration: 2  Process: /mainLogic_tb/dut/SLICE_5/#Setuphold# File: C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/impl1/Zen68060Firmware_impl1_vo.vo Line: 262
-# ** Error: $setup( DI0:18350178 ps, posedge CLK:18350257 ps, 133 ps );
-#    Time: 18350257 ps  Iteration: 2  Process: /mainLogic_tb/dut/SLICE_5/#Setuphold# File: C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/impl1/Zen68060Firmware_impl1_vo.vo Line: 262
-# ** Error: $setup( DI0:18390178 ps, posedge CLK:18390257 ps, 133 ps );
-#    Time: 18390257 ps  Iteration: 2  Process: /mainLogic_tb/dut/SLICE_5/#Setuphold# File: C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/impl1/Zen68060Firmware_impl1_vo.vo Line: 262
-# ** Error: $setup( DI0:18410178 ps, posedge CLK:18410257 ps, 133 ps );
-#    Time: 18410257 ps  Iteration: 2  Process: /mainLogic_tb/dut/SLICE_5/#Setuphold# File: C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/impl1/Zen68060Firmware_impl1_vo.vo Line: 262
-# ** Error: $setup( DI0:18490178 ps, posedge CLK:18490257 ps, 133 ps );
-#    Time: 18490257 ps  Iteration: 2  Process: /mainLogic_tb/dut/SLICE_5/#Setuphold# File: C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/impl1/Zen68060Firmware_impl1_vo.vo Line: 262
-# ** Error: $setup( DI0:18510178 ps, posedge CLK:18510257 ps, 133 ps );
-#    Time: 18510257 ps  Iteration: 2  Process: /mainLogic_tb/dut/SLICE_5/#Setuphold# File: C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/impl1/Zen68060Firmware_impl1_vo.vo Line: 262
-# ** Error: $setup( DI0:19990178 ps, posedge CLK:19990257 ps, 133 ps );
-#    Time: 19990257 ps  Iteration: 2  Process: /mainLogic_tb/dut/SLICE_5/#Setuphold# File: C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/impl1/Zen68060Firmware_impl1_vo.vo Line: 262
-# ** Error: $setup( DI0:20010178 ps, posedge CLK:20010257 ps, 133 ps );
-#    Time: 20010257 ps  Iteration: 2  Process: /mainLogic_tb/dut/SLICE_5/#Setuphold# File: C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/impl1/Zen68060Firmware_impl1_vo.vo Line: 262
-# ** Error: $setup( DI0:20050178 ps, posedge CLK:20050257 ps, 133 ps );
-#    Time: 20050257 ps  Iteration: 2  Process: /mainLogic_tb/dut/SLICE_5/#Setuphold# File: C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/impl1/Zen68060Firmware_impl1_vo.vo Line: 262
-# ** Error: $setup( DI0:20070178 ps, posedge CLK:20070257 ps, 133 ps );
-#    Time: 20070257 ps  Iteration: 2  Process: /mainLogic_tb/dut/SLICE_5/#Setuphold# File: C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/impl1/Zen68060Firmware_impl1_vo.vo Line: 262
-# ** Error: $setup( DI0:20150178 ps, posedge CLK:20150257 ps, 133 ps );
-#    Time: 20150257 ps  Iteration: 2  Process: /mainLogic_tb/dut/SLICE_5/#Setuphold# File: C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/impl1/Zen68060Firmware_impl1_vo.vo Line: 262
-# ** Error: $setup( DI0:20170178 ps, posedge CLK:20170257 ps, 133 ps );
-#    Time: 20170257 ps  Iteration: 2  Process: /mainLogic_tb/dut/SLICE_5/#Setuphold# File: C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/impl1/Zen68060Firmware_impl1_vo.vo Line: 262
-# ** Error: $setup( DI0:21650178 ps, posedge CLK:21650257 ps, 133 ps );
-#    Time: 21650257 ps  Iteration: 2  Process: /mainLogic_tb/dut/SLICE_5/#Setuphold# File: C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/impl1/Zen68060Firmware_impl1_vo.vo Line: 262
-# ** Error: $setup( DI0:21670178 ps, posedge CLK:21670257 ps, 133 ps );
-#    Time: 21670257 ps  Iteration: 2  Process: /mainLogic_tb/dut/SLICE_5/#Setuphold# File: C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/impl1/Zen68060Firmware_impl1_vo.vo Line: 262
-# ** Error: $setup( DI0:21710178 ps, posedge CLK:21710257 ps, 133 ps );
-#    Time: 21710257 ps  Iteration: 2  Process: /mainLogic_tb/dut/SLICE_5/#Setuphold# File: C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/impl1/Zen68060Firmware_impl1_vo.vo Line: 262
-# ** Error: $setup( DI0:21730178 ps, posedge CLK:21730257 ps, 133 ps );
-#    Time: 21730257 ps  Iteration: 2  Process: /mainLogic_tb/dut/SLICE_5/#Setuphold# File: C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/impl1/Zen68060Firmware_impl1_vo.vo Line: 262
-# ** Error: $setup( DI0:21810178 ps, posedge CLK:21810257 ps, 133 ps );
-#    Time: 21810257 ps  Iteration: 2  Process: /mainLogic_tb/dut/SLICE_5/#Setuphold# File: C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/impl1/Zen68060Firmware_impl1_vo.vo Line: 262
-# ** Error: $setup( DI0:21830178 ps, posedge CLK:21830257 ps, 133 ps );
-#    Time: 21830257 ps  Iteration: 2  Process: /mainLogic_tb/dut/SLICE_5/#Setuphold# File: C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/impl1/Zen68060Firmware_impl1_vo.vo Line: 262
-# ** Error: $setup( DI0:23310178 ps, posedge CLK:23310257 ps, 133 ps );
-#    Time: 23310257 ps  Iteration: 2  Process: /mainLogic_tb/dut/SLICE_5/#Setuphold# File: C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/impl1/Zen68060Firmware_impl1_vo.vo Line: 262
-# ** Error: $setup( DI0:23330178 ps, posedge CLK:23330257 ps, 133 ps );
-#    Time: 23330257 ps  Iteration: 2  Process: /mainLogic_tb/dut/SLICE_5/#Setuphold# File: C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/impl1/Zen68060Firmware_impl1_vo.vo Line: 262
-# ** Error: $setup( DI0:23370178 ps, posedge CLK:23370257 ps, 133 ps );
-#    Time: 23370257 ps  Iteration: 2  Process: /mainLogic_tb/dut/SLICE_5/#Setuphold# File: C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/impl1/Zen68060Firmware_impl1_vo.vo Line: 262
-# ** Error: $setup( DI0:23390178 ps, posedge CLK:23390257 ps, 133 ps );
-#    Time: 23390257 ps  Iteration: 2  Process: /mainLogic_tb/dut/SLICE_5/#Setuphold# File: C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/impl1/Zen68060Firmware_impl1_vo.vo Line: 262
-# ** Error: $setup( DI0:23470178 ps, posedge CLK:23470257 ps, 133 ps );
-#    Time: 23470257 ps  Iteration: 2  Process: /mainLogic_tb/dut/SLICE_5/#Setuphold# File: C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/impl1/Zen68060Firmware_impl1_vo.vo Line: 262
-# ** Error: $setup( DI0:23490178 ps, posedge CLK:23490257 ps, 133 ps );
-#    Time: 23490257 ps  Iteration: 2  Process: /mainLogic_tb/dut/SLICE_5/#Setuphold# File: C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/impl1/Zen68060Firmware_impl1_vo.vo Line: 262
-# ** Error: $setup( DI0:24970178 ps, posedge CLK:24970257 ps, 133 ps );
-#    Time: 24970257 ps  Iteration: 2  Process: /mainLogic_tb/dut/SLICE_5/#Setuphold# File: C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/impl1/Zen68060Firmware_impl1_vo.vo Line: 262
-# ** Error: $setup( DI0:24990178 ps, posedge CLK:24990257 ps, 133 ps );
-#    Time: 24990257 ps  Iteration: 2  Process: /mainLogic_tb/dut/SLICE_5/#Setuphold# File: C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/impl1/Zen68060Firmware_impl1_vo.vo Line: 262
-# ** Error: $setup( DI0:25030178 ps, posedge CLK:25030257 ps, 133 ps );
-#    Time: 25030257 ps  Iteration: 2  Process: /mainLogic_tb/dut/SLICE_5/#Setuphold# File: C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/impl1/Zen68060Firmware_impl1_vo.vo Line: 262
-# ** Error: $setup( DI0:25050178 ps, posedge CLK:25050257 ps, 133 ps );
-#    Time: 25050257 ps  Iteration: 2  Process: /mainLogic_tb/dut/SLICE_5/#Setuphold# File: C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/impl1/Zen68060Firmware_impl1_vo.vo Line: 262
-# ** Error: $setup( DI0:25130178 ps, posedge CLK:25130257 ps, 133 ps );
-#    Time: 25130257 ps  Iteration: 2  Process: /mainLogic_tb/dut/SLICE_5/#Setuphold# File: C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/impl1/Zen68060Firmware_impl1_vo.vo Line: 262
-# ** Error: $setup( DI0:25150178 ps, posedge CLK:25150257 ps, 133 ps );
-#    Time: 25150257 ps  Iteration: 2  Process: /mainLogic_tb/dut/SLICE_5/#Setuphold# File: C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/impl1/Zen68060Firmware_impl1_vo.vo Line: 262
-# ** Error: $setup( DI0:26630178 ps, posedge CLK:26630257 ps, 133 ps );
-#    Time: 26630257 ps  Iteration: 2  Process: /mainLogic_tb/dut/SLICE_5/#Setuphold# File: C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/impl1/Zen68060Firmware_impl1_vo.vo Line: 262
-# ** Error: $setup( DI0:26650178 ps, posedge CLK:26650257 ps, 133 ps );
-#    Time: 26650257 ps  Iteration: 2  Process: /mainLogic_tb/dut/SLICE_5/#Setuphold# File: C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/impl1/Zen68060Firmware_impl1_vo.vo Line: 262
-# ** Error: $setup( DI0:26690178 ps, posedge CLK:26690257 ps, 133 ps );
-#    Time: 26690257 ps  Iteration: 2  Process: /mainLogic_tb/dut/SLICE_5/#Setuphold# File: C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/impl1/Zen68060Firmware_impl1_vo.vo Line: 262
-# ** Error: $setup( DI0:26710178 ps, posedge CLK:26710257 ps, 133 ps );
-#    Time: 26710257 ps  Iteration: 2  Process: /mainLogic_tb/dut/SLICE_5/#Setuphold# File: C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/impl1/Zen68060Firmware_impl1_vo.vo Line: 262
-# ** Error: $setup( DI0:26790178 ps, posedge CLK:26790257 ps, 133 ps );
-#    Time: 26790257 ps  Iteration: 2  Process: /mainLogic_tb/dut/SLICE_5/#Setuphold# File: C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/impl1/Zen68060Firmware_impl1_vo.vo Line: 262
-# ** Error: $setup( DI0:26810178 ps, posedge CLK:26810257 ps, 133 ps );
-#    Time: 26810257 ps  Iteration: 2  Process: /mainLogic_tb/dut/SLICE_5/#Setuphold# File: C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/impl1/Zen68060Firmware_impl1_vo.vo Line: 262
-# ** Error: $setup( DI0:28290178 ps, posedge CLK:28290257 ps, 133 ps );
-#    Time: 28290257 ps  Iteration: 2  Process: /mainLogic_tb/dut/SLICE_5/#Setuphold# File: C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/impl1/Zen68060Firmware_impl1_vo.vo Line: 262
-# ** Error: $setup( DI0:28310178 ps, posedge CLK:28310257 ps, 133 ps );
-#    Time: 28310257 ps  Iteration: 2  Process: /mainLogic_tb/dut/SLICE_5/#Setuphold# File: C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/impl1/Zen68060Firmware_impl1_vo.vo Line: 262
-# ** Error: $setup( DI0:28350178 ps, posedge CLK:28350257 ps, 133 ps );
-#    Time: 28350257 ps  Iteration: 2  Process: /mainLogic_tb/dut/SLICE_5/#Setuphold# File: C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/impl1/Zen68060Firmware_impl1_vo.vo Line: 262
-# ** Error: $setup( DI0:28370178 ps, posedge CLK:28370257 ps, 133 ps );
-#    Time: 28370257 ps  Iteration: 2  Process: /mainLogic_tb/dut/SLICE_5/#Setuphold# File: C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/impl1/Zen68060Firmware_impl1_vo.vo Line: 262
-# ** Error: $setup( DI0:28450178 ps, posedge CLK:28450257 ps, 133 ps );
-#    Time: 28450257 ps  Iteration: 2  Process: /mainLogic_tb/dut/SLICE_5/#Setuphold# File: C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/impl1/Zen68060Firmware_impl1_vo.vo Line: 262
-# ** Error: $setup( DI0:28470178 ps, posedge CLK:28470257 ps, 133 ps );
-#    Time: 28470257 ps  Iteration: 2  Process: /mainLogic_tb/dut/SLICE_5/#Setuphold# File: C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/impl1/Zen68060Firmware_impl1_vo.vo Line: 262
-# ** Error: $setup( DI0:29950178 ps, posedge CLK:29950257 ps, 133 ps );
-#    Time: 29950257 ps  Iteration: 2  Process: /mainLogic_tb/dut/SLICE_5/#Setuphold# File: C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/impl1/Zen68060Firmware_impl1_vo.vo Line: 262
-# ** Error: $setup( DI0:29970178 ps, posedge CLK:29970257 ps, 133 ps );
-#    Time: 29970257 ps  Iteration: 2  Process: /mainLogic_tb/dut/SLICE_5/#Setuphold# File: C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/impl1/Zen68060Firmware_impl1_vo.vo Line: 262
-# ** Error: $setup( DI0:30010178 ps, posedge CLK:30010257 ps, 133 ps );
-#    Time: 30010257 ps  Iteration: 2  Process: /mainLogic_tb/dut/SLICE_5/#Setuphold# File: C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/impl1/Zen68060Firmware_impl1_vo.vo Line: 262
-# ** Error: $setup( DI0:30030178 ps, posedge CLK:30030257 ps, 133 ps );
-#    Time: 30030257 ps  Iteration: 2  Process: /mainLogic_tb/dut/SLICE_5/#Setuphold# File: C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/impl1/Zen68060Firmware_impl1_vo.vo Line: 262
-# ** Error: $setup( DI0:30110178 ps, posedge CLK:30110257 ps, 133 ps );
-#    Time: 30110257 ps  Iteration: 2  Process: /mainLogic_tb/dut/SLICE_5/#Setuphold# File: C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/impl1/Zen68060Firmware_impl1_vo.vo Line: 262
-# ** Error: $setup( DI0:30130178 ps, posedge CLK:30130257 ps, 133 ps );
-#    Time: 30130257 ps  Iteration: 2  Process: /mainLogic_tb/dut/SLICE_5/#Setuphold# File: C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/impl1/Zen68060Firmware_impl1_vo.vo Line: 262
-# ** Error: $setup( DI0:31610178 ps, posedge CLK:31610257 ps, 133 ps );
-#    Time: 31610257 ps  Iteration: 2  Process: /mainLogic_tb/dut/SLICE_5/#Setuphold# File: C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/impl1/Zen68060Firmware_impl1_vo.vo Line: 262
-# ** Error: $setup( DI0:31630178 ps, posedge CLK:31630257 ps, 133 ps );
-#    Time: 31630257 ps  Iteration: 2  Process: /mainLogic_tb/dut/SLICE_5/#Setuphold# File: C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/impl1/Zen68060Firmware_impl1_vo.vo Line: 262
-# ** Error: $setup( DI0:31670178 ps, posedge CLK:31670257 ps, 133 ps );
-#    Time: 31670257 ps  Iteration: 2  Process: /mainLogic_tb/dut/SLICE_5/#Setuphold# File: C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/impl1/Zen68060Firmware_impl1_vo.vo Line: 262
-# ** Error: $setup( DI0:31690178 ps, posedge CLK:31690257 ps, 133 ps );
-#    Time: 31690257 ps  Iteration: 2  Process: /mainLogic_tb/dut/SLICE_5/#Setuphold# File: C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/impl1/Zen68060Firmware_impl1_vo.vo Line: 262
-# ** Error: $setup( DI0:31770178 ps, posedge CLK:31770257 ps, 133 ps );
-#    Time: 31770257 ps  Iteration: 2  Process: /mainLogic_tb/dut/SLICE_5/#Setuphold# File: C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/impl1/Zen68060Firmware_impl1_vo.vo Line: 262
-# ** Error: $setup( DI0:31790178 ps, posedge CLK:31790257 ps, 133 ps );
-#    Time: 31790257 ps  Iteration: 2  Process: /mainLogic_tb/dut/SLICE_5/#Setuphold# File: C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/impl1/Zen68060Firmware_impl1_vo.vo Line: 262
-# ** Error: $setup( DI0:33270178 ps, posedge CLK:33270257 ps, 133 ps );
-#    Time: 33270257 ps  Iteration: 2  Process: /mainLogic_tb/dut/SLICE_5/#Setuphold# File: C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/impl1/Zen68060Firmware_impl1_vo.vo Line: 262
-# ** Error: $setup( DI0:33290178 ps, posedge CLK:33290257 ps, 133 ps );
-#    Time: 33290257 ps  Iteration: 2  Process: /mainLogic_tb/dut/SLICE_5/#Setuphold# File: C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/impl1/Zen68060Firmware_impl1_vo.vo Line: 262
-# ** Error: $setup( DI0:33330178 ps, posedge CLK:33330257 ps, 133 ps );
-#    Time: 33330257 ps  Iteration: 2  Process: /mainLogic_tb/dut/SLICE_5/#Setuphold# File: C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/impl1/Zen68060Firmware_impl1_vo.vo Line: 262
-# ** Error: $setup( DI0:33350178 ps, posedge CLK:33350257 ps, 133 ps );
-#    Time: 33350257 ps  Iteration: 2  Process: /mainLogic_tb/dut/SLICE_5/#Setuphold# File: C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/impl1/Zen68060Firmware_impl1_vo.vo Line: 262
-# ** Error: $setup( DI0:33430178 ps, posedge CLK:33430257 ps, 133 ps );
-#    Time: 33430257 ps  Iteration: 2  Process: /mainLogic_tb/dut/SLICE_5/#Setuphold# File: C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/impl1/Zen68060Firmware_impl1_vo.vo Line: 262
-# ** Error: $setup( DI0:33450178 ps, posedge CLK:33450257 ps, 133 ps );
-#    Time: 33450257 ps  Iteration: 2  Process: /mainLogic_tb/dut/SLICE_5/#Setuphold# File: C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/impl1/Zen68060Firmware_impl1_vo.vo Line: 262
-# ** Error: $setup( DI0:34930178 ps, posedge CLK:34930257 ps, 133 ps );
-#    Time: 34930257 ps  Iteration: 2  Process: /mainLogic_tb/dut/SLICE_5/#Setuphold# File: C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/impl1/Zen68060Firmware_impl1_vo.vo Line: 262
-# ** Error: $setup( DI0:34950178 ps, posedge CLK:34950257 ps, 133 ps );
-#    Time: 34950257 ps  Iteration: 2  Process: /mainLogic_tb/dut/SLICE_5/#Setuphold# File: C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/impl1/Zen68060Firmware_impl1_vo.vo Line: 262
-# ** Error: $setup( DI0:34990178 ps, posedge CLK:34990257 ps, 133 ps );
-#    Time: 34990257 ps  Iteration: 2  Process: /mainLogic_tb/dut/SLICE_5/#Setuphold# File: C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/impl1/Zen68060Firmware_impl1_vo.vo Line: 262
-# ** Error: $setup( DI0:35010178 ps, posedge CLK:35010257 ps, 133 ps );
-#    Time: 35010257 ps  Iteration: 2  Process: /mainLogic_tb/dut/SLICE_5/#Setuphold# File: C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/impl1/Zen68060Firmware_impl1_vo.vo Line: 262
-# ** Error: $setup( DI0:35090178 ps, posedge CLK:35090257 ps, 133 ps );
-#    Time: 35090257 ps  Iteration: 2  Process: /mainLogic_tb/dut/SLICE_5/#Setuphold# File: C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/impl1/Zen68060Firmware_impl1_vo.vo Line: 262
-# ** Error: $setup( DI0:35110178 ps, posedge CLK:35110257 ps, 133 ps );
-#    Time: 35110257 ps  Iteration: 2  Process: /mainLogic_tb/dut/SLICE_5/#Setuphold# File: C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/impl1/Zen68060Firmware_impl1_vo.vo Line: 262
-# ** Error: $setup( DI0:36590178 ps, posedge CLK:36590257 ps, 133 ps );
-#    Time: 36590257 ps  Iteration: 2  Process: /mainLogic_tb/dut/SLICE_5/#Setuphold# File: C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/impl1/Zen68060Firmware_impl1_vo.vo Line: 262
-# ** Error: $setup( DI0:36610178 ps, posedge CLK:36610257 ps, 133 ps );
-#    Time: 36610257 ps  Iteration: 2  Process: /mainLogic_tb/dut/SLICE_5/#Setuphold# File: C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/impl1/Zen68060Firmware_impl1_vo.vo Line: 262
-# ** Error: $setup( DI0:36650178 ps, posedge CLK:36650257 ps, 133 ps );
-#    Time: 36650257 ps  Iteration: 2  Process: /mainLogic_tb/dut/SLICE_5/#Setuphold# File: C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/impl1/Zen68060Firmware_impl1_vo.vo Line: 262
-# ** Error: $setup( DI0:36670178 ps, posedge CLK:36670257 ps, 133 ps );
-#    Time: 36670257 ps  Iteration: 2  Process: /mainLogic_tb/dut/SLICE_5/#Setuphold# File: C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/impl1/Zen68060Firmware_impl1_vo.vo Line: 262
-# ** Error: $setup( DI0:36750178 ps, posedge CLK:36750257 ps, 133 ps );
-#    Time: 36750257 ps  Iteration: 2  Process: /mainLogic_tb/dut/SLICE_5/#Setuphold# File: C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/impl1/Zen68060Firmware_impl1_vo.vo Line: 262
-# ** Error: $setup( DI0:36770178 ps, posedge CLK:36770257 ps, 133 ps );
-#    Time: 36770257 ps  Iteration: 2  Process: /mainLogic_tb/dut/SLICE_5/#Setuphold# File: C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/impl1/Zen68060Firmware_impl1_vo.vo Line: 262
-# ** Error: $setup( DI0:38250178 ps, posedge CLK:38250257 ps, 133 ps );
-#    Time: 38250257 ps  Iteration: 2  Process: /mainLogic_tb/dut/SLICE_5/#Setuphold# File: C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/impl1/Zen68060Firmware_impl1_vo.vo Line: 262
-# ** Error: $setup( DI0:38270178 ps, posedge CLK:38270257 ps, 133 ps );
-#    Time: 38270257 ps  Iteration: 2  Process: /mainLogic_tb/dut/SLICE_5/#Setuphold# File: C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/impl1/Zen68060Firmware_impl1_vo.vo Line: 262
-# ** Error: $setup( DI0:38310178 ps, posedge CLK:38310257 ps, 133 ps );
-#    Time: 38310257 ps  Iteration: 2  Process: /mainLogic_tb/dut/SLICE_5/#Setuphold# File: C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/impl1/Zen68060Firmware_impl1_vo.vo Line: 262
-# ** Error: $setup( DI0:38330178 ps, posedge CLK:38330257 ps, 133 ps );
-#    Time: 38330257 ps  Iteration: 2  Process: /mainLogic_tb/dut/SLICE_5/#Setuphold# File: C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/impl1/Zen68060Firmware_impl1_vo.vo Line: 262
-# ** Error: $setup( DI0:38410178 ps, posedge CLK:38410257 ps, 133 ps );
-#    Time: 38410257 ps  Iteration: 2  Process: /mainLogic_tb/dut/SLICE_5/#Setuphold# File: C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/impl1/Zen68060Firmware_impl1_vo.vo Line: 262
-# ** Error: $setup( DI0:38430178 ps, posedge CLK:38430257 ps, 133 ps );
-#    Time: 38430257 ps  Iteration: 2  Process: /mainLogic_tb/dut/SLICE_5/#Setuphold# File: C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/impl1/Zen68060Firmware_impl1_vo.vo Line: 262
-# ** Error: $setup( DI0:39910178 ps, posedge CLK:39910257 ps, 133 ps );
-#    Time: 39910257 ps  Iteration: 2  Process: /mainLogic_tb/dut/SLICE_5/#Setuphold# File: C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/impl1/Zen68060Firmware_impl1_vo.vo Line: 262
-# ** Error: $setup( DI0:39930178 ps, posedge CLK:39930257 ps, 133 ps );
-#    Time: 39930257 ps  Iteration: 2  Process: /mainLogic_tb/dut/SLICE_5/#Setuphold# File: C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/impl1/Zen68060Firmware_impl1_vo.vo Line: 262
-# ** Error: $setup( DI0:39970178 ps, posedge CLK:39970257 ps, 133 ps );
-#    Time: 39970257 ps  Iteration: 2  Process: /mainLogic_tb/dut/SLICE_5/#Setuphold# File: C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/impl1/Zen68060Firmware_impl1_vo.vo Line: 262
-# ** Error: $setup( DI0:39990178 ps, posedge CLK:39990257 ps, 133 ps );
-#    Time: 39990257 ps  Iteration: 2  Process: /mainLogic_tb/dut/SLICE_5/#Setuphold# File: C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/impl1/Zen68060Firmware_impl1_vo.vo Line: 262
-# ** Error: $setup( DI0:40070178 ps, posedge CLK:40070257 ps, 133 ps );
-#    Time: 40070257 ps  Iteration: 2  Process: /mainLogic_tb/dut/SLICE_5/#Setuphold# File: C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/impl1/Zen68060Firmware_impl1_vo.vo Line: 262
-# ** Error: $setup( DI0:40090178 ps, posedge CLK:40090257 ps, 133 ps );
-#    Time: 40090257 ps  Iteration: 2  Process: /mainLogic_tb/dut/SLICE_5/#Setuphold# File: C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/impl1/Zen68060Firmware_impl1_vo.vo Line: 262
-# ** Error: $setup( DI0:41570178 ps, posedge CLK:41570257 ps, 133 ps );
-#    Time: 41570257 ps  Iteration: 2  Process: /mainLogic_tb/dut/SLICE_5/#Setuphold# File: C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/impl1/Zen68060Firmware_impl1_vo.vo Line: 262
-# ** Error: $setup( DI0:41590178 ps, posedge CLK:41590257 ps, 133 ps );
-#    Time: 41590257 ps  Iteration: 2  Process: /mainLogic_tb/dut/SLICE_5/#Setuphold# File: C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/impl1/Zen68060Firmware_impl1_vo.vo Line: 262
-# ** Error: $setup( DI0:41630178 ps, posedge CLK:41630257 ps, 133 ps );
-#    Time: 41630257 ps  Iteration: 2  Process: /mainLogic_tb/dut/SLICE_5/#Setuphold# File: C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/impl1/Zen68060Firmware_impl1_vo.vo Line: 262
-# ** Error: $setup( DI0:41650178 ps, posedge CLK:41650257 ps, 133 ps );
-#    Time: 41650257 ps  Iteration: 2  Process: /mainLogic_tb/dut/SLICE_5/#Setuphold# File: C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/impl1/Zen68060Firmware_impl1_vo.vo Line: 262
-# ** Error: $setup( DI0:41730178 ps, posedge CLK:41730257 ps, 133 ps );
-#    Time: 41730257 ps  Iteration: 2  Process: /mainLogic_tb/dut/SLICE_5/#Setuphold# File: C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/impl1/Zen68060Firmware_impl1_vo.vo Line: 262
-# ** Error: $setup( DI0:41750178 ps, posedge CLK:41750257 ps, 133 ps );
-#    Time: 41750257 ps  Iteration: 2  Process: /mainLogic_tb/dut/SLICE_5/#Setuphold# File: C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/impl1/Zen68060Firmware_impl1_vo.vo Line: 262
-# ** Error: $setup( DI0:43230178 ps, posedge CLK:43230257 ps, 133 ps );
-#    Time: 43230257 ps  Iteration: 2  Process: /mainLogic_tb/dut/SLICE_5/#Setuphold# File: C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/impl1/Zen68060Firmware_impl1_vo.vo Line: 262
-# ** Error: $setup( DI0:43250178 ps, posedge CLK:43250257 ps, 133 ps );
-#    Time: 43250257 ps  Iteration: 2  Process: /mainLogic_tb/dut/SLICE_5/#Setuphold# File: C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/impl1/Zen68060Firmware_impl1_vo.vo Line: 262
-# ** Error: $setup( DI0:43290178 ps, posedge CLK:43290257 ps, 133 ps );
-#    Time: 43290257 ps  Iteration: 2  Process: /mainLogic_tb/dut/SLICE_5/#Setuphold# File: C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/impl1/Zen68060Firmware_impl1_vo.vo Line: 262
-# ** Error: $setup( DI0:43310178 ps, posedge CLK:43310257 ps, 133 ps );
-#    Time: 43310257 ps  Iteration: 2  Process: /mainLogic_tb/dut/SLICE_5/#Setuphold# File: C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/impl1/Zen68060Firmware_impl1_vo.vo Line: 262
-# ** Error: $setup( DI0:43390178 ps, posedge CLK:43390257 ps, 133 ps );
-#    Time: 43390257 ps  Iteration: 2  Process: /mainLogic_tb/dut/SLICE_5/#Setuphold# File: C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/impl1/Zen68060Firmware_impl1_vo.vo Line: 262
-# ** Error: $setup( DI0:43410178 ps, posedge CLK:43410257 ps, 133 ps );
-#    Time: 43410257 ps  Iteration: 2  Process: /mainLogic_tb/dut/SLICE_5/#Setuphold# File: C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/impl1/Zen68060Firmware_impl1_vo.vo Line: 262
-# ** Error: $setup( DI0:44890178 ps, posedge CLK:44890257 ps, 133 ps );
-#    Time: 44890257 ps  Iteration: 2  Process: /mainLogic_tb/dut/SLICE_5/#Setuphold# File: C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/impl1/Zen68060Firmware_impl1_vo.vo Line: 262
-# ** Error: $setup( DI0:44910178 ps, posedge CLK:44910257 ps, 133 ps );
-#    Time: 44910257 ps  Iteration: 2  Process: /mainLogic_tb/dut/SLICE_5/#Setuphold# File: C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/impl1/Zen68060Firmware_impl1_vo.vo Line: 262
-# ** Error: $setup( DI0:44950178 ps, posedge CLK:44950257 ps, 133 ps );
-#    Time: 44950257 ps  Iteration: 2  Process: /mainLogic_tb/dut/SLICE_5/#Setuphold# File: C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/impl1/Zen68060Firmware_impl1_vo.vo Line: 262
-# ** Error: $setup( DI0:44970178 ps, posedge CLK:44970257 ps, 133 ps );
-#    Time: 44970257 ps  Iteration: 2  Process: /mainLogic_tb/dut/SLICE_5/#Setuphold# File: C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/impl1/Zen68060Firmware_impl1_vo.vo Line: 262
-# ** Error: $setup( DI0:45050178 ps, posedge CLK:45050257 ps, 133 ps );
-#    Time: 45050257 ps  Iteration: 2  Process: /mainLogic_tb/dut/SLICE_5/#Setuphold# File: C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/impl1/Zen68060Firmware_impl1_vo.vo Line: 262
-# ** Error: $setup( DI0:45070178 ps, posedge CLK:45070257 ps, 133 ps );
-#    Time: 45070257 ps  Iteration: 2  Process: /mainLogic_tb/dut/SLICE_5/#Setuphold# File: C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/impl1/Zen68060Firmware_impl1_vo.vo Line: 262
-# ** Error: $setup( DI0:46550178 ps, posedge CLK:46550257 ps, 133 ps );
-#    Time: 46550257 ps  Iteration: 2  Process: /mainLogic_tb/dut/SLICE_5/#Setuphold# File: C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/impl1/Zen68060Firmware_impl1_vo.vo Line: 262
-# ** Error: $setup( DI0:46570178 ps, posedge CLK:46570257 ps, 133 ps );
-#    Time: 46570257 ps  Iteration: 2  Process: /mainLogic_tb/dut/SLICE_5/#Setuphold# File: C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/impl1/Zen68060Firmware_impl1_vo.vo Line: 262
-# ** Error: $setup( DI0:46610178 ps, posedge CLK:46610257 ps, 133 ps );
-#    Time: 46610257 ps  Iteration: 2  Process: /mainLogic_tb/dut/SLICE_5/#Setuphold# File: C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/impl1/Zen68060Firmware_impl1_vo.vo Line: 262
-# ** Error: $setup( DI0:46630178 ps, posedge CLK:46630257 ps, 133 ps );
-#    Time: 46630257 ps  Iteration: 2  Process: /mainLogic_tb/dut/SLICE_5/#Setuphold# File: C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/impl1/Zen68060Firmware_impl1_vo.vo Line: 262
-# ** Error: $setup( DI0:46710178 ps, posedge CLK:46710257 ps, 133 ps );
-#    Time: 46710257 ps  Iteration: 2  Process: /mainLogic_tb/dut/SLICE_5/#Setuphold# File: C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/impl1/Zen68060Firmware_impl1_vo.vo Line: 262
-# ** Error: $setup( DI0:46730178 ps, posedge CLK:46730257 ps, 133 ps );
-#    Time: 46730257 ps  Iteration: 2  Process: /mainLogic_tb/dut/SLICE_5/#Setuphold# File: C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/impl1/Zen68060Firmware_impl1_vo.vo Line: 262
-# ** Error: $setup( DI0:48210178 ps, posedge CLK:48210257 ps, 133 ps );
-#    Time: 48210257 ps  Iteration: 2  Process: /mainLogic_tb/dut/SLICE_5/#Setuphold# File: C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/impl1/Zen68060Firmware_impl1_vo.vo Line: 262
-# ** Error: $setup( DI0:48230178 ps, posedge CLK:48230257 ps, 133 ps );
-#    Time: 48230257 ps  Iteration: 2  Process: /mainLogic_tb/dut/SLICE_5/#Setuphold# File: C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/impl1/Zen68060Firmware_impl1_vo.vo Line: 262
-# ** Error: $setup( DI0:48270178 ps, posedge CLK:48270257 ps, 133 ps );
-#    Time: 48270257 ps  Iteration: 2  Process: /mainLogic_tb/dut/SLICE_5/#Setuphold# File: C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/impl1/Zen68060Firmware_impl1_vo.vo Line: 262
-# ** Error: $setup( DI0:48290178 ps, posedge CLK:48290257 ps, 133 ps );
-#    Time: 48290257 ps  Iteration: 2  Process: /mainLogic_tb/dut/SLICE_5/#Setuphold# File: C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/impl1/Zen68060Firmware_impl1_vo.vo Line: 262
-# ** Error: $setup( DI0:48370178 ps, posedge CLK:48370257 ps, 133 ps );
-#    Time: 48370257 ps  Iteration: 2  Process: /mainLogic_tb/dut/SLICE_5/#Setuphold# File: C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/impl1/Zen68060Firmware_impl1_vo.vo Line: 262
-# ** Error: $setup( DI0:48390178 ps, posedge CLK:48390257 ps, 133 ps );
-#    Time: 48390257 ps  Iteration: 2  Process: /mainLogic_tb/dut/SLICE_5/#Setuphold# File: C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/impl1/Zen68060Firmware_impl1_vo.vo Line: 262
-# ** Error: $setup( DI0:49870178 ps, posedge CLK:49870257 ps, 133 ps );
-#    Time: 49870257 ps  Iteration: 2  Process: /mainLogic_tb/dut/SLICE_5/#Setuphold# File: C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/impl1/Zen68060Firmware_impl1_vo.vo Line: 262
-# ** Error: $setup( DI0:49890178 ps, posedge CLK:49890257 ps, 133 ps );
-#    Time: 49890257 ps  Iteration: 2  Process: /mainLogic_tb/dut/SLICE_5/#Setuphold# File: C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/impl1/Zen68060Firmware_impl1_vo.vo Line: 262
-# ** Error: $setup( DI0:49930178 ps, posedge CLK:49930257 ps, 133 ps );
-#    Time: 49930257 ps  Iteration: 2  Process: /mainLogic_tb/dut/SLICE_5/#Setuphold# File: C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/impl1/Zen68060Firmware_impl1_vo.vo Line: 262
-# ** Error: $setup( DI0:49950178 ps, posedge CLK:49950257 ps, 133 ps );
-#    Time: 49950257 ps  Iteration: 2  Process: /mainLogic_tb/dut/SLICE_5/#Setuphold# File: C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/impl1/Zen68060Firmware_impl1_vo.vo Line: 262
-# ** Error: $setup( DI0:50030178 ps, posedge CLK:50030257 ps, 133 ps );
-#    Time: 50030257 ps  Iteration: 2  Process: /mainLogic_tb/dut/SLICE_5/#Setuphold# File: C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/impl1/Zen68060Firmware_impl1_vo.vo Line: 262
-# ** Error: $setup( DI0:50050178 ps, posedge CLK:50050257 ps, 133 ps );
-#    Time: 50050257 ps  Iteration: 2  Process: /mainLogic_tb/dut/SLICE_5/#Setuphold# File: C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/impl1/Zen68060Firmware_impl1_vo.vo Line: 262
-# ** Error: $setup( DI0:51530178 ps, posedge CLK:51530257 ps, 133 ps );
-#    Time: 51530257 ps  Iteration: 2  Process: /mainLogic_tb/dut/SLICE_5/#Setuphold# File: C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/impl1/Zen68060Firmware_impl1_vo.vo Line: 262
-# ** Error: $setup( DI0:51550178 ps, posedge CLK:51550257 ps, 133 ps );
-#    Time: 51550257 ps  Iteration: 2  Process: /mainLogic_tb/dut/SLICE_5/#Setuphold# File: C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/impl1/Zen68060Firmware_impl1_vo.vo Line: 262
-# ** Error: $setup( DI0:51590178 ps, posedge CLK:51590257 ps, 133 ps );
-#    Time: 51590257 ps  Iteration: 2  Process: /mainLogic_tb/dut/SLICE_5/#Setuphold# File: C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/impl1/Zen68060Firmware_impl1_vo.vo Line: 262
-# ** Error: $setup( DI0:51610178 ps, posedge CLK:51610257 ps, 133 ps );
-#    Time: 51610257 ps  Iteration: 2  Process: /mainLogic_tb/dut/SLICE_5/#Setuphold# File: C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/impl1/Zen68060Firmware_impl1_vo.vo Line: 262
-# ** Error: $setup( DI0:51690178 ps, posedge CLK:51690257 ps, 133 ps );
-#    Time: 51690257 ps  Iteration: 2  Process: /mainLogic_tb/dut/SLICE_5/#Setuphold# File: C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/impl1/Zen68060Firmware_impl1_vo.vo Line: 262
-# ** Error: $setup( DI0:51710178 ps, posedge CLK:51710257 ps, 133 ps );
-#    Time: 51710257 ps  Iteration: 2  Process: /mainLogic_tb/dut/SLICE_5/#Setuphold# File: C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/impl1/Zen68060Firmware_impl1_vo.vo Line: 262
-# ** Error: $setup( DI0:53190178 ps, posedge CLK:53190257 ps, 133 ps );
-#    Time: 53190257 ps  Iteration: 2  Process: /mainLogic_tb/dut/SLICE_5/#Setuphold# File: C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/impl1/Zen68060Firmware_impl1_vo.vo Line: 262
-# ** Error: $setup( DI0:53210178 ps, posedge CLK:53210257 ps, 133 ps );
-#    Time: 53210257 ps  Iteration: 2  Process: /mainLogic_tb/dut/SLICE_5/#Setuphold# File: C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/impl1/Zen68060Firmware_impl1_vo.vo Line: 262
-# ** Error: $setup( DI0:53250178 ps, posedge CLK:53250257 ps, 133 ps );
-#    Time: 53250257 ps  Iteration: 2  Process: /mainLogic_tb/dut/SLICE_5/#Setuphold# File: C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/impl1/Zen68060Firmware_impl1_vo.vo Line: 262
-# ** Error: $setup( DI0:53270178 ps, posedge CLK:53270257 ps, 133 ps );
-#    Time: 53270257 ps  Iteration: 2  Process: /mainLogic_tb/dut/SLICE_5/#Setuphold# File: C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/impl1/Zen68060Firmware_impl1_vo.vo Line: 262
-# ** Error: $setup( DI0:53350178 ps, posedge CLK:53350257 ps, 133 ps );
-#    Time: 53350257 ps  Iteration: 2  Process: /mainLogic_tb/dut/SLICE_5/#Setuphold# File: C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/impl1/Zen68060Firmware_impl1_vo.vo Line: 262
-# ** Error: $setup( DI0:53370178 ps, posedge CLK:53370257 ps, 133 ps );
-#    Time: 53370257 ps  Iteration: 2  Process: /mainLogic_tb/dut/SLICE_5/#Setuphold# File: C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/impl1/Zen68060Firmware_impl1_vo.vo Line: 262
-# ** Error: $setup( DI0:54850178 ps, posedge CLK:54850257 ps, 133 ps );
-#    Time: 54850257 ps  Iteration: 2  Process: /mainLogic_tb/dut/SLICE_5/#Setuphold# File: C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/impl1/Zen68060Firmware_impl1_vo.vo Line: 262
-# ** Error: $setup( DI0:54870178 ps, posedge CLK:54870257 ps, 133 ps );
-#    Time: 54870257 ps  Iteration: 2  Process: /mainLogic_tb/dut/SLICE_5/#Setuphold# File: C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/impl1/Zen68060Firmware_impl1_vo.vo Line: 262
-# ** Error: $setup( DI0:54910178 ps, posedge CLK:54910257 ps, 133 ps );
-#    Time: 54910257 ps  Iteration: 2  Process: /mainLogic_tb/dut/SLICE_5/#Setuphold# File: C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/impl1/Zen68060Firmware_impl1_vo.vo Line: 262
-# ** Error: $setup( DI0:54930178 ps, posedge CLK:54930257 ps, 133 ps );
-#    Time: 54930257 ps  Iteration: 2  Process: /mainLogic_tb/dut/SLICE_5/#Setuphold# File: C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/impl1/Zen68060Firmware_impl1_vo.vo Line: 262
-# ** Error: $setup( DI0:55010178 ps, posedge CLK:55010257 ps, 133 ps );
-#    Time: 55010257 ps  Iteration: 2  Process: /mainLogic_tb/dut/SLICE_5/#Setuphold# File: C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/impl1/Zen68060Firmware_impl1_vo.vo Line: 262
-# ** Error: $setup( DI0:55030178 ps, posedge CLK:55030257 ps, 133 ps );
-#    Time: 55030257 ps  Iteration: 2  Process: /mainLogic_tb/dut/SLICE_5/#Setuphold# File: C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/impl1/Zen68060Firmware_impl1_vo.vo Line: 262
-# ** Error: $setup( DI0:56510178 ps, posedge CLK:56510257 ps, 133 ps );
-#    Time: 56510257 ps  Iteration: 2  Process: /mainLogic_tb/dut/SLICE_5/#Setuphold# File: C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/impl1/Zen68060Firmware_impl1_vo.vo Line: 262
-# ** Error: $setup( DI0:56530178 ps, posedge CLK:56530257 ps, 133 ps );
-#    Time: 56530257 ps  Iteration: 2  Process: /mainLogic_tb/dut/SLICE_5/#Setuphold# File: C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/impl1/Zen68060Firmware_impl1_vo.vo Line: 262
-# ** Error: $setup( DI0:56570178 ps, posedge CLK:56570257 ps, 133 ps );
-#    Time: 56570257 ps  Iteration: 2  Process: /mainLogic_tb/dut/SLICE_5/#Setuphold# File: C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/impl1/Zen68060Firmware_impl1_vo.vo Line: 262
-# ** Error: $setup( DI0:56590178 ps, posedge CLK:56590257 ps, 133 ps );
-#    Time: 56590257 ps  Iteration: 2  Process: /mainLogic_tb/dut/SLICE_5/#Setuphold# File: C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/impl1/Zen68060Firmware_impl1_vo.vo Line: 262
-# ** Error: $setup( DI0:56670178 ps, posedge CLK:56670257 ps, 133 ps );
-#    Time: 56670257 ps  Iteration: 2  Process: /mainLogic_tb/dut/SLICE_5/#Setuphold# File: C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/impl1/Zen68060Firmware_impl1_vo.vo Line: 262
-# ** Error: $setup( DI0:56690178 ps, posedge CLK:56690257 ps, 133 ps );
-#    Time: 56690257 ps  Iteration: 2  Process: /mainLogic_tb/dut/SLICE_5/#Setuphold# File: C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/impl1/Zen68060Firmware_impl1_vo.vo Line: 262
-# ** Error: $setup( DI0:58170178 ps, posedge CLK:58170257 ps, 133 ps );
-#    Time: 58170257 ps  Iteration: 2  Process: /mainLogic_tb/dut/SLICE_5/#Setuphold# File: C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/impl1/Zen68060Firmware_impl1_vo.vo Line: 262
-# ** Error: $setup( DI0:58190178 ps, posedge CLK:58190257 ps, 133 ps );
-#    Time: 58190257 ps  Iteration: 2  Process: /mainLogic_tb/dut/SLICE_5/#Setuphold# File: C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/impl1/Zen68060Firmware_impl1_vo.vo Line: 262
-# ** Error: $setup( DI0:58230178 ps, posedge CLK:58230257 ps, 133 ps );
-#    Time: 58230257 ps  Iteration: 2  Process: /mainLogic_tb/dut/SLICE_5/#Setuphold# File: C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/impl1/Zen68060Firmware_impl1_vo.vo Line: 262
-# ** Error: $setup( DI0:58250178 ps, posedge CLK:58250257 ps, 133 ps );
-#    Time: 58250257 ps  Iteration: 2  Process: /mainLogic_tb/dut/SLICE_5/#Setuphold# File: C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/impl1/Zen68060Firmware_impl1_vo.vo Line: 262
-# ** Error: $setup( DI0:58330178 ps, posedge CLK:58330257 ps, 133 ps );
-#    Time: 58330257 ps  Iteration: 2  Process: /mainLogic_tb/dut/SLICE_5/#Setuphold# File: C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/impl1/Zen68060Firmware_impl1_vo.vo Line: 262
-# ** Error: $setup( DI0:58350178 ps, posedge CLK:58350257 ps, 133 ps );
-#    Time: 58350257 ps  Iteration: 2  Process: /mainLogic_tb/dut/SLICE_5/#Setuphold# File: C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/impl1/Zen68060Firmware_impl1_vo.vo Line: 262
-# ** Error: $setup( DI0:59830178 ps, posedge CLK:59830257 ps, 133 ps );
-#    Time: 59830257 ps  Iteration: 2  Process: /mainLogic_tb/dut/SLICE_5/#Setuphold# File: C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/impl1/Zen68060Firmware_impl1_vo.vo Line: 262
-# ** Error: $setup( DI0:59850178 ps, posedge CLK:59850257 ps, 133 ps );
-#    Time: 59850257 ps  Iteration: 2  Process: /mainLogic_tb/dut/SLICE_5/#Setuphold# File: C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/impl1/Zen68060Firmware_impl1_vo.vo Line: 262
-# ** Error: $setup( DI0:59890178 ps, posedge CLK:59890257 ps, 133 ps );
-#    Time: 59890257 ps  Iteration: 2  Process: /mainLogic_tb/dut/SLICE_5/#Setuphold# File: C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/impl1/Zen68060Firmware_impl1_vo.vo Line: 262
-# ** Error: $setup( DI0:59910178 ps, posedge CLK:59910257 ps, 133 ps );
-#    Time: 59910257 ps  Iteration: 2  Process: /mainLogic_tb/dut/SLICE_5/#Setuphold# File: C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/impl1/Zen68060Firmware_impl1_vo.vo Line: 262
-# ** Error: $setup( DI0:59990178 ps, posedge CLK:59990257 ps, 133 ps );
-#    Time: 59990257 ps  Iteration: 2  Process: /mainLogic_tb/dut/SLICE_5/#Setuphold# File: C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/impl1/Zen68060Firmware_impl1_vo.vo Line: 262
-# ** Error: $setup( DI0:60010178 ps, posedge CLK:60010257 ps, 133 ps );
-#    Time: 60010257 ps  Iteration: 2  Process: /mainLogic_tb/dut/SLICE_5/#Setuphold# File: C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/impl1/Zen68060Firmware_impl1_vo.vo Line: 262
-# ** Error: $setup( DI0:61490178 ps, posedge CLK:61490257 ps, 133 ps );
-#    Time: 61490257 ps  Iteration: 2  Process: /mainLogic_tb/dut/SLICE_5/#Setuphold# File: C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/impl1/Zen68060Firmware_impl1_vo.vo Line: 262
-# ** Error: $setup( DI0:61510178 ps, posedge CLK:61510257 ps, 133 ps );
-#    Time: 61510257 ps  Iteration: 2  Process: /mainLogic_tb/dut/SLICE_5/#Setuphold# File: C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/impl1/Zen68060Firmware_impl1_vo.vo Line: 262
-# ** Error: $setup( DI0:61550178 ps, posedge CLK:61550257 ps, 133 ps );
-#    Time: 61550257 ps  Iteration: 2  Process: /mainLogic_tb/dut/SLICE_5/#Setuphold# File: C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/impl1/Zen68060Firmware_impl1_vo.vo Line: 262
-# ** Error: $setup( DI0:61570178 ps, posedge CLK:61570257 ps, 133 ps );
-#    Time: 61570257 ps  Iteration: 2  Process: /mainLogic_tb/dut/SLICE_5/#Setuphold# File: C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/impl1/Zen68060Firmware_impl1_vo.vo Line: 262
-# ** Error: $setup( DI0:61650178 ps, posedge CLK:61650257 ps, 133 ps );
-#    Time: 61650257 ps  Iteration: 2  Process: /mainLogic_tb/dut/SLICE_5/#Setuphold# File: C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/impl1/Zen68060Firmware_impl1_vo.vo Line: 262
-# ** Error: $setup( DI0:61670178 ps, posedge CLK:61670257 ps, 133 ps );
-#    Time: 61670257 ps  Iteration: 2  Process: /mainLogic_tb/dut/SLICE_5/#Setuphold# File: C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/impl1/Zen68060Firmware_impl1_vo.vo Line: 262
-# ** Error: $setup( DI0:63150178 ps, posedge CLK:63150257 ps, 133 ps );
-#    Time: 63150257 ps  Iteration: 2  Process: /mainLogic_tb/dut/SLICE_5/#Setuphold# File: C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/impl1/Zen68060Firmware_impl1_vo.vo Line: 262
-# ** Error: $setup( DI0:63170178 ps, posedge CLK:63170257 ps, 133 ps );
-#    Time: 63170257 ps  Iteration: 2  Process: /mainLogic_tb/dut/SLICE_5/#Setuphold# File: C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/impl1/Zen68060Firmware_impl1_vo.vo Line: 262
-# ** Error: $setup( DI0:63210178 ps, posedge CLK:63210257 ps, 133 ps );
-#    Time: 63210257 ps  Iteration: 2  Process: /mainLogic_tb/dut/SLICE_5/#Setuphold# File: C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/impl1/Zen68060Firmware_impl1_vo.vo Line: 262
-# ** Error: $setup( DI0:63230178 ps, posedge CLK:63230257 ps, 133 ps );
-#    Time: 63230257 ps  Iteration: 2  Process: /mainLogic_tb/dut/SLICE_5/#Setuphold# File: C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/impl1/Zen68060Firmware_impl1_vo.vo Line: 262
-# ** Error: $setup( DI0:63310178 ps, posedge CLK:63310257 ps, 133 ps );
-#    Time: 63310257 ps  Iteration: 2  Process: /mainLogic_tb/dut/SLICE_5/#Setuphold# File: C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/impl1/Zen68060Firmware_impl1_vo.vo Line: 262
-# ** Error: $setup( DI0:63330178 ps, posedge CLK:63330257 ps, 133 ps );
-#    Time: 63330257 ps  Iteration: 2  Process: /mainLogic_tb/dut/SLICE_5/#Setuphold# File: C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/impl1/Zen68060Firmware_impl1_vo.vo Line: 262
-# ** Error: $setup( DI0:64810178 ps, posedge CLK:64810257 ps, 133 ps );
-#    Time: 64810257 ps  Iteration: 2  Process: /mainLogic_tb/dut/SLICE_5/#Setuphold# File: C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/impl1/Zen68060Firmware_impl1_vo.vo Line: 262
-# ** Error: $setup( DI0:64830178 ps, posedge CLK:64830257 ps, 133 ps );
-#    Time: 64830257 ps  Iteration: 2  Process: /mainLogic_tb/dut/SLICE_5/#Setuphold# File: C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/impl1/Zen68060Firmware_impl1_vo.vo Line: 262
-# ** Error: $setup( DI0:64870178 ps, posedge CLK:64870257 ps, 133 ps );
-#    Time: 64870257 ps  Iteration: 2  Process: /mainLogic_tb/dut/SLICE_5/#Setuphold# File: C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/impl1/Zen68060Firmware_impl1_vo.vo Line: 262
-# ** Error: $setup( DI0:64890178 ps, posedge CLK:64890257 ps, 133 ps );
-#    Time: 64890257 ps  Iteration: 2  Process: /mainLogic_tb/dut/SLICE_5/#Setuphold# File: C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/impl1/Zen68060Firmware_impl1_vo.vo Line: 262
-# ** Error: $setup( DI0:64970178 ps, posedge CLK:64970257 ps, 133 ps );
-#    Time: 64970257 ps  Iteration: 2  Process: /mainLogic_tb/dut/SLICE_5/#Setuphold# File: C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/impl1/Zen68060Firmware_impl1_vo.vo Line: 262
-# ** Error: $setup( DI0:64990178 ps, posedge CLK:64990257 ps, 133 ps );
-#    Time: 64990257 ps  Iteration: 2  Process: /mainLogic_tb/dut/SLICE_5/#Setuphold# File: C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/impl1/Zen68060Firmware_impl1_vo.vo Line: 262
-# ** Error: $setup( DI0:66470178 ps, posedge CLK:66470257 ps, 133 ps );
-#    Time: 66470257 ps  Iteration: 2  Process: /mainLogic_tb/dut/SLICE_5/#Setuphold# File: C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/impl1/Zen68060Firmware_impl1_vo.vo Line: 262
-# ** Error: $setup( DI0:66490178 ps, posedge CLK:66490257 ps, 133 ps );
-#    Time: 66490257 ps  Iteration: 2  Process: /mainLogic_tb/dut/SLICE_5/#Setuphold# File: C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/impl1/Zen68060Firmware_impl1_vo.vo Line: 262
-# ** Error: $setup( DI0:66530178 ps, posedge CLK:66530257 ps, 133 ps );
-#    Time: 66530257 ps  Iteration: 2  Process: /mainLogic_tb/dut/SLICE_5/#Setuphold# File: C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/impl1/Zen68060Firmware_impl1_vo.vo Line: 262
-# ** Error: $setup( DI0:66550178 ps, posedge CLK:66550257 ps, 133 ps );
-#    Time: 66550257 ps  Iteration: 2  Process: /mainLogic_tb/dut/SLICE_5/#Setuphold# File: C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/impl1/Zen68060Firmware_impl1_vo.vo Line: 262
-# ** Error: $setup( DI0:66630178 ps, posedge CLK:66630257 ps, 133 ps );
-#    Time: 66630257 ps  Iteration: 2  Process: /mainLogic_tb/dut/SLICE_5/#Setuphold# File: C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/impl1/Zen68060Firmware_impl1_vo.vo Line: 262
-# ** Error: $setup( DI0:66650178 ps, posedge CLK:66650257 ps, 133 ps );
-#    Time: 66650257 ps  Iteration: 2  Process: /mainLogic_tb/dut/SLICE_5/#Setuphold# File: C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/impl1/Zen68060Firmware_impl1_vo.vo Line: 262
-# ** Error: $setup( DI0:68130178 ps, posedge CLK:68130257 ps, 133 ps );
-#    Time: 68130257 ps  Iteration: 2  Process: /mainLogic_tb/dut/SLICE_5/#Setuphold# File: C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/impl1/Zen68060Firmware_impl1_vo.vo Line: 262
-# ** Error: $setup( DI0:68150178 ps, posedge CLK:68150257 ps, 133 ps );
-#    Time: 68150257 ps  Iteration: 2  Process: /mainLogic_tb/dut/SLICE_5/#Setuphold# File: C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/impl1/Zen68060Firmware_impl1_vo.vo Line: 262
-# ** Error: $setup( DI0:68190178 ps, posedge CLK:68190257 ps, 133 ps );
-#    Time: 68190257 ps  Iteration: 2  Process: /mainLogic_tb/dut/SLICE_5/#Setuphold# File: C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/impl1/Zen68060Firmware_impl1_vo.vo Line: 262
-# ** Error: $setup( DI0:68210178 ps, posedge CLK:68210257 ps, 133 ps );
-#    Time: 68210257 ps  Iteration: 2  Process: /mainLogic_tb/dut/SLICE_5/#Setuphold# File: C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/impl1/Zen68060Firmware_impl1_vo.vo Line: 262
-# ** Error: $setup( DI0:68290178 ps, posedge CLK:68290257 ps, 133 ps );
-#    Time: 68290257 ps  Iteration: 2  Process: /mainLogic_tb/dut/SLICE_5/#Setuphold# File: C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/impl1/Zen68060Firmware_impl1_vo.vo Line: 262
-# ** Error: $setup( DI0:68310178 ps, posedge CLK:68310257 ps, 133 ps );
-#    Time: 68310257 ps  Iteration: 2  Process: /mainLogic_tb/dut/SLICE_5/#Setuphold# File: C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/impl1/Zen68060Firmware_impl1_vo.vo Line: 262
+# ** Error: $setup( DI0:3388281 ps, posedge CLK:3388382 ps, 133 ps );
+#    Time: 3388382 ps  Iteration: 2  Process: /mainLogic_tb/dut/SLICE_0/#Setuphold# File: C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/impl1/Zen68060Firmware_impl1_vo.vo Line: 233
+# ** Error: $setup( DI0:3488281 ps, posedge CLK:3488382 ps, 133 ps );
+#    Time: 3488382 ps  Iteration: 2  Process: /mainLogic_tb/dut/SLICE_0/#Setuphold# File: C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/impl1/Zen68060Firmware_impl1_vo.vo Line: 233
+# ** Error: $setup( DI0:5048281 ps, posedge CLK:5048382 ps, 133 ps );
+#    Time: 5048382 ps  Iteration: 2  Process: /mainLogic_tb/dut/SLICE_0/#Setuphold# File: C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/impl1/Zen68060Firmware_impl1_vo.vo Line: 233
+# ** Error: $setup( DI0:5148281 ps, posedge CLK:5148382 ps, 133 ps );
+#    Time: 5148382 ps  Iteration: 2  Process: /mainLogic_tb/dut/SLICE_0/#Setuphold# File: C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/impl1/Zen68060Firmware_impl1_vo.vo Line: 233
+# ** Error: $setup( DI0:6708281 ps, posedge CLK:6708382 ps, 133 ps );
+#    Time: 6708382 ps  Iteration: 2  Process: /mainLogic_tb/dut/SLICE_0/#Setuphold# File: C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/impl1/Zen68060Firmware_impl1_vo.vo Line: 233
+# ** Error: $setup( DI0:6808281 ps, posedge CLK:6808382 ps, 133 ps );
+#    Time: 6808382 ps  Iteration: 2  Process: /mainLogic_tb/dut/SLICE_0/#Setuphold# File: C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/impl1/Zen68060Firmware_impl1_vo.vo Line: 233
+# ** Error: $setup( DI0:8368281 ps, posedge CLK:8368382 ps, 133 ps );
+#    Time: 8368382 ps  Iteration: 2  Process: /mainLogic_tb/dut/SLICE_0/#Setuphold# File: C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/impl1/Zen68060Firmware_impl1_vo.vo Line: 233
+# ** Error: $setup( DI0:8468281 ps, posedge CLK:8468382 ps, 133 ps );
+#    Time: 8468382 ps  Iteration: 2  Process: /mainLogic_tb/dut/SLICE_0/#Setuphold# File: C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/impl1/Zen68060Firmware_impl1_vo.vo Line: 233
+# ** Error: $setup( DI0:10028281 ps, posedge CLK:10028382 ps, 133 ps );
+#    Time: 10028382 ps  Iteration: 2  Process: /mainLogic_tb/dut/SLICE_0/#Setuphold# File: C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/impl1/Zen68060Firmware_impl1_vo.vo Line: 233
+# ** Error: $setup( DI0:10128281 ps, posedge CLK:10128382 ps, 133 ps );
+#    Time: 10128382 ps  Iteration: 2  Process: /mainLogic_tb/dut/SLICE_0/#Setuphold# File: C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/impl1/Zen68060Firmware_impl1_vo.vo Line: 233
+# ** Error: $setup( DI0:11688281 ps, posedge CLK:11688382 ps, 133 ps );
+#    Time: 11688382 ps  Iteration: 2  Process: /mainLogic_tb/dut/SLICE_0/#Setuphold# File: C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/impl1/Zen68060Firmware_impl1_vo.vo Line: 233
+# ** Error: $setup( DI0:11788281 ps, posedge CLK:11788382 ps, 133 ps );
+#    Time: 11788382 ps  Iteration: 2  Process: /mainLogic_tb/dut/SLICE_0/#Setuphold# File: C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/impl1/Zen68060Firmware_impl1_vo.vo Line: 233
+# ** Error: $setup( DI0:13348281 ps, posedge CLK:13348382 ps, 133 ps );
+#    Time: 13348382 ps  Iteration: 2  Process: /mainLogic_tb/dut/SLICE_0/#Setuphold# File: C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/impl1/Zen68060Firmware_impl1_vo.vo Line: 233
+# ** Error: $setup( DI0:13448281 ps, posedge CLK:13448382 ps, 133 ps );
+#    Time: 13448382 ps  Iteration: 2  Process: /mainLogic_tb/dut/SLICE_0/#Setuphold# File: C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/impl1/Zen68060Firmware_impl1_vo.vo Line: 233
+# ** Error: $setup( DI0:15008281 ps, posedge CLK:15008382 ps, 133 ps );
+#    Time: 15008382 ps  Iteration: 2  Process: /mainLogic_tb/dut/SLICE_0/#Setuphold# File: C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/impl1/Zen68060Firmware_impl1_vo.vo Line: 233
+# ** Error: $setup( DI0:15108281 ps, posedge CLK:15108382 ps, 133 ps );
+#    Time: 15108382 ps  Iteration: 2  Process: /mainLogic_tb/dut/SLICE_0/#Setuphold# File: C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/impl1/Zen68060Firmware_impl1_vo.vo Line: 233
+# ** Error: $setup( DI0:16668281 ps, posedge CLK:16668382 ps, 133 ps );
+#    Time: 16668382 ps  Iteration: 2  Process: /mainLogic_tb/dut/SLICE_0/#Setuphold# File: C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/impl1/Zen68060Firmware_impl1_vo.vo Line: 233
+# ** Error: $setup( DI0:16768281 ps, posedge CLK:16768382 ps, 133 ps );
+#    Time: 16768382 ps  Iteration: 2  Process: /mainLogic_tb/dut/SLICE_0/#Setuphold# File: C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/impl1/Zen68060Firmware_impl1_vo.vo Line: 233
+# ** Error: $setup( DI0:18328281 ps, posedge CLK:18328382 ps, 133 ps );
+#    Time: 18328382 ps  Iteration: 2  Process: /mainLogic_tb/dut/SLICE_0/#Setuphold# File: C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/impl1/Zen68060Firmware_impl1_vo.vo Line: 233
+# ** Error: $setup( DI0:18428281 ps, posedge CLK:18428382 ps, 133 ps );
+#    Time: 18428382 ps  Iteration: 2  Process: /mainLogic_tb/dut/SLICE_0/#Setuphold# File: C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/impl1/Zen68060Firmware_impl1_vo.vo Line: 233
+# ** Error: $setup( DI0:19988281 ps, posedge CLK:19988382 ps, 133 ps );
+#    Time: 19988382 ps  Iteration: 2  Process: /mainLogic_tb/dut/SLICE_0/#Setuphold# File: C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/impl1/Zen68060Firmware_impl1_vo.vo Line: 233
+# ** Error: $setup( DI0:20088281 ps, posedge CLK:20088382 ps, 133 ps );
+#    Time: 20088382 ps  Iteration: 2  Process: /mainLogic_tb/dut/SLICE_0/#Setuphold# File: C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/impl1/Zen68060Firmware_impl1_vo.vo Line: 233
+# ** Error: $setup( DI0:21648281 ps, posedge CLK:21648382 ps, 133 ps );
+#    Time: 21648382 ps  Iteration: 2  Process: /mainLogic_tb/dut/SLICE_0/#Setuphold# File: C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/impl1/Zen68060Firmware_impl1_vo.vo Line: 233
+# ** Error: $setup( DI0:21748281 ps, posedge CLK:21748382 ps, 133 ps );
+#    Time: 21748382 ps  Iteration: 2  Process: /mainLogic_tb/dut/SLICE_0/#Setuphold# File: C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/impl1/Zen68060Firmware_impl1_vo.vo Line: 233
+# ** Error: $setup( DI0:23308281 ps, posedge CLK:23308382 ps, 133 ps );
+#    Time: 23308382 ps  Iteration: 2  Process: /mainLogic_tb/dut/SLICE_0/#Setuphold# File: C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/impl1/Zen68060Firmware_impl1_vo.vo Line: 233
+# ** Error: $setup( DI0:23408281 ps, posedge CLK:23408382 ps, 133 ps );
+#    Time: 23408382 ps  Iteration: 2  Process: /mainLogic_tb/dut/SLICE_0/#Setuphold# File: C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/impl1/Zen68060Firmware_impl1_vo.vo Line: 233
+# ** Error: $setup( DI0:24968281 ps, posedge CLK:24968382 ps, 133 ps );
+#    Time: 24968382 ps  Iteration: 2  Process: /mainLogic_tb/dut/SLICE_0/#Setuphold# File: C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/impl1/Zen68060Firmware_impl1_vo.vo Line: 233
+# ** Error: $setup( DI0:25068281 ps, posedge CLK:25068382 ps, 133 ps );
+#    Time: 25068382 ps  Iteration: 2  Process: /mainLogic_tb/dut/SLICE_0/#Setuphold# File: C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/impl1/Zen68060Firmware_impl1_vo.vo Line: 233
+# ** Error: $setup( DI0:26628281 ps, posedge CLK:26628382 ps, 133 ps );
+#    Time: 26628382 ps  Iteration: 2  Process: /mainLogic_tb/dut/SLICE_0/#Setuphold# File: C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/impl1/Zen68060Firmware_impl1_vo.vo Line: 233
+# ** Error: $setup( DI0:26728281 ps, posedge CLK:26728382 ps, 133 ps );
+#    Time: 26728382 ps  Iteration: 2  Process: /mainLogic_tb/dut/SLICE_0/#Setuphold# File: C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/impl1/Zen68060Firmware_impl1_vo.vo Line: 233
+# ** Error: $setup( DI0:28288281 ps, posedge CLK:28288382 ps, 133 ps );
+#    Time: 28288382 ps  Iteration: 2  Process: /mainLogic_tb/dut/SLICE_0/#Setuphold# File: C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/impl1/Zen68060Firmware_impl1_vo.vo Line: 233
+# ** Error: $setup( DI0:28388281 ps, posedge CLK:28388382 ps, 133 ps );
+#    Time: 28388382 ps  Iteration: 2  Process: /mainLogic_tb/dut/SLICE_0/#Setuphold# File: C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/impl1/Zen68060Firmware_impl1_vo.vo Line: 233
+# ** Error: $setup( DI0:29948281 ps, posedge CLK:29948382 ps, 133 ps );
+#    Time: 29948382 ps  Iteration: 2  Process: /mainLogic_tb/dut/SLICE_0/#Setuphold# File: C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/impl1/Zen68060Firmware_impl1_vo.vo Line: 233
+# ** Error: $setup( DI0:30048281 ps, posedge CLK:30048382 ps, 133 ps );
+#    Time: 30048382 ps  Iteration: 2  Process: /mainLogic_tb/dut/SLICE_0/#Setuphold# File: C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/impl1/Zen68060Firmware_impl1_vo.vo Line: 233
+# ** Error: $setup( DI0:31608281 ps, posedge CLK:31608382 ps, 133 ps );
+#    Time: 31608382 ps  Iteration: 2  Process: /mainLogic_tb/dut/SLICE_0/#Setuphold# File: C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/impl1/Zen68060Firmware_impl1_vo.vo Line: 233
+# ** Error: $setup( DI0:31708281 ps, posedge CLK:31708382 ps, 133 ps );
+#    Time: 31708382 ps  Iteration: 2  Process: /mainLogic_tb/dut/SLICE_0/#Setuphold# File: C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/impl1/Zen68060Firmware_impl1_vo.vo Line: 233
+# ** Error: $setup( DI0:33268281 ps, posedge CLK:33268382 ps, 133 ps );
+#    Time: 33268382 ps  Iteration: 2  Process: /mainLogic_tb/dut/SLICE_0/#Setuphold# File: C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/impl1/Zen68060Firmware_impl1_vo.vo Line: 233
+# ** Error: $setup( DI0:33368281 ps, posedge CLK:33368382 ps, 133 ps );
+#    Time: 33368382 ps  Iteration: 2  Process: /mainLogic_tb/dut/SLICE_0/#Setuphold# File: C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/impl1/Zen68060Firmware_impl1_vo.vo Line: 233
+# ** Error: $setup( DI0:34928281 ps, posedge CLK:34928382 ps, 133 ps );
+#    Time: 34928382 ps  Iteration: 2  Process: /mainLogic_tb/dut/SLICE_0/#Setuphold# File: C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/impl1/Zen68060Firmware_impl1_vo.vo Line: 233
+# ** Error: $setup( DI0:35028281 ps, posedge CLK:35028382 ps, 133 ps );
+#    Time: 35028382 ps  Iteration: 2  Process: /mainLogic_tb/dut/SLICE_0/#Setuphold# File: C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/impl1/Zen68060Firmware_impl1_vo.vo Line: 233
+# ** Error: $setup( DI0:36588281 ps, posedge CLK:36588382 ps, 133 ps );
+#    Time: 36588382 ps  Iteration: 2  Process: /mainLogic_tb/dut/SLICE_0/#Setuphold# File: C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/impl1/Zen68060Firmware_impl1_vo.vo Line: 233
+# ** Error: $setup( DI0:36688281 ps, posedge CLK:36688382 ps, 133 ps );
+#    Time: 36688382 ps  Iteration: 2  Process: /mainLogic_tb/dut/SLICE_0/#Setuphold# File: C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/impl1/Zen68060Firmware_impl1_vo.vo Line: 233
+# ** Error: $setup( DI0:38248281 ps, posedge CLK:38248382 ps, 133 ps );
+#    Time: 38248382 ps  Iteration: 2  Process: /mainLogic_tb/dut/SLICE_0/#Setuphold# File: C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/impl1/Zen68060Firmware_impl1_vo.vo Line: 233
+# ** Error: $setup( DI0:38348281 ps, posedge CLK:38348382 ps, 133 ps );
+#    Time: 38348382 ps  Iteration: 2  Process: /mainLogic_tb/dut/SLICE_0/#Setuphold# File: C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/impl1/Zen68060Firmware_impl1_vo.vo Line: 233
+# ** Error: $setup( DI0:39908281 ps, posedge CLK:39908382 ps, 133 ps );
+#    Time: 39908382 ps  Iteration: 2  Process: /mainLogic_tb/dut/SLICE_0/#Setuphold# File: C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/impl1/Zen68060Firmware_impl1_vo.vo Line: 233
+# ** Error: $setup( DI0:40008281 ps, posedge CLK:40008382 ps, 133 ps );
+#    Time: 40008382 ps  Iteration: 2  Process: /mainLogic_tb/dut/SLICE_0/#Setuphold# File: C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/impl1/Zen68060Firmware_impl1_vo.vo Line: 233
+# ** Error: $setup( DI0:41568281 ps, posedge CLK:41568382 ps, 133 ps );
+#    Time: 41568382 ps  Iteration: 2  Process: /mainLogic_tb/dut/SLICE_0/#Setuphold# File: C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/impl1/Zen68060Firmware_impl1_vo.vo Line: 233
+# ** Error: $setup( DI0:41668281 ps, posedge CLK:41668382 ps, 133 ps );
+#    Time: 41668382 ps  Iteration: 2  Process: /mainLogic_tb/dut/SLICE_0/#Setuphold# File: C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/impl1/Zen68060Firmware_impl1_vo.vo Line: 233
+# ** Error: $setup( DI0:43228281 ps, posedge CLK:43228382 ps, 133 ps );
+#    Time: 43228382 ps  Iteration: 2  Process: /mainLogic_tb/dut/SLICE_0/#Setuphold# File: C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/impl1/Zen68060Firmware_impl1_vo.vo Line: 233
+# ** Error: $setup( DI0:43328281 ps, posedge CLK:43328382 ps, 133 ps );
+#    Time: 43328382 ps  Iteration: 2  Process: /mainLogic_tb/dut/SLICE_0/#Setuphold# File: C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/impl1/Zen68060Firmware_impl1_vo.vo Line: 233
+# ** Error: $setup( DI0:44888281 ps, posedge CLK:44888382 ps, 133 ps );
+#    Time: 44888382 ps  Iteration: 2  Process: /mainLogic_tb/dut/SLICE_0/#Setuphold# File: C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/impl1/Zen68060Firmware_impl1_vo.vo Line: 233
+# ** Error: $setup( DI0:44988281 ps, posedge CLK:44988382 ps, 133 ps );
+#    Time: 44988382 ps  Iteration: 2  Process: /mainLogic_tb/dut/SLICE_0/#Setuphold# File: C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/impl1/Zen68060Firmware_impl1_vo.vo Line: 233
+# ** Error: $setup( DI0:46548281 ps, posedge CLK:46548382 ps, 133 ps );
+#    Time: 46548382 ps  Iteration: 2  Process: /mainLogic_tb/dut/SLICE_0/#Setuphold# File: C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/impl1/Zen68060Firmware_impl1_vo.vo Line: 233
+# ** Error: $setup( DI0:46648281 ps, posedge CLK:46648382 ps, 133 ps );
+#    Time: 46648382 ps  Iteration: 2  Process: /mainLogic_tb/dut/SLICE_0/#Setuphold# File: C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/impl1/Zen68060Firmware_impl1_vo.vo Line: 233
+# ** Error: $setup( DI0:48208281 ps, posedge CLK:48208382 ps, 133 ps );
+#    Time: 48208382 ps  Iteration: 2  Process: /mainLogic_tb/dut/SLICE_0/#Setuphold# File: C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/impl1/Zen68060Firmware_impl1_vo.vo Line: 233
+# ** Error: $setup( DI0:48308281 ps, posedge CLK:48308382 ps, 133 ps );
+#    Time: 48308382 ps  Iteration: 2  Process: /mainLogic_tb/dut/SLICE_0/#Setuphold# File: C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/impl1/Zen68060Firmware_impl1_vo.vo Line: 233
+# ** Error: $setup( DI0:49868281 ps, posedge CLK:49868382 ps, 133 ps );
+#    Time: 49868382 ps  Iteration: 2  Process: /mainLogic_tb/dut/SLICE_0/#Setuphold# File: C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/impl1/Zen68060Firmware_impl1_vo.vo Line: 233
+# ** Error: $setup( DI0:49968281 ps, posedge CLK:49968382 ps, 133 ps );
+#    Time: 49968382 ps  Iteration: 2  Process: /mainLogic_tb/dut/SLICE_0/#Setuphold# File: C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/impl1/Zen68060Firmware_impl1_vo.vo Line: 233
+# ** Error: $setup( DI0:51528281 ps, posedge CLK:51528382 ps, 133 ps );
+#    Time: 51528382 ps  Iteration: 2  Process: /mainLogic_tb/dut/SLICE_0/#Setuphold# File: C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/impl1/Zen68060Firmware_impl1_vo.vo Line: 233
+# ** Error: $setup( DI0:51628281 ps, posedge CLK:51628382 ps, 133 ps );
+#    Time: 51628382 ps  Iteration: 2  Process: /mainLogic_tb/dut/SLICE_0/#Setuphold# File: C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/impl1/Zen68060Firmware_impl1_vo.vo Line: 233
+# ** Error: $setup( DI0:53188281 ps, posedge CLK:53188382 ps, 133 ps );
+#    Time: 53188382 ps  Iteration: 2  Process: /mainLogic_tb/dut/SLICE_0/#Setuphold# File: C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/impl1/Zen68060Firmware_impl1_vo.vo Line: 233
+# ** Error: $setup( DI0:53288281 ps, posedge CLK:53288382 ps, 133 ps );
+#    Time: 53288382 ps  Iteration: 2  Process: /mainLogic_tb/dut/SLICE_0/#Setuphold# File: C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/impl1/Zen68060Firmware_impl1_vo.vo Line: 233
+# ** Error: $setup( DI0:54848281 ps, posedge CLK:54848382 ps, 133 ps );
+#    Time: 54848382 ps  Iteration: 2  Process: /mainLogic_tb/dut/SLICE_0/#Setuphold# File: C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/impl1/Zen68060Firmware_impl1_vo.vo Line: 233
+# ** Error: $setup( DI0:54948281 ps, posedge CLK:54948382 ps, 133 ps );
+#    Time: 54948382 ps  Iteration: 2  Process: /mainLogic_tb/dut/SLICE_0/#Setuphold# File: C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/impl1/Zen68060Firmware_impl1_vo.vo Line: 233
+# ** Error: $setup( DI0:56508281 ps, posedge CLK:56508382 ps, 133 ps );
+#    Time: 56508382 ps  Iteration: 2  Process: /mainLogic_tb/dut/SLICE_0/#Setuphold# File: C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/impl1/Zen68060Firmware_impl1_vo.vo Line: 233
+# ** Error: $setup( DI0:56608281 ps, posedge CLK:56608382 ps, 133 ps );
+#    Time: 56608382 ps  Iteration: 2  Process: /mainLogic_tb/dut/SLICE_0/#Setuphold# File: C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/impl1/Zen68060Firmware_impl1_vo.vo Line: 233
+# ** Error: $setup( DI0:58168281 ps, posedge CLK:58168382 ps, 133 ps );
+#    Time: 58168382 ps  Iteration: 2  Process: /mainLogic_tb/dut/SLICE_0/#Setuphold# File: C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/impl1/Zen68060Firmware_impl1_vo.vo Line: 233
+# ** Error: $setup( DI0:58268281 ps, posedge CLK:58268382 ps, 133 ps );
+#    Time: 58268382 ps  Iteration: 2  Process: /mainLogic_tb/dut/SLICE_0/#Setuphold# File: C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/impl1/Zen68060Firmware_impl1_vo.vo Line: 233
+# ** Error: $setup( DI0:59828281 ps, posedge CLK:59828382 ps, 133 ps );
+#    Time: 59828382 ps  Iteration: 2  Process: /mainLogic_tb/dut/SLICE_0/#Setuphold# File: C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/impl1/Zen68060Firmware_impl1_vo.vo Line: 233
+# ** Error: $setup( DI0:59928281 ps, posedge CLK:59928382 ps, 133 ps );
+#    Time: 59928382 ps  Iteration: 2  Process: /mainLogic_tb/dut/SLICE_0/#Setuphold# File: C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/impl1/Zen68060Firmware_impl1_vo.vo Line: 233
+# ** Error: $setup( DI0:61488281 ps, posedge CLK:61488382 ps, 133 ps );
+#    Time: 61488382 ps  Iteration: 2  Process: /mainLogic_tb/dut/SLICE_0/#Setuphold# File: C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/impl1/Zen68060Firmware_impl1_vo.vo Line: 233
+# ** Error: $setup( DI0:61588281 ps, posedge CLK:61588382 ps, 133 ps );
+#    Time: 61588382 ps  Iteration: 2  Process: /mainLogic_tb/dut/SLICE_0/#Setuphold# File: C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/impl1/Zen68060Firmware_impl1_vo.vo Line: 233
+# ** Error: $setup( DI0:63148281 ps, posedge CLK:63148382 ps, 133 ps );
+#    Time: 63148382 ps  Iteration: 2  Process: /mainLogic_tb/dut/SLICE_0/#Setuphold# File: C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/impl1/Zen68060Firmware_impl1_vo.vo Line: 233
+# ** Error: $setup( DI0:63248281 ps, posedge CLK:63248382 ps, 133 ps );
+#    Time: 63248382 ps  Iteration: 2  Process: /mainLogic_tb/dut/SLICE_0/#Setuphold# File: C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/impl1/Zen68060Firmware_impl1_vo.vo Line: 233
+# ** Error: $setup( DI0:64808281 ps, posedge CLK:64808382 ps, 133 ps );
+#    Time: 64808382 ps  Iteration: 2  Process: /mainLogic_tb/dut/SLICE_0/#Setuphold# File: C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/impl1/Zen68060Firmware_impl1_vo.vo Line: 233
+# ** Error: $setup( DI0:64908281 ps, posedge CLK:64908382 ps, 133 ps );
+#    Time: 64908382 ps  Iteration: 2  Process: /mainLogic_tb/dut/SLICE_0/#Setuphold# File: C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/impl1/Zen68060Firmware_impl1_vo.vo Line: 233
+# ** Error: $setup( DI0:66468281 ps, posedge CLK:66468382 ps, 133 ps );
+#    Time: 66468382 ps  Iteration: 2  Process: /mainLogic_tb/dut/SLICE_0/#Setuphold# File: C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/impl1/Zen68060Firmware_impl1_vo.vo Line: 233
+# ** Error: $setup( DI0:66568281 ps, posedge CLK:66568382 ps, 133 ps );
+#    Time: 66568382 ps  Iteration: 2  Process: /mainLogic_tb/dut/SLICE_0/#Setuphold# File: C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/impl1/Zen68060Firmware_impl1_vo.vo Line: 233
+# ** Error: $setup( DI0:68128281 ps, posedge CLK:68128382 ps, 133 ps );
+#    Time: 68128382 ps  Iteration: 2  Process: /mainLogic_tb/dut/SLICE_0/#Setuphold# File: C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/impl1/Zen68060Firmware_impl1_vo.vo Line: 233
+# ** Error: $setup( DI0:68228281 ps, posedge CLK:68228382 ps, 133 ps );
+#    Time: 68228382 ps  Iteration: 2  Process: /mainLogic_tb/dut/SLICE_0/#Setuphold# File: C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/impl1/Zen68060Firmware_impl1_vo.vo Line: 233
 # ** Note: $stop    : C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/ZenSim.v(195)
 #    Time: 68632 ns  Iteration: 0  Instance: /mainLogic_tb
 # Break in Module mainLogic_tb at C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/ZenSim.v line 195
-# End time: 14:33:58 on Dec 28,2026, Elapsed time: 0:07:42
-# Errors: 240, Warnings: 8
+# End time: 18:45:38 on Dec 29,2026, Elapsed time: 0:04:35
+# Errors: 80, Warnings: 8

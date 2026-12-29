@@ -22,7 +22,7 @@ Setup and Hold Report
 
 --------------------------------------------------------------------------------
 <A name="Map_Twr_setup"></A><B><U><big>Lattice TRACE Report - Setup, Version Diamond (64-bit) 3.14.0.75.2</big></U></B>
-Mon Dec 28 14:25:34 2026
+Tue Dec 29 18:40:04 2026
 
 Copyright (c) 1991-1994 by NeoCAD Inc. All rights reserved.
 Copyright (c) 1995 AT&T Corp.   All rights reserved.
@@ -41,11 +41,11 @@ Report level:    verbose report, limited to 1 item per preference
 
 <A name="mtw1_set_ps"></A><B><U><big>Preference Summary</big></U></B>
 
-<LI><A href='#map_twr_pref_0_0' Target='right'>FREQUENCY NET "HI_FREQ_TIMING_CLK" 400.000000 MHz (0 errors)</A></LI>            34 items scored, 0 timing errors detected.
+<LI><A href='#map_twr_pref_0_0' Target='right'>FREQUENCY NET "HI_FREQ_TIMING_CLK" 400.000000 MHz (0 errors)</A></LI>            65 items scored, 0 timing errors detected.
 Report:  500.000MHz is the maximum frequency for this preference.
 
-<LI><A href='#map_twr_pref_0_1' Target='right'>FREQUENCY NET "EARLY_CLK" 50.000000 MHz (0 errors)</A></LI>            8 items scored, 0 timing errors detected.
-Report:  321.647MHz is the maximum frequency for this preference.
+<LI><A href='#map_twr_pref_0_1' Target='right'>FREQUENCY NET "EARLY_CLK" 50.000000 MHz (0 errors)</A></LI>            10 items scored, 0 timing errors detected.
+Report:  353.982MHz is the maximum frequency for this preference.
 
 <LI><A href='#map_twr_pref_0_2' Target='right'>FREQUENCY NET "CLK_c" 50.000000 MHz (0 errors)</A></LI>            0 items scored, 0 timing errors detected.
 
@@ -54,10 +54,10 @@ Report:  321.647MHz is the maximum frequency for this preference.
 <LI><A href='#map_twr_pref_0_4' Target='right'>FREQUENCY PORT "CLK" 50.000000 MHz (0 errors)</A></LI>            0 items scored, 0 timing errors detected.
 Report:  150.150MHz is the maximum frequency for this preference.
 
-<FONT COLOR=red><LI><A href='#map_twr_pref_0_5' Target='right'><FONT COLOR=red>CLOCK_TO_OUT PORT "RAM_CS_N" 6.000000 ns CLKPORT "CLK" (7 errors)</FONT></A></LI>
-</FONT>            7 items scored, 7 timing errors detected.
+<FONT COLOR=red><LI><A href='#map_twr_pref_0_5' Target='right'><FONT COLOR=red>CLOCK_TO_OUT PORT "RAM_CS_N" 6.000000 ns CLKPORT "CLK" (12 errors)</FONT></A></LI>
+</FONT>            12 items scored, 12 timing errors detected.
 
-<LI><A href='#map_twr_pref_0_6' Target='right'>INPUT_SETUP PORT "TS_N" 7.000000 ns CLKPORT "CLK" (0 errors)</A></LI>            5 items scored, 0 timing errors detected.
+<LI><A href='#map_twr_pref_0_6' Target='right'>INPUT_SETUP PORT "TS_N" 7.000000 ns CLKPORT "CLK" (0 errors)</A></LI>            6 items scored, 0 timing errors detected.
 
 <FONT COLOR=red><LI><A href='#map_twr_pref_0_7' Target='right'><FONT COLOR=red>CLOCK_TO_OUT PORT "ROM_CS_N" 6.000000 ns CLKPORT "CLK" (3 errors)</FONT></A></LI>
 </FONT>            3 items scored, 3 timing errors detected.
@@ -83,7 +83,7 @@ VCCIO Voltage:
 
 ================================================================================
 <A name="map_twr_pref_0_0"></A>Preference: FREQUENCY NET "HI_FREQ_TIMING_CLK" 400.000000 MHz ;
-            34 items scored, 0 timing errors detected.
+            65 items scored, 0 timing errors detected.
 --------------------------------------------------------------------------------
 
 
@@ -101,26 +101,26 @@ Passed: The following path meets requirements by 0.695ns
 
  Logical Details:  Cell type  Pin type       Cell/ASIC name  (clock net +/-)
 
-   Source:         FF         Q              romTrigger_74  (from EARLY_CLK +)
-   Destination:    FF         Data in        u_romdelay/delay__1_i1  (to HI_FREQ_TIMING_CLK +)
+   Source:         FF         Q              ramLineTrigger_107  (from EARLY_CLK +)
+   Destination:    FF         Data in        u_ramdelayTA/delay_i0  (to HI_FREQ_TIMING_CLK +)
 
    Delay:               1.672ns  (46.4% logic, 53.6% route), 2 logic levels.
 
  Constraint Details:
 
-      1.672ns physical path delay SLICE_14 to SLICE_11 meets
+      1.672ns physical path delay SLICE_0 to SLICE_9 meets
       2.500ns delay constraint less
       0.133ns DIN_SET requirement (totaling 2.367ns) by 0.695ns
 
  Physical Path Details:
 
-      Data path SLICE_14 to SLICE_11:
+      Data path SLICE_0 to SLICE_9:
 
    Name    Fanout   Delay (ns)          Site               Resource
-REG_DEL     ---     0.367   SLICE_14.CLK to    SLICE_14.Q0 SLICE_14 (from EARLY_CLK)
-ROUTE         1   e 0.896    SLICE_14.Q0 to    SLICE_11.D0 romTrigger
-CTOF_DEL    ---     0.408    SLICE_11.D0 to    SLICE_11.F0 SLICE_11
-ROUTE         1   e 0.001    SLICE_11.F0 to   SLICE_11.DI0 romTap_15__N_2 (to HI_FREQ_TIMING_CLK)
+REG_DEL     ---     0.367    SLICE_0.CLK to     SLICE_0.Q1 SLICE_0 (from EARLY_CLK)
+ROUTE         1   e 0.896     SLICE_0.Q1 to     SLICE_9.A0 ramLineTrigger
+CTOF_DEL    ---     0.408     SLICE_9.A0 to     SLICE_9.F0 SLICE_9
+ROUTE         1   e 0.001     SLICE_9.F0 to    SLICE_9.DI0 ramLineTapTA_7__N_6 (to HI_FREQ_TIMING_CLK)
                   --------
                     1.672   (46.4% logic, 53.6% route), 2 logic levels.
 
@@ -129,40 +129,38 @@ Report:  500.000MHz is the maximum frequency for this preference.
 
 ================================================================================
 <A name="map_twr_pref_0_1"></A>Preference: FREQUENCY NET "EARLY_CLK" 50.000000 MHz ;
-            8 items scored, 0 timing errors detected.
+            10 items scored, 0 timing errors detected.
 --------------------------------------------------------------------------------
 
 
-Passed: The following path meets requirements by 16.891ns
+Passed: The following path meets requirements by 17.175ns
 
  Logical Details:  Cell type  Pin type       Cell/ASIC name  (clock net +/-)
 
-   Source:         FF         Q              previousTS_N_73  (from EARLY_CLK +)
-   Destination:    FF         Data in        INT_CLA_81  (to EARLY_CLK +)
+   Source:         FF         Q              prevTS_3_N_105  (from EARLY_CLK +)
+   Destination:    FF         Data in        ramLineTrigger_107  (to EARLY_CLK +)
 
-   Delay:               2.976ns  (39.8% logic, 60.2% route), 3 logic levels.
+   Delay:               2.567ns  (30.2% logic, 69.8% route), 2 logic levels.
 
  Constraint Details:
 
-      2.976ns physical path delay SLICE_0 to SLICE_0 meets
+      2.567ns physical path delay SLICE_19 to SLICE_0 meets
      20.000ns delay constraint less
-      0.133ns DIN_SET requirement (totaling 19.867ns) by 16.891ns
+      0.258ns M_SET requirement (totaling 19.742ns) by 17.175ns
 
  Physical Path Details:
 
-      Data path SLICE_0 to SLICE_0:
+      Data path SLICE_19 to SLICE_0:
 
    Name    Fanout   Delay (ns)          Site               Resource
-REG_DEL     ---     0.367    SLICE_0.CLK to     SLICE_0.Q1 SLICE_0 (from EARLY_CLK)
-ROUTE         4   e 0.896     SLICE_0.Q1 to     SLICE_1.B1 previousTS_N
-CTOF_DEL    ---     0.408     SLICE_1.B1 to     SLICE_1.F1 SLICE_1
-ROUTE         2   e 0.896     SLICE_1.F1 to     SLICE_0.C0 INT_CLA_N_35
-CTOF_DEL    ---     0.408     SLICE_0.C0 to     SLICE_0.F0 SLICE_0
-ROUTE         1   e 0.001     SLICE_0.F0 to    SLICE_0.DI0 INT_CLA_N_7 (to EARLY_CLK)
+REG_DEL     ---     0.367   SLICE_19.CLK to    SLICE_19.Q1 SLICE_19 (from EARLY_CLK)
+ROUTE         3   e 0.896    SLICE_19.Q1 to     SLICE_7.A0 prevTS_3_N
+CTOF_DEL    ---     0.408     SLICE_7.A0 to     SLICE_7.F0 SLICE_7
+ROUTE         2   e 0.896     SLICE_7.F0 to     SLICE_0.M1 prevTS_3_N_N_13 (to EARLY_CLK)
                   --------
-                    2.976   (39.8% logic, 60.2% route), 3 logic levels.
+                    2.567   (30.2% logic, 69.8% route), 2 logic levels.
 
-Report:  321.647MHz is the maximum frequency for this preference.
+Report:  353.982MHz is the maximum frequency for this preference.
 
 
 ================================================================================
@@ -197,7 +195,7 @@ Report:  150.150MHz is the maximum frequency for this preference.
 
 ================================================================================
 <A name="map_twr_pref_0_5"></A>Preference: CLOCK_TO_OUT PORT "RAM_CS_N" 6.000000 ns CLKPORT "CLK" ;
-            7 items scored, 7 timing errors detected.
+            12 items scored, 12 timing errors detected.
 --------------------------------------------------------------------------------
 
 
@@ -205,7 +203,7 @@ Error:  The following path exceeds requirements by 16.997ns
 
  Logical Details:  Cell type  Pin type       Cell/ASIC name  (clock net +/-)
 
-   Source:         FF         Q              INT_RAM_LINE_CS_FROM_TS_N_80  (from EARLY_CLK +)
+   Source:         FF         Q              sampledRW_97  (from EARLY_CLK +)
    Destination:    Port       Pad            RAM_CS_N
 
    Data Path Delay:     6.102ns  (55.9% logic, 44.1% route), 4 logic levels.
@@ -213,20 +211,20 @@ Error:  The following path exceeds requirements by 16.997ns
    Clock Path Delay:   17.244ns  (89.6% logic, 10.4% route), 2 logic levels.
 
  Constraint Details:
-     17.244ns delay CLK to SLICE_1 less
+     17.244ns delay CLK to SLICE_23 less
       0.349ns feedback compensation and
-      6.102ns delay SLICE_1 to RAM_CS_N (totaling 22.997ns) exceeds
+      6.102ns delay SLICE_23 to RAM_CS_N (totaling 22.997ns) exceeds
       6.000ns offset CLK to RAM_CS_N by 16.997ns
 
  Physical Path Details:
 
-      Clock path CLK to SLICE_1:
+      Clock path CLK to SLICE_23:
 
    Name    Fanout   Delay (ns)          Site               Resource
 PADI_DEL    ---     1.077         92.PAD to       92.PADDI CLK
 ROUTE         1   e 0.896       92.PADDI to *LLInst_0.CLKI CLK_c
 CLKI2OS_DE  ---    14.375 *LLInst_0.CLKI to *LInst_0.CLKOS u_ZenPLL/PLLInst_0
-ROUTE         5   e 0.896 *LInst_0.CLKOS to    SLICE_1.CLK EARLY_CLK
+ROUTE         8   e 0.896 *LInst_0.CLKOS to   SLICE_23.CLK EARLY_CLK
                   --------
                    17.244   (89.6% logic, 10.4% route), 2 logic levels.
 
@@ -238,15 +236,15 @@ ROUTE         1   e 0.349 *LInst_0.CLKOP to *LInst_0.CLKFB u_ZenPLL/CLKOP
                   --------
                     0.349   (0.0% logic, 100.0% route), 1 logic levels.
 
-      Data path SLICE_1 to RAM_CS_N:
+      Data path SLICE_23 to RAM_CS_N:
 
    Name    Fanout   Delay (ns)          Site               Resource
-REG_DEL     ---     0.367    SLICE_1.CLK to     SLICE_1.Q0 SLICE_1 (from EARLY_CLK)
-ROUTE         1   e 0.896     SLICE_1.Q0 to    SLICE_29.B1 INT_RAM_LINE_CS_FROM_TS_N
-CTOF_DEL    ---     0.408    SLICE_29.B1 to    SLICE_29.F1 SLICE_29
-ROUTE         2   e 0.896    SLICE_29.F1 to    SLICE_32.B0 INT_RAM_LINE_CS_N_N_25
-CTOF_DEL    ---     0.408    SLICE_32.B0 to    SLICE_32.F0 SLICE_32
-ROUTE         1   e 0.896    SLICE_32.F0 to      127.PADDO RAM_CS_N_c
+REG_DEL     ---     0.367   SLICE_23.CLK to    SLICE_23.Q1 SLICE_23 (from EARLY_CLK)
+ROUTE         3   e 0.896    SLICE_23.Q1 to    SLICE_48.D0 sampledRW
+CTOF_DEL    ---     0.408    SLICE_48.D0 to    SLICE_48.F0 SLICE_48
+ROUTE         2   e 0.896    SLICE_48.F0 to    SLICE_49.A0 n603
+CTOF_DEL    ---     0.408    SLICE_49.A0 to    SLICE_49.F0 SLICE_49
+ROUTE         1   e 0.896    SLICE_49.F0 to      127.PADDO RAM_CS_N_c
 DOPAD_DEL   ---     2.231      127.PADDO to        127.PAD RAM_CS_N
                   --------
                     6.102   (55.9% logic, 44.1% route), 4 logic levels.
@@ -256,28 +254,28 @@ Warning:  22.997ns is the minimum offset for this preference.
 
 ================================================================================
 <A name="map_twr_pref_0_6"></A>Preference: INPUT_SETUP PORT "TS_N" 7.000000 ns CLKPORT "CLK" ;
-            5 items scored, 0 timing errors detected.
+            6 items scored, 0 timing errors detected.
 --------------------------------------------------------------------------------
 
 
-Passed:  The following path meets requirements by 19.961ns
+Passed:  The following path meets requirements by 21.265ns
 
  Logical Details:  Cell type  Pin type       Cell/ASIC name  (clock net +/-)
 
    Source:         Port       Pad            TS_N
-   Destination:    FF         Data in        INT_CLA_81  (to EARLY_CLK +)
+   Destination:    FF         Data in        INT_CLA_109  (to EARLY_CLK +)
 
-   Max Data Path Delay:     3.686ns  (51.4% logic, 48.6% route), 3 logic levels.
+   Max Data Path Delay:     2.382ns  (62.3% logic, 37.7% route), 2 logic levels.
 
    Min Clock Path Delay:   17.129ns  (89.5% logic, 10.5% route), 2 logic levels.
 
  Constraint Details:
 
-      3.686ns delay TS_N to SLICE_0 less
-      7.000ns offset TS_N to CLK (totaling -3.314ns) meets
+      2.382ns delay TS_N to SLICE_0 less
+      7.000ns offset TS_N to CLK (totaling -4.618ns) meets
      17.129ns delay CLK to SLICE_0 less
       0.349ns feedback compensation less
-      0.133ns DIN_SET requirement (totaling 16.647ns) by 19.961ns
+      0.133ns DIN_SET requirement (totaling 16.647ns) by 21.265ns
 
  Physical Path Details:
 
@@ -285,13 +283,11 @@ Passed:  The following path meets requirements by 19.961ns
 
    Name    Fanout   Delay (ns)          Site               Resource
 PADI_DEL    ---     1.077          1.PAD to        1.PADDI TS_N
-ROUTE         4   e 0.896        1.PADDI to     SLICE_1.C1 TS_N_c
-CTOF_DEL    ---     0.408     SLICE_1.C1 to     SLICE_1.F1 SLICE_1
-ROUTE         2   e 0.896     SLICE_1.F1 to     SLICE_0.C0 INT_CLA_N_35
+ROUTE         6   e 0.896        1.PADDI to     SLICE_0.C0 TS_N_c
 CTOF_DEL    ---     0.408     SLICE_0.C0 to     SLICE_0.F0 SLICE_0
-ROUTE         1   e 0.001     SLICE_0.F0 to    SLICE_0.DI0 INT_CLA_N_7 (to EARLY_CLK)
+ROUTE         1   e 0.001     SLICE_0.F0 to    SLICE_0.DI0 INT_CLA_N_18 (to EARLY_CLK)
                   --------
-                    3.686   (51.4% logic, 48.6% route), 3 logic levels.
+                    2.382   (62.3% logic, 37.7% route), 2 logic levels.
 
       Clock path CLK to SLICE_0:
 
@@ -299,7 +295,7 @@ ROUTE         1   e 0.001     SLICE_0.F0 to    SLICE_0.DI0 INT_CLA_N_7 (to EARLY
 PADI_DEL    ---     0.962         92.PAD to       92.PADDI CLK
 ROUTE         1   e 0.896       92.PADDI to *LLInst_0.CLKI CLK_c
 CLKI2OS_DE  ---    14.375 *LLInst_0.CLKI to *LInst_0.CLKOS u_ZenPLL/PLLInst_0
-ROUTE         5   e 0.896 *LInst_0.CLKOS to    SLICE_0.CLK EARLY_CLK
+ROUTE         8   e 0.896 *LInst_0.CLKOS to    SLICE_0.CLK EARLY_CLK
                   --------
                    17.129   (89.5% logic, 10.5% route), 2 logic levels.
 
@@ -324,7 +320,7 @@ Error:  The following path exceeds requirements by 15.693ns
 
  Logical Details:  Cell type  Pin type       Cell/ASIC name  (clock net +/-)
 
-   Source:         FF         Q              previousTS_N_73  (from EARLY_CLK +)
+   Source:         FF         Q              sampledTS_N_99  (from EARLY_CLK +)
    Destination:    Port       Pad            ROM_CS_N
 
    Data Path Delay:     4.798ns  (62.7% logic, 37.3% route), 3 logic levels.
@@ -332,20 +328,20 @@ Error:  The following path exceeds requirements by 15.693ns
    Clock Path Delay:   17.244ns  (89.6% logic, 10.4% route), 2 logic levels.
 
  Constraint Details:
-     17.244ns delay CLK to SLICE_0 less
+     17.244ns delay CLK to SLICE_23 less
       0.349ns feedback compensation and
-      4.798ns delay SLICE_0 to ROM_CS_N (totaling 21.693ns) exceeds
+      4.798ns delay SLICE_23 to ROM_CS_N (totaling 21.693ns) exceeds
       6.000ns offset CLK to ROM_CS_N by 15.693ns
 
  Physical Path Details:
 
-      Clock path CLK to SLICE_0:
+      Clock path CLK to SLICE_23:
 
    Name    Fanout   Delay (ns)          Site               Resource
 PADI_DEL    ---     1.077         92.PAD to       92.PADDI CLK
 ROUTE         1   e 0.896       92.PADDI to *LLInst_0.CLKI CLK_c
 CLKI2OS_DE  ---    14.375 *LLInst_0.CLKI to *LInst_0.CLKOS u_ZenPLL/PLLInst_0
-ROUTE         5   e 0.896 *LInst_0.CLKOS to    SLICE_0.CLK EARLY_CLK
+ROUTE         8   e 0.896 *LInst_0.CLKOS to   SLICE_23.CLK EARLY_CLK
                   --------
                    17.244   (89.6% logic, 10.4% route), 2 logic levels.
 
@@ -357,13 +353,13 @@ ROUTE         1   e 0.349 *LInst_0.CLKOP to *LInst_0.CLKFB u_ZenPLL/CLKOP
                   --------
                     0.349   (0.0% logic, 100.0% route), 1 logic levels.
 
-      Data path SLICE_0 to ROM_CS_N:
+      Data path SLICE_23 to ROM_CS_N:
 
    Name    Fanout   Delay (ns)          Site               Resource
-REG_DEL     ---     0.367    SLICE_0.CLK to     SLICE_0.Q1 SLICE_0 (from EARLY_CLK)
-ROUTE         4   e 0.896     SLICE_0.Q1 to    SLICE_27.B0 previousTS_N
-CTOF_DEL    ---     0.408    SLICE_27.B0 to    SLICE_27.F0 SLICE_27
-ROUTE         3   e 0.896    SLICE_27.F0 to        2.PADDO ROM_BUFFER_OE_N_c
+REG_DEL     ---     0.367   SLICE_23.CLK to    SLICE_23.Q0 SLICE_23 (from EARLY_CLK)
+ROUTE         2   e 0.896    SLICE_23.Q0 to    SLICE_50.B1 sampledTS_N
+CTOF_DEL    ---     0.408    SLICE_50.B1 to    SLICE_50.F1 SLICE_50
+ROUTE         3   e 0.896    SLICE_50.F1 to        2.PADDO ROM_BUFFER_OE_N_c
 DOPAD_DEL   ---     2.231        2.PADDO to          2.PAD ROM_CS_N
                   --------
                     4.798   (62.7% logic, 37.3% route), 3 logic levels.
@@ -380,7 +376,7 @@ FREQUENCY NET "HI_FREQ_TIMING_CLK"      |             |             |
 400.000000 MHz ;                        |  400.000 MHz|  500.000 MHz|   0  
                                         |             |             |
 FREQUENCY NET "EARLY_CLK" 50.000000 MHz |             |             |
-;                                       |   50.000 MHz|  321.647 MHz|   3  
+;                                       |   50.000 MHz|  353.982 MHz|   2  
                                         |             |             |
 FREQUENCY NET "CLK_c" 50.000000 MHz ;   |            -|            -|   0  
                                         |             |             |
@@ -393,7 +389,7 @@ CLOCK_TO_OUT PORT "RAM_CS_N" 6.000000   |             |             |
 ns CLKPORT "CLK" ;                      |     6.000 ns|    22.997 ns|   4 *
                                         |             |             |
 INPUT_SETUP PORT "TS_N" 7.000000 ns     |             |             |
-CLKPORT "CLK" ;                         |     7.000 ns|   -12.961 ns|   3  
+CLKPORT "CLK" ;                         |     7.000 ns|   -14.265 ns|   2  
                                         |             |             |
 CLOCK_TO_OUT PORT "ROM_CS_N" 6.000000   |             |             |
 ns CLKPORT "CLK" ;                      |     6.000 ns|    21.693 ns|   3 *
@@ -406,13 +402,19 @@ ns CLKPORT "CLK" ;                      |     6.000 ns|    21.693 ns|   3 *
 ----------------------------------------------------------------------------
 Critical Nets                           |   Loads|  Errors| % of total
 ----------------------------------------------------------------------------
-RAM_CS_N_c                              |       1|       7|     70.00%
+RAM_CS_N_c                              |       1|      12|     80.00%
                                         |        |        |
-INT_RAM_CS_N_N_24                       |       1|       3|     30.00%
+RAM_OE_N_N_28                           |       2|       8|     53.33%
                                         |        |        |
-INT_RAM_LINE_CS_N_N_25                  |       2|       3|     30.00%
+n6                                      |       1|       4|     26.67%
                                         |        |        |
-ROM_BUFFER_OE_N_c                       |       3|       3|     30.00%
+n603                                    |       2|       4|     26.67%
+                                        |        |        |
+ROM_BUFFER_OE_N_c                       |       3|       3|     20.00%
+                                        |        |        |
+CS3                                     |       1|       2|     13.33%
+                                        |        |        |
+CS1                                     |       1|       2|     13.33%
                                         |        |        |
 ----------------------------------------------------------------------------
 
@@ -425,14 +427,14 @@ Found 4 clocks:
 Clock Domain: u_ZenPLL/CLKOP   Source: u_ZenPLL/PLLInst_0.CLKOP   Loads: 1
    No transfer within this clock domain is found
 
-Clock Domain: HI_FREQ_TIMING_CLK   Source: u_ZenPLL/PLLInst_0.CLKOS3   Loads: 17
+Clock Domain: HI_FREQ_TIMING_CLK   Source: u_ZenPLL/PLLInst_0.CLKOS3   Loads: 31
    Covered under: FREQUENCY NET "HI_FREQ_TIMING_CLK" 400.000000 MHz ;
 
    Data transfers from:
    Clock Domain: EARLY_CLK   Source: u_ZenPLL/PLLInst_0.CLKOS
-      Covered under: FREQUENCY NET "HI_FREQ_TIMING_CLK" 400.000000 MHz ;   Transfers: 3
+      Covered under: FREQUENCY NET "HI_FREQ_TIMING_CLK" 400.000000 MHz ;   Transfers: 9
 
-Clock Domain: EARLY_CLK   Source: u_ZenPLL/PLLInst_0.CLKOS   Loads: 5
+Clock Domain: EARLY_CLK   Source: u_ZenPLL/PLLInst_0.CLKOS   Loads: 8
    Covered under: FREQUENCY NET "EARLY_CLK" 50.000000 MHz ;
 
 Clock Domain: CLK_c   Source: CLK.PAD   Loads: 1
@@ -442,14 +444,14 @@ Clock Domain: CLK_c   Source: CLK.PAD   Loads: 1
 <A name="mtw1_set_ts"></A><B><U><big>Timing summary (Setup):</big></U></B>
 ---------------
 
-Timing errors: 10  Score: 71238
-Cumulative negative slack: 71238
+Timing errors: 15  Score: 86474
+Cumulative negative slack: 86474
 
-Constraints cover 57 paths, 4 nets, and 95 connections (62.91% coverage)
+Constraints cover 96 paths, 4 nets, and 158 connections (74.18% coverage)
 
 --------------------------------------------------------------------------------
 <A name="Map_Twr_hold"></A><B><U><big>Lattice TRACE Report - Hold, Version Diamond (64-bit) 3.14.0.75.2</big></U></B>
-Mon Dec 28 14:25:34 2026
+Tue Dec 29 18:40:04 2026
 
 Copyright (c) 1991-1994 by NeoCAD Inc. All rights reserved.
 Copyright (c) 1995 AT&T Corp.   All rights reserved.
@@ -468,9 +470,9 @@ Report level:    verbose report, limited to 1 item per preference
 
 <A name="mtw1_hold_ps"></A><B><U><big>Preference Summary</big></U></B>
 
-<LI><A href='#map_twr_pref_1_0' Target='right'>FREQUENCY NET "HI_FREQ_TIMING_CLK" 400.000000 MHz (0 errors)</A></LI>            34 items scored, 0 timing errors detected.
+<LI><A href='#map_twr_pref_1_0' Target='right'>FREQUENCY NET "HI_FREQ_TIMING_CLK" 400.000000 MHz (0 errors)</A></LI>            65 items scored, 0 timing errors detected.
 
-<LI><A href='#map_twr_pref_1_1' Target='right'>FREQUENCY NET "EARLY_CLK" 50.000000 MHz (0 errors)</A></LI>            8 items scored, 0 timing errors detected.
+<LI><A href='#map_twr_pref_1_1' Target='right'>FREQUENCY NET "EARLY_CLK" 50.000000 MHz (0 errors)</A></LI>            10 items scored, 0 timing errors detected.
 
 <LI><A href='#map_twr_pref_1_2' Target='right'>FREQUENCY NET "CLK_c" 50.000000 MHz (0 errors)</A></LI>            0 items scored, 0 timing errors detected.
 
@@ -478,10 +480,10 @@ Report level:    verbose report, limited to 1 item per preference
 
 <LI><A href='#map_twr_pref_1_4' Target='right'>FREQUENCY PORT "CLK" 50.000000 MHz (0 errors)</A></LI>            0 items scored, 0 timing errors detected.
 
-<LI><A href='#map_twr_pref_1_5' Target='right'>CLOCK_TO_OUT PORT "RAM_CS_N" 6.000000 ns CLKPORT "CLK" (0 errors)</A></LI>            7 items scored, 0 timing errors detected.
+<LI><A href='#map_twr_pref_1_5' Target='right'>CLOCK_TO_OUT PORT "RAM_CS_N" 6.000000 ns CLKPORT "CLK" (0 errors)</A></LI>            12 items scored, 0 timing errors detected.
 
-<FONT COLOR=red><LI><A href='#map_twr_pref_1_6' Target='right'><FONT COLOR=red>INPUT_SETUP PORT "TS_N" 7.000000 ns CLKPORT "CLK" (5 errors)</FONT></A></LI>
-</FONT>            5 items scored, 5 timing errors detected.
+<FONT COLOR=red><LI><A href='#map_twr_pref_1_6' Target='right'><FONT COLOR=red>INPUT_SETUP PORT "TS_N" 7.000000 ns CLKPORT "CLK" (6 errors)</FONT></A></LI>
+</FONT>            6 items scored, 6 timing errors detected.
 
 <LI><A href='#map_twr_pref_1_7' Target='right'>CLOCK_TO_OUT PORT "ROM_CS_N" 6.000000 ns CLKPORT "CLK" (0 errors)</A></LI>            3 items scored, 0 timing errors detected.
 
@@ -506,7 +508,7 @@ VCCIO Voltage:
 
 ================================================================================
 <A name="map_twr_pref_1_0"></A>Preference: FREQUENCY NET "HI_FREQ_TIMING_CLK" 400.000000 MHz ;
-            34 items scored, 0 timing errors detected.
+            65 items scored, 0 timing errors detected.
 --------------------------------------------------------------------------------
 
 
@@ -514,31 +516,31 @@ Passed: The following path meets requirements by 0.351ns
 
  Logical Details:  Cell type  Pin type       Cell/ASIC name  (clock net +/-)
 
-   Source:         FF         Q              u_ramdelay/delay__0_i6  (from HI_FREQ_TIMING_CLK +)
-   Destination:    FF         Data in        u_ramdelay/delay__0_i7  (to HI_FREQ_TIMING_CLK +)
+   Source:         FF         Q              u_ramdelay/delay__0_i1  (from HI_FREQ_TIMING_CLK +)
+   Destination:    FF         Data in        u_ramdelay/delay__0_i2  (to HI_FREQ_TIMING_CLK +)
 
    Delay:               0.332ns  (40.1% logic, 59.9% route), 1 logic levels.
 
  Constraint Details:
 
-      0.332ns physical path delay SLICE_27 to SLICE_27 meets
+      0.332ns physical path delay SLICE_11 to SLICE_11 meets
      -0.019ns M_HLD and
       0.000ns delay constraint requirement (totaling -0.019ns) by 0.351ns
 
  Physical Path Details:
 
-      Data path SLICE_27 to SLICE_27:
+      Data path SLICE_11 to SLICE_11:
 
    Name    Fanout   Delay (ns)          Site               Resource
-REG_DEL     ---     0.133   SLICE_27.CLK to    SLICE_27.Q0 SLICE_27 (from HI_FREQ_TIMING_CLK)
-ROUTE         1   e 0.199    SLICE_27.Q0 to    SLICE_27.M1 u_ramdelay/TAP_5 (to HI_FREQ_TIMING_CLK)
+REG_DEL     ---     0.133   SLICE_11.CLK to    SLICE_11.Q0 SLICE_11 (from HI_FREQ_TIMING_CLK)
+ROUTE         2   e 0.199    SLICE_11.Q0 to    SLICE_11.M1 ramTap_0 (to HI_FREQ_TIMING_CLK)
                   --------
                     0.332   (40.1% logic, 59.9% route), 1 logic levels.
 
 
 ================================================================================
 <A name="map_twr_pref_1_1"></A>Preference: FREQUENCY NET "EARLY_CLK" 50.000000 MHz ;
-            8 items scored, 0 timing errors detected.
+            10 items scored, 0 timing errors detected.
 --------------------------------------------------------------------------------
 
 
@@ -546,24 +548,24 @@ Passed: The following path meets requirements by 0.667ns
 
  Logical Details:  Cell type  Pin type       Cell/ASIC name  (clock net +/-)
 
-   Source:         FF         Q              previousTS_N_73  (from EARLY_CLK +)
-   Destination:    FF         Data in        prevTS_2_N_77  (to EARLY_CLK +)
+   Source:         FF         Q              prevTS_1_N_103  (from EARLY_CLK +)
+   Destination:    FF         Data in        prevTS_2_N_104  (to EARLY_CLK +)
 
    Delay:               0.648ns  (20.5% logic, 79.5% route), 1 logic levels.
 
  Constraint Details:
 
-      0.648ns physical path delay SLICE_0 to SLICE_6 meets
+      0.648ns physical path delay SLICE_1 to SLICE_13 meets
      -0.019ns M_HLD and
       0.000ns delay constraint requirement (totaling -0.019ns) by 0.667ns
 
  Physical Path Details:
 
-      Data path SLICE_0 to SLICE_6:
+      Data path SLICE_1 to SLICE_13:
 
    Name    Fanout   Delay (ns)          Site               Resource
-REG_DEL     ---     0.133    SLICE_0.CLK to     SLICE_0.Q1 SLICE_0 (from EARLY_CLK)
-ROUTE         4   e 0.515     SLICE_0.Q1 to     SLICE_6.M1 previousTS_N (to EARLY_CLK)
+REG_DEL     ---     0.133    SLICE_1.CLK to     SLICE_1.Q0 SLICE_1 (from EARLY_CLK)
+ROUTE         4   e 0.515     SLICE_1.Q0 to    SLICE_13.M1 prevTS_1_N (to EARLY_CLK)
                   --------
                     0.648   (20.5% logic, 79.5% route), 1 logic levels.
 
@@ -588,36 +590,36 @@ ROUTE         4   e 0.515     SLICE_0.Q1 to     SLICE_6.M1 previousTS_N (to EARL
 
 ================================================================================
 <A name="map_twr_pref_1_5"></A>Preference: CLOCK_TO_OUT PORT "RAM_CS_N" 6.000000 ns CLKPORT "CLK" ;
-            7 items scored, 0 timing errors detected.
+            12 items scored, 0 timing errors detected.
 --------------------------------------------------------------------------------
 
 
-Passed:  The following path meets requirements by 4.520ns
+Passed:  The following path meets requirements by 5.136ns
 
  Logical Details:  Cell type  Pin type       Cell/ASIC name  (clock net +/-)
 
    Source:         FF         Q              u_ramdelay/delay__0_i1  (from HI_FREQ_TIMING_CLK +)
    Destination:    Port       Pad            RAM_CS_N
 
-   Data Path Delay:     2.000ns  (48.5% logic, 51.5% route), 3 logic levels.
+   Data Path Delay:     2.616ns  (40.9% logic, 59.1% route), 4 logic levels.
 
    Clock Path Delay:    2.719ns  (62.1% logic, 37.9% route), 2 logic levels.
 
  Constraint Details:
-      2.719ns delay CLK to SLICE_7 less
+      2.719ns delay CLK to SLICE_11 less
       0.199ns feedback compensation and
-      2.000ns delay SLICE_7 to RAM_CS_N (totaling 4.520ns) meets
-      0.000ns hold offset CLK to RAM_CS_N by 4.520ns
+      2.616ns delay SLICE_11 to RAM_CS_N (totaling 5.136ns) meets
+      0.000ns hold offset CLK to RAM_CS_N by 5.136ns
 
  Physical Path Details:
 
-      Clock path CLK to SLICE_7:
+      Clock path CLK to SLICE_11:
 
    Name    Fanout   Delay (ns)          Site               Resource
 PADI_DEL    ---     0.439         92.PAD to       92.PADDI CLK
 ROUTE         1   e 0.515       92.PADDI to *LLInst_0.CLKI CLK_c
 CLKI2OS3_D  ---     1.250 *LLInst_0.CLKI to *Inst_0.CLKOS3 u_ZenPLL/PLLInst_0
-ROUTE        17   e 0.515 *Inst_0.CLKOS3 to    SLICE_7.CLK HI_FREQ_TIMING_CLK
+ROUTE        31   e 0.515 *Inst_0.CLKOS3 to   SLICE_11.CLK HI_FREQ_TIMING_CLK
                   --------
                     2.719   (62.1% logic, 37.9% route), 2 logic levels.
 
@@ -629,23 +631,25 @@ ROUTE         1   e 0.199 *LInst_0.CLKOP to *LInst_0.CLKFB u_ZenPLL/CLKOP
                   --------
                     0.199   (0.0% logic, 100.0% route), 1 logic levels.
 
-      Data path SLICE_7 to RAM_CS_N:
+      Data path SLICE_11 to RAM_CS_N:
 
    Name    Fanout   Delay (ns)          Site               Resource
-REG_DEL     ---     0.133    SLICE_7.CLK to     SLICE_7.Q0 SLICE_7 (from HI_FREQ_TIMING_CLK)
-ROUTE         3   e 0.515     SLICE_7.Q0 to    SLICE_32.A0 ramTap_0
-CTOF_DEL    ---     0.101    SLICE_32.A0 to    SLICE_32.F0 SLICE_32
-ROUTE         1   e 0.515    SLICE_32.F0 to      127.PADDO RAM_CS_N_c
+REG_DEL     ---     0.133   SLICE_11.CLK to    SLICE_11.Q0 SLICE_11 (from HI_FREQ_TIMING_CLK)
+ROUTE         2   e 0.515    SLICE_11.Q0 to    SLICE_48.A0 ramTap_0
+CTOF_DEL    ---     0.101    SLICE_48.A0 to    SLICE_48.F0 SLICE_48
+ROUTE         2   e 0.515    SLICE_48.F0 to    SLICE_49.A0 n603
+CTOF_DEL    ---     0.101    SLICE_49.A0 to    SLICE_49.F0 SLICE_49
+ROUTE         1   e 0.515    SLICE_49.F0 to      127.PADDO RAM_CS_N_c
 DOPAD_DEL   ---     0.736      127.PADDO to        127.PAD RAM_CS_N
                   --------
-                    2.000   (48.5% logic, 51.5% route), 3 logic levels.
+                    2.616   (40.9% logic, 59.1% route), 4 logic levels.
 
-Report:    4.520ns is the maximum offset for this preference.
+Report:    5.136ns is the maximum offset for this preference.
 
 
 ================================================================================
 <A name="map_twr_pref_1_6"></A>Preference: INPUT_SETUP PORT "TS_N" 7.000000 ns CLKPORT "CLK" ;
-            5 items scored, 5 timing errors detected.
+            6 items scored, 6 timing errors detected.
 --------------------------------------------------------------------------------
 
 
@@ -654,7 +658,7 @@ Error:  The following path exceeds requirements by 14.687ns
  Logical Details:  Cell type  Pin type       Cell/ASIC name  (clock net +/-)
 
    Source:         Port       Pad            TS_N
-   Destination:    FF         Data in        previousTS_N_73  (to EARLY_CLK +)
+   Destination:    FF         Data in        sampledTS_N_99  (to EARLY_CLK +)
 
    Min Data Path Delay:     0.954ns  (46.0% logic, 54.0% route), 1 logic levels.
 
@@ -662,29 +666,29 @@ Error:  The following path exceeds requirements by 14.687ns
 
  Constraint Details:
 
-      0.954ns delay TS_N to SLICE_0 plus
+      0.954ns delay TS_N to SLICE_23 plus
       0.000ns hold offset TS_N to CLK (totaling 0.954ns) violates
-     15.859ns delay CLK to SLICE_0 less
+     15.859ns delay CLK to SLICE_23 less
       0.199ns feedback compensation plus
      -0.019ns M_HLD requirement (totaling 15.641ns) by 14.687ns
 
  Physical Path Details:
 
-      Data path TS_N to SLICE_0:
+      Data path TS_N to SLICE_23:
 
    Name    Fanout   Delay (ns)          Site               Resource
 PADI_DEL    ---     0.439          1.PAD to        1.PADDI TS_N
-ROUTE         4   e 0.515        1.PADDI to     SLICE_0.M1 TS_N_c (to EARLY_CLK)
+ROUTE         6   e 0.515        1.PADDI to    SLICE_23.M0 TS_N_c (to EARLY_CLK)
                   --------
                     0.954   (46.0% logic, 54.0% route), 1 logic levels.
 
-      Clock path CLK to SLICE_0:
+      Clock path CLK to SLICE_23:
 
    Name    Fanout   Delay (ns)          Site               Resource
 PADI_DEL    ---     0.454         92.PAD to       92.PADDI CLK
 ROUTE         1   e 0.515       92.PADDI to *LLInst_0.CLKI CLK_c
 CLKI2OS_DE  ---    14.375 *LLInst_0.CLKI to *LInst_0.CLKOS u_ZenPLL/PLLInst_0
-ROUTE         5   e 0.515 *LInst_0.CLKOS to    SLICE_0.CLK EARLY_CLK
+ROUTE         8   e 0.515 *LInst_0.CLKOS to   SLICE_23.CLK EARLY_CLK
                   --------
                    15.859   (93.5% logic, 6.5% route), 2 logic levels.
 
@@ -709,7 +713,7 @@ Passed:  The following path meets requirements by 4.520ns
 
  Logical Details:  Cell type  Pin type       Cell/ASIC name  (clock net +/-)
 
-   Source:         FF         Q              romEnd_82  (from HI_FREQ_TIMING_CLK +)
+   Source:         FF         Q              romEnd_110  (from HI_FREQ_TIMING_CLK +)
    Destination:    Port       Pad            ROM_CS_N
 
    Data Path Delay:     2.000ns  (48.5% logic, 51.5% route), 3 logic levels.
@@ -717,20 +721,20 @@ Passed:  The following path meets requirements by 4.520ns
    Clock Path Delay:    2.719ns  (62.1% logic, 37.9% route), 2 logic levels.
 
  Constraint Details:
-      2.719ns delay CLK to SLICE_10 less
+      2.719ns delay CLK to SLICE_14 less
       0.199ns feedback compensation and
-      2.000ns delay SLICE_10 to ROM_CS_N (totaling 4.520ns) meets
+      2.000ns delay SLICE_14 to ROM_CS_N (totaling 4.520ns) meets
       0.000ns hold offset CLK to ROM_CS_N by 4.520ns
 
  Physical Path Details:
 
-      Clock path CLK to SLICE_10:
+      Clock path CLK to SLICE_14:
 
    Name    Fanout   Delay (ns)          Site               Resource
 PADI_DEL    ---     0.439         92.PAD to       92.PADDI CLK
 ROUTE         1   e 0.515       92.PADDI to *LLInst_0.CLKI CLK_c
 CLKI2OS3_D  ---     1.250 *LLInst_0.CLKI to *Inst_0.CLKOS3 u_ZenPLL/PLLInst_0
-ROUTE        17   e 0.515 *Inst_0.CLKOS3 to   SLICE_10.CLK HI_FREQ_TIMING_CLK
+ROUTE        31   e 0.515 *Inst_0.CLKOS3 to   SLICE_14.CLK HI_FREQ_TIMING_CLK
                   --------
                     2.719   (62.1% logic, 37.9% route), 2 logic levels.
 
@@ -742,13 +746,13 @@ ROUTE         1   e 0.199 *LInst_0.CLKOP to *LInst_0.CLKFB u_ZenPLL/CLKOP
                   --------
                     0.199   (0.0% logic, 100.0% route), 1 logic levels.
 
-      Data path SLICE_10 to ROM_CS_N:
+      Data path SLICE_14 to ROM_CS_N:
 
    Name    Fanout   Delay (ns)          Site               Resource
-REG_DEL     ---     0.133   SLICE_10.CLK to    SLICE_10.Q0 SLICE_10 (from HI_FREQ_TIMING_CLK)
-ROUTE         1   e 0.515    SLICE_10.Q0 to    SLICE_27.C0 romEnd
-CTOF_DEL    ---     0.101    SLICE_27.C0 to    SLICE_27.F0 SLICE_27
-ROUTE         3   e 0.515    SLICE_27.F0 to        2.PADDO ROM_BUFFER_OE_N_c
+REG_DEL     ---     0.133   SLICE_14.CLK to    SLICE_14.Q0 SLICE_14 (from HI_FREQ_TIMING_CLK)
+ROUTE         1   e 0.515    SLICE_14.Q0 to    SLICE_50.C1 romEnd
+CTOF_DEL    ---     0.101    SLICE_50.C1 to    SLICE_50.F1 SLICE_50
+ROUTE         3   e 0.515    SLICE_50.F1 to        2.PADDO ROM_BUFFER_OE_N_c
 DOPAD_DEL   ---     0.736        2.PADDO to          2.PAD ROM_CS_N
                   --------
                     2.000   (48.5% logic, 51.5% route), 3 logic levels.
@@ -775,7 +779,7 @@ FREQUENCY NET "u_ZenPLL/CLKOP"          |             |             |
 FREQUENCY PORT "CLK" 50.000000 MHz ;    |            -|            -|   0  
                                         |             |             |
 CLOCK_TO_OUT PORT "RAM_CS_N" 6.000000   |             |             |
-ns CLKPORT "CLK" ;                      |     0.000 ns|     4.520 ns|   3  
+ns CLKPORT "CLK" ;                      |     0.000 ns|     5.136 ns|   4  
                                         |             |             |
 INPUT_SETUP PORT "TS_N" 7.000000 ns     |             |             |
 CLKPORT "CLK" ;                         |     0.000 ns|    14.687 ns|   1 *
@@ -791,15 +795,13 @@ ns CLKPORT "CLK" ;                      |     0.000 ns|     4.520 ns|   3
 ----------------------------------------------------------------------------
 Critical Nets                           |   Loads|  Errors| % of total
 ----------------------------------------------------------------------------
-TS_N_c                                  |       4|       5|    100.00%
+TS_N_c                                  |       6|       6|    100.00%
                                         |        |        |
-INT_CLA_N_35                            |       2|       2|     40.00%
+INT_CLA_N_18                            |       1|       1|     16.67%
                                         |        |        |
-INT_CLA_N_7                             |       1|       1|     20.00%
+n601                                    |       1|       1|     16.67%
                                         |        |        |
-INT_RAM_LINE_CS_FROM_TS_N_N_33          |       1|       1|     20.00%
-                                        |        |        |
-TS_N_N_11                               |       1|       1|     20.00%
+TS_N_N_22                               |       1|       1|     16.67%
                                         |        |        |
 ----------------------------------------------------------------------------
 
@@ -812,14 +814,14 @@ Found 4 clocks:
 Clock Domain: u_ZenPLL/CLKOP   Source: u_ZenPLL/PLLInst_0.CLKOP   Loads: 1
    No transfer within this clock domain is found
 
-Clock Domain: HI_FREQ_TIMING_CLK   Source: u_ZenPLL/PLLInst_0.CLKOS3   Loads: 17
+Clock Domain: HI_FREQ_TIMING_CLK   Source: u_ZenPLL/PLLInst_0.CLKOS3   Loads: 31
    Covered under: FREQUENCY NET "HI_FREQ_TIMING_CLK" 400.000000 MHz ;
 
    Data transfers from:
    Clock Domain: EARLY_CLK   Source: u_ZenPLL/PLLInst_0.CLKOS
-      Covered under: FREQUENCY NET "HI_FREQ_TIMING_CLK" 400.000000 MHz ;   Transfers: 3
+      Covered under: FREQUENCY NET "HI_FREQ_TIMING_CLK" 400.000000 MHz ;   Transfers: 9
 
-Clock Domain: EARLY_CLK   Source: u_ZenPLL/PLLInst_0.CLKOS   Loads: 5
+Clock Domain: EARLY_CLK   Source: u_ZenPLL/PLLInst_0.CLKOS   Loads: 8
    Covered under: FREQUENCY NET "EARLY_CLK" 50.000000 MHz ;
 
 Clock Domain: CLK_c   Source: CLK.PAD   Loads: 1
@@ -829,19 +831,19 @@ Clock Domain: CLK_c   Source: CLK.PAD   Loads: 1
 <A name="mtw1_hold_ts"></A><B><U><big>Timing summary (Hold):</big></U></B>
 ---------------
 
-Timing errors: 5  Score: 72193
-Cumulative negative slack: 72193
+Timing errors: 6  Score: 87758
+Cumulative negative slack: 87758
 
-Constraints cover 57 paths, 4 nets, and 95 connections (62.91% coverage)
+Constraints cover 96 paths, 4 nets, and 158 connections (74.18% coverage)
 
 
 
 <A name="mtw1_ts"></A><B><U><big>Timing summary (Setup and Hold):</big></U></B>
 ---------------
 
-Timing errors: 10 (setup), 5 (hold)
-Score: 71238 (setup), 72193 (hold)
-Cumulative negative slack: 143431 (71238+72193)
+Timing errors: 15 (setup), 6 (hold)
+Score: 86474 (setup), 87758 (hold)
+Cumulative negative slack: 174232 (86474+87758)
 --------------------------------------------------------------------------------
 
 --------------------------------------------------------------------------------

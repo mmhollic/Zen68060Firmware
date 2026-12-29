@@ -40,6 +40,9 @@
 "C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/ZenRAM_Line_CS_TA.v"
 "C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/efb.v"
 "C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/ZenDelayLine.v"
+"C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/ZenLineShift.v"
+"C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/ZenLineShiftTA.v"
+"C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/ZenDelayLineTA.v"
 -top ZenMainLogic
 
 

@@ -32,7 +32,7 @@ module ZenPLL (CLKI, RST, CLKOP, CLKOS, CLKOS2, CLKOS3, LOCK)/* synthesis NGD_DR
     defparam PLLInst_0.PLL_USE_WB = "DISABLED" ;
     defparam PLLInst_0.CLKOS3_FPHASE = 4 ;
     defparam PLLInst_0.CLKOS3_CPHASE = 0 ;
-    defparam PLLInst_0.CLKOS2_FPHASE = 2 ;
+    defparam PLLInst_0.CLKOS2_FPHASE = 1 ;
     defparam PLLInst_0.CLKOS2_CPHASE = 2 ;
     defparam PLLInst_0.CLKOS_FPHASE = 6 ;
     defparam PLLInst_0.CLKOS_CPHASE = 12 ;

@@ -11,7 +11,7 @@ Performance Hardware Data Status:   Final          Version 36.4.
 // Package: TQFP144
 // ncd File: zen68060firmware_impl1.ncd
 // Version: Diamond (64-bit) 3.14.0.75.2
-// Written on Mon Dec 28 14:25:44 2026
+// Written on Tue Dec 29 18:40:19 2026
 // M: Minimum Performance Grade
 // iotiming Zen68060Firmware_impl1.ncd Zen68060Firmware_impl1.prf -gui -msgset C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/promote.xml
 
@@ -23,30 +23,31 @@ Worst Case Results across Performance Grades (M, 6):
 
 Port  Clock Edge  Setup Performance_Grade  Hold Performance_Grade
 ----------------------------------------------------------------------
-A[23] CLK   R     1.814      6       1.204     M
-A[24] CLK   R     0.842      6       1.470     M
-A[25] CLK   R     0.842      6       1.491     M
-A[26] CLK   R     1.155      6       1.481     M
-A[27] CLK   R    -0.272      6       2.127     6
-A[28] CLK   R    -0.789      6       2.935     6
-A[29] CLK   R     1.201      6       1.449     M
-A[30] CLK   R     0.762      6       1.521     M
-A[31] CLK   R     1.963      6       1.229     M
-RW_IN CLK   R   -13.806      6      14.672     6
-SIZ0  CLK   R    -0.318      6      14.658     M
-SIZ1  CLK   R    -0.587      6      14.573     M
-TS_N  CLK   R   -13.342      6      15.722     6
+A[23] CLK   R   -11.110      6      14.295     M
+A[24] CLK   R   -11.976      6      14.498     M
+A[25] CLK   R   -12.251      6      14.570     M
+A[26] CLK   R   -12.120      6      14.693     M
+A[27] CLK   R   -13.649      6      15.248     6
+A[28] CLK   R   -14.570      M      15.862     6
+A[29] CLK   R   -12.633      6      14.920     6
+A[30] CLK   R   -13.128      6      15.177     6
+A[31] CLK   R   -12.673      6      14.891     6
+RW_IN CLK   R   -13.857      6      14.722     6
+SIZ0  CLK   R    -1.159      6      15.375     6
+SIZ1  CLK   R    -1.270      6      15.050     6
+TS_N  CLK   R   -13.609      6      15.535     6
 
 
 // Clock to Output Delay
 
 Port            Clock Edge  Max_Delay Performance_Grade  Min_Delay Performance_Grade
 ------------------------------------------------------------------------
-CLA_N           CLK   R    26.050         6       18.506          M
-RAM_CS_N        CLK   R    24.353         6        4.487          M
-RAM_OE_N        CLK   R    23.212         6        4.352          M
-ROM_BUFFER_OE_N CLK   R    26.576         6        5.526          M
-ROM_CS_N        CLK   R    23.913         6        4.535          M
-ROM_OE_N        CLK   R    26.698         6        5.496          M
-TA_N            CLK   R    25.225         6        4.382          M
+CLA_N           CLK   R    26.106         6       18.501          M
+RAM_CS_N        CLK   R    24.531         6        4.642          M
+RAM_OE_N        CLK   R    24.019         6        4.430          M
+ROM_BUFFER_OE_N CLK   R    26.243         6        5.527          M
+ROM_CS_N        CLK   R    23.580         6        4.536          M
+ROM_OE_N        CLK   R    25.969         6        5.324          M
+TA_N            CLK   R    24.762         6        4.673          M
 WARNING: you must also run trce with hold speed: 6
+WARNING: you must also run trce with setup speed: M

@@ -1,5 +1,5 @@
 module ZenDelayLine #(
-    parameter STEPS = 31
+    parameter STEPS = 16
 )(
     input wire CLK400,
     input wire IN,
