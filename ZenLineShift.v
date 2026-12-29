@@ -11,13 +11,7 @@ module ZenLineShift #(
     reg [STEPS-1:0] delay = PRESET;
 	reg [STEPS-1:0] count = COUNT_PRESET;    
 	always @(posedge CLK400)
-    begin
-		if (START&count[31])
-		begin
-			delay <= PRESET;	
-			count <= {COUNT_PRESET[STEPS-2:0], 1'b1};
-		end
-		
+    begin		
         if (!count[31])
 		begin
 			delay <= {delay[STEPS-2:0], 1'b1};
@@ -25,6 +19,14 @@ module ZenLineShift #(
 		end
 				
     end
+	always @(negedge CLK400)
+	begin
+		if (START&count[31])
+		begin
+			delay <= PRESET;	
+			count <= {COUNT_PRESET[STEPS-2:0], 1'b1};
+		end
+	end
 
     assign TAP = delay;
 

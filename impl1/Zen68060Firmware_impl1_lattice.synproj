@@ -43,6 +43,7 @@
 "C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/ZenLineShift.v"
 "C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/ZenLineShiftTA.v"
 "C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/ZenDelayLineTA.v"
+"C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/ZenShiftRotate.v"
 -top ZenMainLogic
 
 

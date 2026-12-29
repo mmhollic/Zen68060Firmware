@@ -42,9 +42,7 @@ module ZenMainLogic(
 
 	
 	
-	/******************************** Memory decoding **********************************/
-	
-		
+	/******************************** Memory decoding **********************************/		
 	wire RAM_CS_ADDR;
 	wire ROM_CS_ADDR;
 	wire RAM_TA_N;
@@ -92,10 +90,11 @@ module ZenMainLogic(
 		sampledRW <= RW_IN;
 		ramTrigger <= !TS_N;
 		sampledTS_N <= TS_N;
+		// CLA is active just for the first three dwords
+		INT_CLA <= (!TS_N|!prevTS_1_N|!prevTS_2_N)&LINEwire;
 		
 		// romTrigger is active for two cycles, indicated by TS_N and previous TS_N
 		romTrigger <= (!TS_N)|(!sampledTS_N);
-		sampledTS_N <= TS_N;
 		sampledRAM_CS_ADDR = RAM_CS_ADDR;
 		sampledROM_CS_ADDR = ROM_CS_ADDR;
 
@@ -108,15 +107,12 @@ module ZenMainLogic(
 		// The last segment of TA for Line has to be shorter than the prevTS's
 		ramLineTrigger <= !prevTS_3_N;
 		// This is active during the first three bytes of the LINE, then the tap takes over
-		sampledTS123 <= !TS_N|!prevTS_1_N|!prevTS_2_N|!prevTS_3_N;
-		// CLA is active just for the first three bytes
-		INT_CLA <= ((!TS_N)|(!prevTS_1_N)|(!prevTS_2_N))&LINEwire;
-		
+		sampledTS123 <= !TS_N|!prevTS_1_N|!prevTS_2_N|!prevTS_3_N;		
 	end
 	
 	
-	wire [15:0] ramTap;
-	ZenDelayLine u_ramdelay (
+	wire [7:0] ramTap;
+	ZenDelayLineTA u_ramdelay (
 		.CLK400(HI_FREQ_TIMING_CLK),
 		.IN(ramTrigger&sampledRAM_CS_ADDR&!LINEwire),
 		.TAP(ramTap)
@@ -136,62 +132,35 @@ module ZenMainLogic(
 		.TAP(ramLineTapTA)
 	);
 	
-	wire [7:0] ramLineTapCS1;
-	wire CS1;
-	assign CS1 = (ramLineTapCS1[0] & !ramLineTapCS1[6]);
-	ZenDelayLineTA u_ramdelayCS1 (
-		.CLK400(HI_FREQ_TIMING_CLK),
-		.IN(!prevTS_1_N),
-		.TAP(ramLineTapCS1)
-	);
-	
-	wire [7:0] ramLineTapCS2;
-	wire CS2;
-	assign CS2 = (ramLineTapCS2[0] & !ramLineTapCS2[6]);
-	ZenDelayLineTA u_ramdelayCS2 (
-		.CLK400(HI_FREQ_TIMING_CLK),
-		.IN(!prevTS_2_N),
-		.TAP(ramLineTapCS2)
-	);
-	
-	wire [7:0] ramLineTapCS3;
-	wire CS3;
-	assign CS3 = (ramLineTapCS3[0] & !ramLineTapCS3[6]);
-	ZenDelayLineTA u_ramdelayCS3 (
-		.CLK400(HI_FREQ_TIMING_CLK),
-		.IN(!prevTS_3_N),
-		.TAP(ramLineTapCS3)
-	);
-	
-	wire [7:0] ramLineTapCS4;
-	wire CS4;
-	assign CS4 = (ramLineTapCS4[0] & !ramLineTapCS4[6]);
-	ZenDelayLineTA u_ramdelayCS4 (
-		.CLK400(HI_FREQ_TIMING_CLK),
-		.IN(!prevTS_4_N),
-		.TAP(ramLineTapCS4)
-	);
-	
-
 	// Preserve the rising edge of tap 15, but advance
 	// its falling edge by one 400 MHz clock period.
 	reg romEnd = 1'b0;
-
 	always @(posedge HI_FREQ_TIMING_CLK)
 	begin
 		romEnd <= romTap[13] & romTap[14];
 	end
+	
+	// Line CS generator
+	wire [7:0] LineShift;
+	assign INT_RAM_LINE_CS_N = ((sampledRW?!sampledTS123:LineShift[7])|!RAM_CS_ADDR|!LINEwire);
+	ZenShiftRotate u_LineShift (
+	    .CLK400(HI_FREQ_TIMING_CLK),
+		.RUN(sampledTS123),
+		.TAP(LineShift)
+	);
 
-	assign INT_RAM_LINE_CS_N = !((CS1|CS2|CS3|CS4)&(RAM_CS_ADDR));
+	// TA connections
 	assign RAM_LINE_TA_N = !(((ramLineTapTA[0] & !ramLineTapTA[7])|sampledTS123) & (RAM_CS_ADDR&LINEwire));
-
+	assign RAM_TA_N = !((ramTap[1] & !ramTap[7]) & (RAM_CS_ADDR&!LINEwire));
+	assign ROM_TA_N = !((romTap[11] & !romTap[15]) & ROM_CS_ADDR);
+	
+	// OE connections
 	assign RAM_OE_N = sampledRW ? (LINEwire? INT_RAM_LINE_CS_N:INT_RAM_CS_N) : 1'b1;
 	assign ROM_OE_N = sampledRW ? INT_ROM_CS_N : 1'b1;
 	assign ROM_BUFFER_OE_N = INT_ROM_CS_N;
 
+	//CS connections
 	assign INT_RAM_CS_N = !(ramTap[0] & !(sampledRW ? ramTap[7] : ramTap[6]));
-	assign RAM_TA_N = !((ramTap[1] & !ramTap[7]) & (RAM_CS_ADDR&!LINEwire));
-	assign ROM_TA_N = !((romTap[11] & !romTap[15]) & ROM_CS_ADDR);
 	assign INT_ROM_CS_N =!((romTap[0] & !romEnd) |	(!sampledTS_N & ROM_CS_ADDR));
 
 	

@@ -3,77 +3,53 @@ Report for cell ZenMainLogic
    Instance path: ZenMainLogic
                      Cell usage:
                                   cell	      count    Res Usage(%)
-                                  SLIC	      40.00        100.0
-                                  LUT4	      32.00        100.0
+                                  SLIC	      30.00        100.0
+                                  LUT4	      27.00        100.0
                                  IOBUF	         24        100.0
-                                PFUREG	         74        100.0
+                                PFUREG	         53        100.0
 SUB MODULES
                                   cell	      count    SLC Usage(%)
+                        ZenShiftRotate	          1         6.7
+                      ZenAddressDecode	          1         4.7
                                 ZenPLL	          1         0.0
-                          ZenDelayLine	          1        19.8
-                     ZenDelayLineTA_U2	          1         7.5
-                     ZenDelayLineTA_U3	          1         4.8
-                       ZenDelayLine_U4	          1         5.4
-                     ZenDelayLineTA_U0	          1         7.9
-                     ZenDelayLineTA_U1	          1         7.9
-                        ZenDelayLineTA	          1         9.2
-                      ZenAddressDecode	          1         2.5
+                        ZenDelayLineTA	          1        12.2
+                     ZenDelayLineTA_U0	          1         9.4
+                          ZenDelayLine	          1        26.7
 ---------------------------------------------------
 Report for cell ZenDelayLine
    Instance path: ZenMainLogic/u_romdelay
                      Cell usage:
                                   cell	      count    Res Usage(%)
-                                  SLIC	       7.92        19.8
-                                PFUREG	         16        21.6
+                                  SLIC	       8.00        26.7
+                                PFUREG	         16        30.2
+---------------------------------------------------
+Report for cell ZenShiftRotate
+   Instance path: ZenMainLogic/u_LineShift
+                     Cell usage:
+                                  cell	      count    Res Usage(%)
+                                  SLIC	       2.00         6.7
+                                PFUREG	          8        15.1
 ---------------------------------------------------
 Report for cell ZenAddressDecode
    Instance path: ZenMainLogic/u_decode
                      Cell usage:
                                   cell	      count    Res Usage(%)
-                                  SLIC	       1.00         2.5
-                                  LUT4	       4.00        12.5
+                                  SLIC	       1.42         4.7
+                                  LUT4	       5.00        18.5
 ---------------------------------------------------
 Report for cell ZenDelayLineTA
    Instance path: ZenMainLogic/u_ramdelayTA
                      Cell usage:
                                   cell	      count    Res Usage(%)
-                                  SLIC	       3.67         9.2
-                                PFUREG	          8        10.8
+                                  SLIC	       3.67        12.2
+                                PFUREG	          8        15.1
 ---------------------------------------------------
 Report for cell ZenDelayLineTA_U0
-   Instance path: ZenMainLogic/u_ramdelayCS4
-                     Cell usage:
-                                  cell	      count    Res Usage(%)
-                                  SLIC	       3.17         7.9
-                                PFUREG	          7         9.5
----------------------------------------------------
-Report for cell ZenDelayLine_U4
    Instance path: ZenMainLogic/u_ramdelay
                      Cell usage:
                                   cell	      count    Res Usage(%)
-                                  SLIC	       2.17         5.4
-                                PFUREG	          8        10.8
----------------------------------------------------
-Report for cell ZenDelayLineTA_U3
-   Instance path: ZenMainLogic/u_ramdelayCS1
-                     Cell usage:
-                                  cell	      count    Res Usage(%)
-                                  SLIC	       1.92         4.8
-                                PFUREG	          7         9.5
----------------------------------------------------
-Report for cell ZenDelayLineTA_U2
-   Instance path: ZenMainLogic/u_ramdelayCS2
-                     Cell usage:
-                                  cell	      count    Res Usage(%)
-                                  SLIC	       3.00         7.5
-                                PFUREG	          7         9.5
----------------------------------------------------
-Report for cell ZenDelayLineTA_U1
-   Instance path: ZenMainLogic/u_ramdelayCS3
-                     Cell usage:
-                                  cell	      count    Res Usage(%)
-                                  SLIC	       3.17         7.9
-                                PFUREG	          7         9.5
+                                  SLIC	       2.83         9.4
+                                PFUREG	          8        15.1
 ---------------------------------------------------
 Report for cell ZenPLL
    Instance path: ZenMainLogic/u_ZenPLL
