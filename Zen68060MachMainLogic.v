@@ -124,7 +124,7 @@ module ZenMainLogic(
 		.IN(ramTrigger&RAM_SELECTED),
 		.TAP(ramTap)
 	);
-	assign INT_RAM_CS_N = !((ramTap[0] & !(sampledRW ? ramTap[6] : ramTap[5]))&RAM_SELECTED);
+	assign INT_RAM_CS_N = !(((ramTap[0] & !(sampledRW ? ramTap[6] : ramTap[5]))|!TS_N)&RAM_SELECTED);
 	assign RAM_TA_N = !((ramTap[0] & !ramTap[7]) & RAM_SELECTED);
 	assign RAM_OE_N = sampledRW ? (RAM_LINE_SELECTED? INT_RAM_LINE_CS_N:INT_RAM_CS_N) : 1'b1;
 	
@@ -132,11 +132,11 @@ module ZenMainLogic(
 	
 	// ****************** RAM LINE CS and TA ********************//
 	// Line CS generator
-	wire [7:0] LineShift;
-	assign INT_RAM_LINE_CS_N = ((sampledRW?!sampledTS123RamLine:LineShift[6])|!RAM_LINE_SELECTED);
+	wire [37:0] LineShift;
+	assign INT_RAM_LINE_CS_N = ((sampledRW?!sampledTS123RamLine:LineShift[37]&TS_N)|!RAM_LINE_SELECTED);
 	ZenShiftRotate u_LineShift (
 	    .CLK400(HI_FREQ_TIMING_CLK),
-		.RUN(sampledTS123RamLine),
+		.LOAD(sampledTS123RamLine),
 		.TAP(LineShift)
 	);	
 	
