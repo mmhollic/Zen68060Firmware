@@ -1,35 +1,34 @@
 ----------------------------------------------------------------------
 Report for cell ZenMainLogic.TECH
-Register bits:  53 of 7209 (0.735%)
+Register bits:  40 of 7209 (0.555%)
 I/O cells:      24
                                   Cell usage:
                                cell     count   Res Usage(%)
                             EHXPLLJ         1          100.0
                             FD1P3AX         6          100.0
                             FD1P3AY         2          100.0
-                            FD1S3AX        38          100.0
+                            FD1S3AX        27          100.0
                             FD1S3AY         4          100.0
-                            FD1S3JX         3          100.0
+                            FD1S3JX         1          100.0
                                 GSR         1          100.0
                                  IB        15          100.0
-                               LUT4        27          100.0
+                               LUT4        24          100.0
                                  OB         9          100.0
-                              PFUMX         1          100.0
 SUB MODULES
                    ZenAddressDecode         1
-                       ZenDelayLine         1
                      ZenDelayLineTA         1
                   ZenDelayLineTA_U0         1
+                  ZenDelayLineTA_U1         1
                              ZenPLL         1
                      ZenShiftRotate         1
-                              TOTAL       113
+                              TOTAL        96
 ----------------------------------------------------------------------
-Report for cell ZenDelayLine.v1
+Report for cell ZenDelayLineTA.v1
 Instance Path : u_romdelay
                                   Cell usage:
                                cell     count   Res Usage(%)
-                            FD1S3AX        16           42.1
-                              TOTAL        16
+                            FD1S3AX         7           25.9
+                              TOTAL         7
 ----------------------------------------------------------------------
 Report for cell ZenShiftRotate.v1
 Instance Path : u_LineShift
@@ -43,22 +42,22 @@ Report for cell ZenAddressDecode.v1
 Instance Path : u_decode
                                   Cell usage:
                                cell     count   Res Usage(%)
-                               LUT4         5           18.5
-                              TOTAL         5
+                               LUT4         6           25.0
+                              TOTAL         6
 ----------------------------------------------------------------------
-Report for cell ZenDelayLineTA.v1
-Instance Path : u_ramdelayTA
-                                  Cell usage:
-                               cell     count   Res Usage(%)
-                            FD1S3AX         8           21.1
-                              TOTAL         8
-----------------------------------------------------------------------
-Report for cell ZenDelayLineTA_U0.v1
+Report for cell ZenDelayLineTA_U1.v1
 Instance Path : u_ramdelay
                                   Cell usage:
                                cell     count   Res Usage(%)
-                            FD1S3AX         8           21.1
+                            FD1S3AX         8           29.6
                               TOTAL         8
+----------------------------------------------------------------------
+Report for cell ZenDelayLineTA_U0.v1
+Instance Path : u_ramdelayTA
+                                  Cell usage:
+                               cell     count   Res Usage(%)
+                            FD1S3AX         7           25.9
+                              TOTAL         7
 ----------------------------------------------------------------------
 Report for cell ZenPLL.v1
 Instance Path : u_ZenPLL

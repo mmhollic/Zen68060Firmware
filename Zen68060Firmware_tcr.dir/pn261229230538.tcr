@@ -1,4 +1,4 @@
-#Start recording tcl command: 12/2/2026 21:27:53
+#Start recording tcl command: 12/29/2026 18:46:37
 #Project Location: C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware; Project name: Zen68060Firmware
 prj_project open "C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/Zen68060Firmware.ldf"
 prj_run Map -impl impl1
@@ -6,51 +6,7 @@ prj_run PAR -impl impl1
 prj_run Export -impl impl1
 prj_src add "C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/ZenSim/ZenSim.spf"
 prj_run Map -impl impl1
-prj_run Map -impl impl1
-prj_run Map -impl impl1
 prj_run PAR -impl impl1
-prj_run Map -impl impl1
-prj_run PAR -impl impl1
-prj_run Export -impl impl1
-prj_src add "C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/ZenSim/ZenSim.spf"
-prj_run Map -impl impl1
-prj_run PAR -impl impl1
-prj_run Export -impl impl1
-prj_src add "C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/ZenSim/ZenSim.spf"
-prj_run Map -impl impl1
-prj_run Map -impl impl1
-prj_run PAR -impl impl1
-prj_run Export -impl impl1
-prj_src add "C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/ZenSim/ZenSim.spf"
-prj_run Map -impl impl1
-prj_run PAR -impl impl1
-prj_run Export -impl impl1
-prj_src add "C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/ZenSim/ZenSim.spf"
-prj_run Map -impl impl1
-prj_run Map -impl impl1
-prj_run Map -impl impl1
-prj_run Map -impl impl1
-prj_run Map -impl impl1
-prj_run Map -impl impl1
-prj_run PAR -impl impl1
-prj_run Map -impl impl1
-prj_run PAR -impl impl1
-prj_run Export -impl impl1
-prj_src add "C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/ZenSim/ZenSim.spf"
-prj_run Map -impl impl1
-prj_run PAR -impl impl1
-prj_src add "C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/ZenSim/ZenSim.spf"
-prj_run Map -impl impl1
-prj_run PAR -impl impl1
-prj_run Map -impl impl1
-prj_run PAR -impl impl1
-prj_run Export -impl impl1
-prj_src add "C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/ZenSim/ZenSim.spf"
-prj_run Map -impl impl1
-prj_run Map -impl impl1
-prj_run Map -impl impl1
-prj_run PAR -impl impl1
-prj_run Map -impl impl1
 prj_run Map -impl impl1
 prj_run Map -impl impl1
 prj_run PAR -impl impl1
@@ -58,21 +14,7 @@ prj_run Export -impl impl1
 prj_src add "C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/ZenSim/ZenSim.spf"
 prj_run Map -impl impl1
 prj_run Map -impl impl1
-prj_run Map -impl impl1
-prj_run Map -impl impl1
-prj_run PAR -impl impl1
-prj_run Map -impl impl1
-prj_run PAR -impl impl1
-prj_run Export -impl impl1
-prj_src add "C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/ZenSim/ZenSim.spf"
-prj_run Map -impl impl1
-prj_run PAR -impl impl1
-prj_run Map -impl impl1
-prj_run PAR -impl impl1
-prj_run Export -impl impl1
-prj_src add "C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/ZenSim/ZenSim.spf"
-prj_run Map -impl impl1
-prj_run PAR -impl impl1
+prj_src add "C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/ZenShiftRotate.v"
 prj_run Map -impl impl1
 prj_run PAR -impl impl1
 prj_run Export -impl impl1
@@ -85,6 +27,23 @@ prj_run Map -impl impl1
 prj_run PAR -impl impl1
 prj_run Map -impl impl1
 prj_run PAR -impl impl1
+prj_src add "C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/ZenSim/ZenSim.spf"
+prj_run Map -impl impl1
+prj_run PAR -impl impl1
+prj_run Export -impl impl1
+prj_src add "C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/ZenSim/ZenSim.spf"
+prj_src add "C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/ZenSim/ZenSim.spf"
+prj_run Map -impl impl1
+prj_run PAR -impl impl1
+prj_run Export -impl impl1
+prj_src add "C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/ZenSim/ZenSim.spf"
+prj_run Map -impl impl1
+prj_run PAR -impl impl1
+prj_run Export -impl impl1
+prj_src add "C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/ZenSim/ZenSim.spf"
+prj_run Map -impl impl1
+prj_run PAR -impl impl1
+prj_run Export -impl impl1
 prj_run Export -impl impl1
 prj_src add "C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/ZenSim/ZenSim.spf"
 prj_run Map -impl impl1
@@ -94,6 +53,37 @@ prj_src add "C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/ZenSim/ZenSim.spf"
 prj_run Map -impl impl1
 prj_run PAR -impl impl1
 prj_run Export -impl impl1
+prj_src add "C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/ZenSim/ZenSim.spf"
+prj_run Map -impl impl1
+prj_run PAR -impl impl1
+prj_run Export -impl impl1
+prj_src add "C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/ZenSim/ZenSim.spf"
+prj_run Map -impl impl1
+prj_run Map -impl impl1
+prj_run PAR -impl impl1
+prj_run Export -impl impl1
+prj_run Export -impl impl1
+prj_src add "C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/ZenSim/ZenSim.spf"
+prj_run Map -impl impl1
+prj_run PAR -impl impl1
+prj_run Export -impl impl1
+prj_src add "C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/ZenSim/ZenSim.spf"
+prj_run Map -impl impl1
+prj_run PAR -impl impl1
+prj_run Export -impl impl1
+prj_src add "C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/ZenSim/ZenSim.spf"
+prj_run Map -impl impl1
+prj_run PAR -impl impl1
+prj_run Export -impl impl1
+prj_src add "C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/ZenSim/ZenSim.spf"
+prj_run Map -impl impl1
+prj_run PAR -impl impl1
+prj_run Export -impl impl1
+prj_src add "C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/ZenSim/ZenSim.spf"
+prj_run Map -impl impl1
+prj_run PAR -impl impl1
+prj_run Export -impl impl1
+prj_src add "C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/ZenSim/ZenSim.spf"
 prj_run Map -impl impl1
 prj_run PAR -impl impl1
 prj_run Export -impl impl1
@@ -108,6 +98,33 @@ prj_run Map -impl impl1
 prj_run PAR -impl impl1
 prj_run Map -impl impl1
 prj_run PAR -impl impl1
+prj_run Map -impl impl1
+prj_run PAR -impl impl1
+prj_run Export -impl impl1
+prj_src add "C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/ZenSim/ZenSim.spf"
+prj_run Map -impl impl1
+prj_run PAR -impl impl1
+prj_run Export -impl impl1
+prj_src add "C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/ZenSim/ZenSim.spf"
+prj_run Map -impl impl1
+prj_run PAR -impl impl1
+prj_run Export -impl impl1
+prj_src add "C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/ZenSim/ZenSim.spf"
+prj_run Map -impl impl1
+prj_run PAR -impl impl1
+prj_run Export -impl impl1
+prj_src add "C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/ZenSim/ZenSim.spf"
+prj_run Map -impl impl1 -task MapTrace
+prj_run Map -impl impl1
+prj_run PAR -impl impl1
+prj_run Export -impl impl1
+prj_src add "C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/ZenSim/ZenSim.spf"
+prj_run Map -impl impl1
+prj_run PAR -impl impl1
+prj_run Export -impl impl1
+prj_src add "C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/ZenSim/ZenSim.spf"
+prj_run Map -impl impl1
+prj_run PAR -impl impl1
 prj_run Export -impl impl1
 prj_src add "C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/ZenSim/ZenSim.spf"
 prj_run Map -impl impl1
@@ -118,8 +135,8 @@ prj_run Export -impl impl1
 prj_src add "C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/ZenSim/ZenSim.spf"
 prj_run Map -impl impl1
 prj_run PAR -impl impl1
-prj_run Map -impl impl1
-prj_run PAR -impl impl1
 prj_run Export -impl impl1
 prj_src add "C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/ZenSim/ZenSim.spf"
-#Stop recording: 12/5/2026 21:34:01
+prj_src add "C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/ZenSim/ZenSim.spf"
+prj_src add "C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/ZenSim/ZenSim.spf"
+#Stop recording: 12/29/2026 23:05:38

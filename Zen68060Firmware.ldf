@@ -39,6 +39,9 @@
         <Source name="ZenDelayLineTA.v" type="Verilog" type_short="Verilog">
             <Options/>
         </Source>
+        <Source name="ZenShiftRotate.v" type="Verilog" type_short="Verilog">
+            <Options/>
+        </Source>
         <Source name="Zen68060Firmware.lpf" type="Logic Preference" type_short="LPF">
             <Options/>
         </Source>

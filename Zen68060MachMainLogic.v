@@ -48,29 +48,30 @@ module ZenMainLogic(
 	wire RAM_TA_N;
 	wire RAM_LINE_TA_N;
 	wire ROM_TA_N;
-	wire LINEwire;
+	wire RAM_LINE_SELECTED;
+	wire RAM_SELECTED;
+	wire ROM_SELECTED;
 	
-	assign TA_N = RAM_LINE_TA_N&ROM_TA_N&RAM_TA_N;
-	assign RAM_CS_N = INT_RAM_LINE_CS_N&INT_RAM_CS_N;
-	assign ROM_CS_N = INT_ROM_CS_N;
-	assign CLA_N = !INT_CLA;
+
 	
     ZenAddressDecode u_decode(
 		.A(A),
 		.RAM_ADDR(RAM_CS_ADDR),
 		.ROM_ADDR(ROM_CS_ADDR)
 	);
-
+	assign RAM_LINE_SELECTED = SIZ0&SIZ1&RAM_CS_ADDR;	// True if it's a line burst read or write
+	assign RAM_SELECTED = (!SIZ0|!SIZ1)&RAM_CS_ADDR;
+	assign ROM_SELECTED = ROM_CS_ADDR;
 
 	/******************************** Generate RAM CS and RAM TA **********************************/
 	// Registers for transfer from EARLY_CLK domain to HIGH_SPEED_CLOCK domain
 	reg ramTrigger = 1'b0;
 	reg romTrigger = 1'b0;
 	reg sampledRW = 1'b0;
-	reg sampledTS_N = 1'b1;
 	reg sampledRAM_CS_ADDR = 1'b0;
 	reg sampledROM_CS_ADDR = 1'b0;
-	reg sampledTS123 = 1'b1;
+	reg sampledTS12Rom = 1'b1;
+	reg sampledTS123RamLine = 1'b1;
 	
 	reg ramLineTrigger = 1'b0;
 	reg prevTS_1_N = 1'b1;
@@ -80,88 +81,100 @@ module ZenMainLogic(
 	
 	reg INT_CLA = 1'b1;
 	reg LINE = 1'b0;
-	
-	assign LINEwire = SIZ0&SIZ1;	// True if it's a line burst read or write
+
+	assign TA_N = RAM_LINE_TA_N&ROM_TA_N&RAM_TA_N;
+	assign RAM_CS_N = INT_RAM_LINE_CS_N&INT_RAM_CS_N;
+	assign ROM_CS_N = INT_ROM_CS_N;
+	assign CLA_N = !(INT_CLA&RAM_LINE_SELECTED);
 	
 	// EARLY_CLK domain - gets trigger for HIGH_SPEED_CLK driving the shift register, and RW
 	always @(posedge EARLY_CLK)
 	begin
-		LINE <= LINEwire;
-		sampledRW <= RW_IN;
-		ramTrigger <= !TS_N;
-		sampledTS_N <= TS_N;
 		// CLA is active just for the first three dwords
-		INT_CLA <= (!TS_N|!prevTS_1_N|!prevTS_2_N)&LINEwire;
+		INT_CLA <= (!TS_N|!prevTS_1_N|!prevTS_2_N);
 		
-		// romTrigger is active for two cycles, indicated by TS_N and previous TS_N
-		romTrigger <= (!TS_N)|(!sampledTS_N);
+		sampledRW <= RW_IN;
 		sampledRAM_CS_ADDR = RAM_CS_ADDR;
-		sampledROM_CS_ADDR = ROM_CS_ADDR;
-
+		sampledROM_CS_ADDR = ROM_CS_ADDR;	
+		
 		// If it's a line, propagate TS_N for all four cycles
-		prevTS_1_N <= TS_N|!LINEwire;
+		ramTrigger <= !TS_N;
+		prevTS_1_N <= TS_N;
 		prevTS_2_N <= prevTS_1_N;
 		prevTS_3_N <= prevTS_2_N;
 		prevTS_4_N <= prevTS_3_N;
 		
+		// romTrigger is active for two cycles, indicated by TS_N and previous TS_N
+		romTrigger <= !prevTS_2_N;
+		
 		// The last segment of TA for Line has to be shorter than the prevTS's
 		ramLineTrigger <= !prevTS_3_N;
+		
 		// This is active during the first three bytes of the LINE, then the tap takes over
-		sampledTS123 <= !TS_N|!prevTS_1_N|!prevTS_2_N|!prevTS_3_N;		
+		sampledTS12Rom <= (!TS_N|!prevTS_1_N|!prevTS_2_N);
+		sampledTS123RamLine <= (!TS_N|!prevTS_1_N|!prevTS_2_N|!prevTS_3_N);		
 	end
 	
 	
+	
+	// ****************** RAM CS and TA ********************//
 	wire [7:0] ramTap;
 	ZenDelayLineTA u_ramdelay (
 		.CLK400(HI_FREQ_TIMING_CLK),
-		.IN(ramTrigger&sampledRAM_CS_ADDR&!LINEwire),
+		.IN(ramTrigger&RAM_SELECTED),
 		.TAP(ramTap)
 	);
+	assign INT_RAM_CS_N = !((ramTap[0] & !(sampledRW ? ramTap[6] : ramTap[5]))&RAM_SELECTED);
+	assign RAM_TA_N = !((ramTap[0] & !ramTap[7]) & RAM_SELECTED);
+	assign RAM_OE_N = sampledRW ? (RAM_LINE_SELECTED? INT_RAM_LINE_CS_N:INT_RAM_CS_N) : 1'b1;
 	
-	wire [15:0] romTap;
-	ZenDelayLine u_romdelay (
-		.CLK400(HI_FREQ_TIMING_CLK),
-		.IN(romTrigger & sampledROM_CS_ADDR),
-		.TAP(romTap)
-	);
+	
+	
+	// ****************** RAM LINE CS and TA ********************//
+	// Line CS generator
+	wire [7:0] LineShift;
+	assign INT_RAM_LINE_CS_N = ((sampledRW?!sampledTS123RamLine:LineShift[6])|!RAM_LINE_SELECTED);
+	ZenShiftRotate u_LineShift (
+	    .CLK400(HI_FREQ_TIMING_CLK),
+		.RUN(sampledTS123RamLine),
+		.TAP(LineShift)
+	);	
 	
 	wire [7:0] ramLineTapTA;
 	ZenDelayLineTA u_ramdelayTA (
 		.CLK400(HI_FREQ_TIMING_CLK),
-		.IN(ramLineTrigger & sampledRAM_CS_ADDR),
+		.IN(ramLineTrigger),
 		.TAP(ramLineTapTA)
 	);
+	assign RAM_LINE_TA_N = !(((ramLineTapTA[0] & !ramLineTapTA[6])|sampledTS123RamLine) & RAM_LINE_SELECTED);
 	
+	
+	
+	// ****************** ROM CS and TA ********************//
 	// Preserve the rising edge of tap 15, but advance
 	// its falling edge by one 400 MHz clock period.
 	reg romEnd = 1'b0;
 	always @(posedge HI_FREQ_TIMING_CLK)
 	begin
-		romEnd <= romTap[13] & romTap[14];
+		romEnd <= romTap[5] & romTap[6];
 	end
 	
-	// Line CS generator
-	wire [7:0] LineShift;
-	assign INT_RAM_LINE_CS_N = ((sampledRW?!sampledTS123:LineShift[7])|!RAM_CS_ADDR|!LINEwire);
-	ZenShiftRotate u_LineShift (
-	    .CLK400(HI_FREQ_TIMING_CLK),
-		.RUN(sampledTS123),
-		.TAP(LineShift)
+	wire [7:0] romTap;
+	ZenDelayLineTA u_romdelay (
+		.CLK400(HI_FREQ_TIMING_CLK),
+		.IN(romTrigger & ROM_SELECTED),
+		.TAP(romTap)
 	);
-
-	// TA connections
-	assign RAM_LINE_TA_N = !(((ramLineTapTA[0] & !ramLineTapTA[7])|sampledTS123) & (RAM_CS_ADDR&LINEwire));
-	assign RAM_TA_N = !((ramTap[1] & !ramTap[7]) & (RAM_CS_ADDR&!LINEwire));
-	assign ROM_TA_N = !((romTap[11] & !romTap[15]) & ROM_CS_ADDR);
-	
-	// OE connections
-	assign RAM_OE_N = sampledRW ? (LINEwire? INT_RAM_LINE_CS_N:INT_RAM_CS_N) : 1'b1;
+	assign INT_ROM_CS_N =!((romTap[0] & !romEnd) |	(sampledTS12Rom & ROM_SELECTED));
+	assign ROM_TA_N = !((romTap[0] & !romTap[6]) & ROM_SELECTED);
 	assign ROM_OE_N = sampledRW ? INT_ROM_CS_N : 1'b1;
 	assign ROM_BUFFER_OE_N = INT_ROM_CS_N;
-
-	//CS connections
-	assign INT_RAM_CS_N = !(ramTap[0] & !(sampledRW ? ramTap[7] : ramTap[6]));
-	assign INT_ROM_CS_N =!((romTap[0] & !romEnd) |	(!sampledTS_N & ROM_CS_ADDR));
+	
+	
+	
+	
+	
+	
 
 	
 endmodule

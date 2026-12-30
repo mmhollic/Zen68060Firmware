@@ -14,7 +14,7 @@ Copyright (c) 1995 AT&T Corp.   All rights reserved.
 Copyright (c) 1995-2001 Lucent Technologies Inc.  All rights reserved.
 Copyright (c) 2001 Agere Systems   All rights reserved.
 Copyright (c) 2002-2024 Lattice Semiconductor Corporation,  All rights reserved.
-Tue Dec 29 22:11:14 2026
+Wed Dec 30 16:53:29 2026
 
 
 Command Line:  synthesis -f Zen68060Firmware_impl1_lattice.synproj -gui -msgset C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/promote.xml 
@@ -97,7 +97,8 @@ Analyzing Verilog file C:/lscc/diamond/3.14/ispfpga/userware/NT/SYNTHESIS_HEADER
 Compile design.
 Compile Design Begin
 Analyzing Verilog file c:/lscc/diamond/3.14/bin/nt64/zen68060firmware/zen68060machmainlogic.v. VERI-1482
-WARNING - synthesis: c:/lscc/diamond/3.14/bin/nt64/zen68060firmware/zen68060machmainlogic.v(56): identifier INT_CLA is used before its declaration. VERI-1875
+WARNING - synthesis: c:/lscc/diamond/3.14/bin/nt64/zen68060firmware/zen68060machmainlogic.v(159): identifier romTap is used before its declaration. VERI-1875
+WARNING - synthesis: c:/lscc/diamond/3.14/bin/nt64/zen68060firmware/zen68060machmainlogic.v(159): identifier romTap is used before its declaration. VERI-1875
 Analyzing Verilog file c:/lscc/diamond/3.14/bin/nt64/zen68060firmware/zenpll.v. VERI-1482
 Analyzing Verilog file c:/lscc/diamond/3.14/bin/nt64/zen68060firmware/zenaddressdecode.v. VERI-1482
 Analyzing Verilog file c:/lscc/diamond/3.14/bin/nt64/zen68060firmware/zenram_cs_ta.v. VERI-1482
@@ -114,10 +115,9 @@ Top module name (Verilog): ZenMainLogic
 INFO - synthesis: c:/lscc/diamond/3.14/bin/nt64/zen68060firmware/zen68060machmainlogic.v(1): compiling module ZenMainLogic. VERI-1018
 INFO - synthesis: c:/lscc/diamond/3.14/bin/nt64/zen68060firmware/zenpll.v(8): compiling module ZenPLL. VERI-1018
 INFO - synthesis: C:/lscc/diamond/3.14/ispfpga/userware/NT/SYNTHESIS_HEADERS/machxo2.v(1124): compiling module VLO. VERI-1018
-INFO - synthesis: C:/lscc/diamond/3.14/ispfpga/userware/NT/SYNTHESIS_HEADERS/machxo2.v(1730): compiling module EHXPLLJ(CLKOS2_DIV=2,CLKOS3_DIV=1,CLKOP_CPHASE=7,CLKOS_CPHASE=12,CLKOS2_CPHASE=2,CLKOS_FPHASE=6,CLKOS2_FPHASE=1,CLKOS3_FPHASE=4,PLLRST_ENA="ENABLED"). VERI-1018
+INFO - synthesis: C:/lscc/diamond/3.14/ispfpga/userware/NT/SYNTHESIS_HEADERS/machxo2.v(1730): compiling module EHXPLLJ(CLKOS2_DIV=2,CLKOS3_DIV=1,CLKOP_CPHASE=7,CLKOS_CPHASE=13,CLKOS2_CPHASE=2,CLKOS2_FPHASE=1,CLKOS3_FPHASE=7,PLLRST_ENA="ENABLED"). VERI-1018
 INFO - synthesis: c:/lscc/diamond/3.14/bin/nt64/zen68060firmware/zenaddressdecode.v(1): compiling module ZenAddressDecode. VERI-1018
 INFO - synthesis: c:/lscc/diamond/3.14/bin/nt64/zen68060firmware/zendelaylineta.v(1): compiling module ZenDelayLineTA. VERI-1018
-INFO - synthesis: c:/lscc/diamond/3.14/bin/nt64/zen68060firmware/zendelayline.v(1): compiling module ZenDelayLine. VERI-1018
 INFO - synthesis: c:/lscc/diamond/3.14/bin/nt64/zen68060firmware/zenshiftrotate.v(1): compiling module ZenShiftRotate. VERI-1018
 Loading NGL library 'C:/lscc/diamond/3.14/ispfpga/xo2c00a/data/xo2alib.ngl'...
 Loading NGL library 'C:/lscc/diamond/3.14/ispfpga/xo2c00/data/xo2clib.ngl'...
@@ -130,7 +130,6 @@ Top-level module name = ZenMainLogic.
 
 
 GSR will not be inferred because no asynchronous signal was found in the netlist.
-WARNING - synthesis: Initial value found on instance romTrigger_90 will be ignored.
 Applying 200.000000 MHz constraint to all clocks
 
 WARNING - synthesis: No user .sdc file.
@@ -144,18 +143,17 @@ All blocks are expanded and NGD expansion is successful.
 Writing NGD file Zen68060Firmware_impl1.ngd.
 
 ################### Begin Area Report (ZenMainLogic)######################
-Number of register bits => 53 of 7209 (0 % )
+Number of register bits => 40 of 7209 (0 % )
 EHXPLLJ => 1
 FD1P3AX => 6
 FD1P3AY => 2
-FD1S3AX => 38
+FD1S3AX => 27
 FD1S3AY => 4
-FD1S3JX => 3
+FD1S3JX => 1
 GSR => 1
 IB => 15
-LUT4 => 27
+LUT4 => 24
 OB => 9
-PFUMX => 1
 ################### End Area Report ##################
 
 ################### Begin BlackBox Report ######################
@@ -165,25 +163,25 @@ TSALL => 1
 ################### Begin Clock Report ######################
 Clock Nets
 Number of Clocks: 3
-  Net : u_ZenPLL/HI_FREQ_TIMING_CLK, loads : 41
-  Net : u_ZenPLL/EARLY_CLK, loads : 12
+  Net : u_ZenPLL/HI_FREQ_TIMING_CLK, loads : 31
+  Net : u_ZenPLL/EARLY_CLK, loads : 9
   Net : CLK_c, loads : 1
 Clock Enable Nets
 Number of Clock Enables: 1
 Top 1 highest fanout Clock Enables:
-  Net : sampledTS123, loads : 3
+  Net : sampledTS123RamLine, loads : 3
 Highest fanout non-clock nets
 Top 10 highest fanout non-clock nets:
-  Net : sampledTS123, loads : 10
-  Net : A_c_28, loads : 6
+  Net : sampledTS123RamLine, loads : 10
+  Net : A_c_28, loads : 4
   Net : A_c_27, loads : 4
-  Net : TS_N_c, loads : 4
   Net : SIZ0_c, loads : 4
   Net : SIZ1_c, loads : 4
   Net : sampledRW, loads : 4
+  Net : u_decode/n513, loads : 4
+  Net : TS_N_c, loads : 3
   Net : ROM_BUFFER_OE_N_c, loads : 3
-  Net : u_decode/n504, loads : 3
-  Net : n587, loads : 3
+  Net : prevTS_2_N, loads : 3
 ################### End Clock Report ##################
 
 <A name="lse_trs"></A><B><U><big>Timing Report Summary</big></U></B>
@@ -193,7 +191,7 @@ Constraint                              |   Constraint|       Actual|Levels
 --------------------------------------------------------------------------------
                                         |             |             |
 create_clock -period 5.000000 -name     |             |             |
-clk1 [get_nets EARLY_CLK]               |  200.000 MHz|  276.855 MHz|     3  
+clk1 [get_nets EARLY_CLK]               |  200.000 MHz|  380.952 MHz|     2  
                                         |             |             |
 create_clock -period 5.000000 -name     |             |             |
 clk0 [get_nets HI_FREQ_TIMING_CLK]      |  200.000 MHz|  415.628 MHz|     2  
@@ -204,10 +202,10 @@ clk0 [get_nets HI_FREQ_TIMING_CLK]      |  200.000 MHz|  415.628 MHz|     2
 All constraints were met.
 
 
-Peak Memory Usage: 61.742  MB
+Peak Memory Usage: 61.520  MB
 
 --------------------------------------------------------------
-Elapsed CPU time for LSE flow : 0.484  secs
+Elapsed CPU time for LSE flow : 0.500  secs
 --------------------------------------------------------------
 
 

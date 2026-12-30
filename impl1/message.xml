@@ -20,30 +20,6 @@
             <Dynamic>0</Dynamic>
         </Message>
     </Task>
-    <Task name="Map">
-        <Message>
-            <ID>1101611</ID>
-            <Severity>Warning</Severity>
-            <Dynamic>C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/Zen68060Firmware.lpf(147): Semantic error in &quot;UGROUP &quot;CS&quot; 
-	BLKNAME INT_CLA_I_0_101_2_lut_3_lut
-	BLKNAME INT_CLA_89
-	BLKNAME sampledRW_86
-	BLKNAME TS_N_I_0_100_1_lut
-	BLKNAME ramTrigger_87
-	BLKNAME prevTS_3_N_95
-	BLKNAME romTap_13__I_0_2_lut
-	BLKNAME romEnd_99
-	BLKNAME u_ramdel   ....   mdelay/delay_i6
-	BLKNAME u_romdelay/delay_i5
-	BLKNAME u_romdelay/delay_i8
-	BLKNAME u_romdelay/delay_i7
-	BLKNAME u_romdelay/delay_i10
-	BLKNAME u_romdelay/delay_i1;&quot;: </Dynamic>
-            <Dynamic>Block &quot;i504_2_lut&quot; of UGROUP &quot;CS&quot; not found in designBlock &quot;u_decode/i515_3_lut_rep_3&quot; of UGROUP &quot;CS&quot; not found in designBlock &quot;u_decode/i520_3_lut&quot; of UGROUP &quot;CS&quot; not found in designBlock &quot;i507_4_lut&quot; of UGROUP &quot;CS&quot; not found in designBlock &quot;i510_3_lut&quot; of UGROUP &quot;CS&quot; not found in designBlock &quot;i312_4_lut&quot; of UGROUP &quot;CS&quot; no   ....   ROUP &quot;CS&quot; not found in designBlock &quot;n598_bdd_4_lut_else_4_lut&quot; of UGROUP &quot;CS&quot; not found in designBlock &quot;n598_bdd_4_lut_then_4_lut&quot; of UGROUP &quot;CS&quot; not found in design</Dynamic>
-            <Navigation>C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/Zen68060Firmware.lpf</Navigation>
-            <Navigation>147</Navigation>
-        </Message>
-    </Task>
     <Task name="Lattice_Synthesis">
         <Message>
             <ID>35002000</ID>
@@ -56,10 +32,18 @@
         <Message>
             <ID>35901875</ID>
             <Severity>Warning</Severity>
-            <Dynamic>c:/lscc/diamond/3.14/bin/nt64/zen68060firmware/zen68060machmainlogic.v(56): </Dynamic>
-            <Dynamic>INT_CLA</Dynamic>
+            <Dynamic>c:/lscc/diamond/3.14/bin/nt64/zen68060firmware/zen68060machmainlogic.v(159): </Dynamic>
+            <Dynamic>romTap</Dynamic>
             <Navigation>c:/lscc/diamond/3.14/bin/nt64/zen68060firmware/zen68060machmainlogic.v</Navigation>
-            <Navigation>56</Navigation>
+            <Navigation>159</Navigation>
+        </Message>
+        <Message>
+            <ID>35901875</ID>
+            <Severity>Warning</Severity>
+            <Dynamic>c:/lscc/diamond/3.14/bin/nt64/zen68060firmware/zen68060machmainlogic.v(159): </Dynamic>
+            <Dynamic>romTap</Dynamic>
+            <Navigation>c:/lscc/diamond/3.14/bin/nt64/zen68060firmware/zen68060machmainlogic.v</Navigation>
+            <Navigation>159</Navigation>
         </Message>
         <Message>
             <ID>35901018</ID>
@@ -89,7 +73,7 @@
             <ID>35901018</ID>
             <Severity>Info</Severity>
             <Dynamic>C:/lscc/diamond/3.14/ispfpga/userware/NT/SYNTHESIS_HEADERS/machxo2.v(1730): </Dynamic>
-            <Dynamic>EHXPLLJ(CLKOS2_DIV=2,CLKOS3_DIV=1,CLKOP_CPHASE=7,CLKOS_CPHASE=12,CLKOS2_CPHASE=2,CLKOS_FPHASE=6,CLKOS2_FPHASE=1,CLKOS3_FPHASE=4,PLLRST_ENA=&quot;ENABLED&quot;)</Dynamic>
+            <Dynamic>EHXPLLJ(CLKOS2_DIV=2,CLKOS3_DIV=1,CLKOP_CPHASE=7,CLKOS_CPHASE=13,CLKOS2_CPHASE=2,CLKOS2_FPHASE=1,CLKOS3_FPHASE=7,PLLRST_ENA=&quot;ENABLED&quot;)</Dynamic>
             <Navigation>C:/lscc/diamond/3.14/ispfpga/userware/NT/SYNTHESIS_HEADERS/machxo2.v</Navigation>
             <Navigation>1730</Navigation>
         </Message>
@@ -112,23 +96,10 @@
         <Message>
             <ID>35901018</ID>
             <Severity>Info</Severity>
-            <Dynamic>c:/lscc/diamond/3.14/bin/nt64/zen68060firmware/zendelayline.v(1): </Dynamic>
-            <Dynamic>ZenDelayLine</Dynamic>
-            <Navigation>c:/lscc/diamond/3.14/bin/nt64/zen68060firmware/zendelayline.v</Navigation>
-            <Navigation>1</Navigation>
-        </Message>
-        <Message>
-            <ID>35901018</ID>
-            <Severity>Info</Severity>
             <Dynamic>c:/lscc/diamond/3.14/bin/nt64/zen68060firmware/zenshiftrotate.v(1): </Dynamic>
             <Dynamic>ZenShiftRotate</Dynamic>
             <Navigation>c:/lscc/diamond/3.14/bin/nt64/zen68060firmware/zenshiftrotate.v</Navigation>
             <Navigation>1</Navigation>
-        </Message>
-        <Message>
-            <ID>35001779</ID>
-            <Severity>Warning</Severity>
-            <Dynamic>romTrigger_90</Dynamic>
         </Message>
         <Message>
             <ID>35001611</ID>
