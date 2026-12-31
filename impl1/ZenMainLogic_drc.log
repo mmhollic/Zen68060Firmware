@@ -11,7 +11,7 @@ Running DRC...
 DRC complete with no errors or warnings
 
 Design Results:
-    126 blocks expanded
+    130 blocks expanded
 completed the first expansion
 All blocks are expanded and NGD expansion is successful.
 Writing NGD file Zen68060Firmware_impl1.ngd.

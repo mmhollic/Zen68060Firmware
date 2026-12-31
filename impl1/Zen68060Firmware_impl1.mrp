@@ -15,20 +15,20 @@ Target Vendor:  LATTICE
 Target Device:  LCMXO2-7000HCTQFP144
 Target Performance:   6
 Mapper:  xo2c00,  version:  Diamond (64-bit) 3.14.0.75.2
-Mapped on:  12/31/26  13:33:26
+Mapped on:  12/31/26  16:09:54
 
 Design Summary
 --------------
 
-   Number of registers:     63 out of  7209 (1%)
-      PFU registers:           63 out of  6864 (1%)
+   Number of registers:     71 out of  7209 (1%)
+      PFU registers:           71 out of  6864 (1%)
       PIO registers:            0 out of   345 (0%)
-   Number of SLICEs:        34 out of  3432 (1%)
-      SLICEs as Logic/ROM:     34 out of  3432 (1%)
+   Number of SLICEs:        37 out of  3432 (1%)
+      SLICEs as Logic/ROM:     37 out of  3432 (1%)
       SLICEs as RAM:            0 out of  2574 (0%)
       SLICEs as Carry:          0 out of  3432 (0%)
-   Number of LUT4s:         32 out of  6864 (0%)
-      Number used as logic LUTs:         32
+   Number of LUT4s:         29 out of  6864 (0%)
+      Number used as logic LUTs:         29
       Number used as distributed RAM:     0
       Number used as ripple logic:        0
       Number used as shift registers:     0
@@ -58,7 +58,7 @@ Design Summary
       2. Number of logic LUT4s does not include count of distributed RAM and
      ripple logic.
    Number of clocks:  3
-     Net HI_FREQ_TIMING_CLK: 27 loads, 27 rising, 0 falling (Driver:
+     Net HI_FREQ_TIMING_CLK: 31 loads, 31 rising, 0 falling (Driver:
      u_ZenPLL/PLLInst_0 )
 
                                     Page 1
@@ -66,30 +66,31 @@ Design Summary
 
 
 
-Design:  ZenMainLogic                                  Date:  12/31/26  13:33:26
+Design:  ZenMainLogic                                  Date:  12/31/26  16:09:54
 
 Design Summary (cont)
 ---------------------
      Net EARLY_CLK: 6 loads, 6 rising, 0 falling (Driver: u_ZenPLL/PLLInst_0 )
      Net CLK_c: 1 loads, 1 rising, 0 falling (Driver: PIO CLK )
    Number of Clock Enables:  0
-   Number of LSRs:  4
+   Number of LSRs:  5
      Net TS_N_c: 1 loads, 1 LSLICEs
      Net prevTS_3_N: 1 loads, 1 LSLICEs
      Net sampledTS123RamLine: 16 loads, 16 LSLICEs
      Net RST_c: 1 loads, 0 LSLICEs
+     Net n272: 4 loads, 4 LSLICEs
    Number of nets driven by tri-state buffers:  0
    Top 10 highest fanout non-clock nets:
      Net sampledTS123RamLine: 18 loads
-     Net A_c_27: 6 loads
-     Net A_c_28: 6 loads
-     Net TS_N_c: 6 loads
-     Net RW_OUT_c_c: 5 loads
-     Net u_decode/n438: 5 loads
-     Net sampledTS12Rom: 4 loads
-     Net n518: 3 loads
-     Net n523: 3 loads
-     Net prevTS_1_N: 3 loads
+     Net A_c_27: 5 loads
+     Net A_c_28: 5 loads
+     Net u_decode/n556: 5 loads
+     Net n611: 4 loads
+     Net prevTS_1_N: 4 loads
+     Net sampledRW: 4 loads
+     Net SIZ0_c: 4 loads
+     Net SIZ1_c: 4 loads
+     Net TS_N_c: 4 loads
 
 
 
@@ -110,51 +111,51 @@ IO (PIO) Attributes
 | IO Name             | Direction | Levelmode | IO         |
 |                     |           |  IO_TYPE  | Register   |
 +---------------------+-----------+-----------+------------+
-| A[31]               | INPUT     | LVCMOS33  |            |
+| A[26]               | INPUT     | LVCMOS33  |            |
 +---------------------+-----------+-----------+------------+
-| RST                 | INPUT     | LVCMOS33  |            |
-+---------------------+-----------+-----------+------------+
-| ROM_BUFFER_OE_N     | OUTPUT    | LVCMOS33  |            |
-+---------------------+-----------+-----------+------------+
-| ROM_OE_N            | OUTPUT    | LVCMOS33  |            |
+| A[27]               | INPUT     | LVCMOS33  |            |
 +---------------------+-----------+-----------+------------+
 | A[28]               | INPUT     | LVCMOS33  |            |
-+---------------------+-----------+-----------+------------+
-| CLA_N               | OUTPUT    | LVCMOS33  |            |
 +---------------------+-----------+-----------+------------+
 | A[29]               | INPUT     | LVCMOS33  |            |
 +---------------------+-----------+-----------+------------+
 | A[30]               | INPUT     | LVCMOS33  |            |
 +---------------------+-----------+-----------+------------+
+| A[24]               | INPUT     | LVCMOS33  |            |
++---------------------+-----------+-----------+------------+
+| A[31]               | INPUT     | LVCMOS33  |            |
++---------------------+-----------+-----------+------------+
+| RST                 | INPUT     | LVCMOS33  |            |
 
                                     Page 2
 
 
 
 
-Design:  ZenMainLogic                                  Date:  12/31/26  13:33:26
+Design:  ZenMainLogic                                  Date:  12/31/26  16:09:54
 
 IO (PIO) Attributes (cont)
 --------------------------
++---------------------+-----------+-----------+------------+
+| A[25]               | INPUT     | LVCMOS33  |            |
++---------------------+-----------+-----------+------------+
+| ROM_BUFFER_OE_N     | OUTPUT    | LVCMOS33  |            |
++---------------------+-----------+-----------+------------+
+| ROM_OE_N            | OUTPUT    | LVCMOS33  |            |
++---------------------+-----------+-----------+------------+
+| CLA_N               | OUTPUT    | LVCMOS33  |            |
++---------------------+-----------+-----------+------------+
 | ROM_CS_N            | OUTPUT    | LVCMOS33  |            |
 +---------------------+-----------+-----------+------------+
 | TA_N                | OUTPUT    | LVCMOS33  |            |
++---------------------+-----------+-----------+------------+
+| RW_OUT              | OUTPUT    | LVCMOS33  |            |
 +---------------------+-----------+-----------+------------+
 | RAM_OE_N            | OUTPUT    | LVCMOS33  |            |
 +---------------------+-----------+-----------+------------+
 | RAM_CS_N            | OUTPUT    | LVCMOS33  |            |
 +---------------------+-----------+-----------+------------+
-| RW_OUT              | OUTPUT    | LVCMOS33  |            |
-+---------------------+-----------+-----------+------------+
 | LOCK                | OUTPUT    | LVCMOS33  |            |
-+---------------------+-----------+-----------+------------+
-| A[27]               | INPUT     | LVCMOS33  |            |
-+---------------------+-----------+-----------+------------+
-| A[26]               | INPUT     | LVCMOS33  |            |
-+---------------------+-----------+-----------+------------+
-| A[25]               | INPUT     | LVCMOS33  |            |
-+---------------------+-----------+-----------+------------+
-| A[24]               | INPUT     | LVCMOS33  |            |
 +---------------------+-----------+-----------+------------+
 | A[23]               | INPUT     | LVCMOS33  |            |
 +---------------------+-----------+-----------+------------+
@@ -174,7 +175,7 @@ Removed logic
 
 Block i2 undriven or does not drive anything - clipped.
 Block GSR_INST undriven or does not drive anything - clipped.
-Signal u_LineShift/sampledTS123RamLine_N_26 was merged into signal
+Signal u_LineShift/sampledTS123RamLine_N_27 was merged into signal
      sampledTS123RamLine
 Signal GND_net undriven or does not drive anything - clipped.
 Signal VCC_net undriven or does not drive anything - clipped.
@@ -191,17 +192,17 @@ PLL 1:                                     Pin/Node Value
   PLL Type:                                         EHXPLLJ
   Input Clock:                             PIN      CLK_c
   Output Clock(P):                         NODE     u_ZenPLL/CLKOP
-  Output Clock(S):                         NODE     EARLY_CLK
 
                                     Page 3
 
 
 
 
-Design:  ZenMainLogic                                  Date:  12/31/26  13:33:26
+Design:  ZenMainLogic                                  Date:  12/31/26  16:09:54
 
 PLL/DLL Summary (cont)
 ----------------------
+  Output Clock(S):                         NODE     EARLY_CLK
   Output Clock(S2):                                 NONE
   Output Clock(S3):                        NODE     HI_FREQ_TIMING_CLK
   Feedback Signal:                         NODE     u_ZenPLL/CLKOP
@@ -257,17 +258,17 @@ PLL/DLL Summary (cont)
   FB_MODE:                                          CLKOP
   CLKI Divider:                                     1
   CLKFB Divider:                                    1
-  CLKOP Divider:                                    8
 
                                     Page 4
 
 
 
 
-Design:  ZenMainLogic                                  Date:  12/31/26  13:33:26
+Design:  ZenMainLogic                                  Date:  12/31/26  16:09:54
 
 PLL/DLL Summary (cont)
 ----------------------
+  CLKOP Divider:                                    8
   CLKOS Divider:                                    8
   CLKOS2 Divider:                                   2
   CLKOS3 Divider:                                   1
@@ -291,7 +292,7 @@ PGROUP Utilization
 ------------------
 
 PGROUP "CS":
-   Logic contained: 34 SLICEs, 9 PFUs
+   Logic contained: 37 SLICEs, 10 PFUs
    Bounded Area:    (Unbounded)
 
 Run Time and Memory Usage
@@ -299,9 +300,8 @@ Run Time and Memory Usage
 
    Total CPU Time: 0 secs  
    Total REAL Time: 0 secs  
-   Peak Memory Usage: 62 MB
+   Peak Memory Usage: 63 MB
         
-
 
 
 

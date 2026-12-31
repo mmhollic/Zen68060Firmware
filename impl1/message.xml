@@ -80,6 +80,14 @@
         <Message>
             <ID>35901018</ID>
             <Severity>Info</Severity>
+            <Dynamic>c:/lscc/diamond/3.14/bin/nt64/zen68060firmware/zenshiftrotate8.v(1): </Dynamic>
+            <Dynamic>ZenShiftRotate8</Dynamic>
+            <Navigation>c:/lscc/diamond/3.14/bin/nt64/zen68060firmware/zenshiftrotate8.v</Navigation>
+            <Navigation>1</Navigation>
+        </Message>
+        <Message>
+            <ID>35901018</ID>
+            <Severity>Info</Severity>
             <Dynamic>c:/lscc/diamond/3.14/bin/nt64/zen68060firmware/zenshiftrotate.v(1): </Dynamic>
             <Dynamic>ZenShiftRotate</Dynamic>
             <Navigation>c:/lscc/diamond/3.14/bin/nt64/zen68060firmware/zenshiftrotate.v</Navigation>

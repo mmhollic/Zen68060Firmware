@@ -70,8 +70,6 @@ module ZenMainLogic(
 	reg ramTrigger = 1'b0;
 	reg romReadTrigger = 1'b0;
 	reg sampledRW = 1'b0;
-	reg sampledRAM_CS_ADDR = 1'b0;
-	reg sampledROM_CS_ADDR = 1'b0;
 	reg sampledTS1Rom = 1'b1;
 	reg sampledTS12Rom = 1'b1;
 	reg sampledTS123RamLine = 1'b1;
@@ -97,8 +95,6 @@ module ZenMainLogic(
 		INT_CLA <= (!TS_N|!prevTS_1_N|!prevTS_2_N);
 		
 		sampledRW <= RW_IN;
-		sampledRAM_CS_ADDR = RAM_CS_ADDR;
-		sampledROM_CS_ADDR = ROM_CS_ADDR;	
 		
 		// If it's a line, propagate TS_N for all four cycles
 		ramTrigger <= !TS_N;
@@ -128,16 +124,21 @@ module ZenMainLogic(
 		.IN(ramTrigger&RAM_SELECTED),
 		.TAP(ramTap)
 	);
-	assign INT_RAM_CS_N = !(((ramTap[0] & !(RW_IN ? ramTap[6] : ramTap[5]))|!TS_N)&RAM_SELECTED);
+	wire [7:0] ramRotate;
+	ZenShiftRotate8 u_ramShift8 (
+		.CLK400(HI_FREQ_TIMING_CLK),
+		.LOAD(ramTrigger&RAM_SELECTED),
+		.TAP(ramRotate)
+	);
+	assign INT_RAM_CS_N = !(((ramTap[0] & !(sampledRW ? ramTap[6] : ramTap[5]))|(ramTrigger&ramRotate[7]))&RAM_SELECTED);
 	assign RAM_TA_N = !((ramTap[0] & !ramTap[7]) & RAM_SELECTED);
 	assign RAM_OE_N = RW_IN ? (RAM_LINE_SELECTED? INT_RAM_LINE_CS_N:INT_RAM_CS_N) : 1'b1;
-	
-	
-	
+		
 	// ****************** RAM LINE CS and TA ********************//
 	// Line CS generator
 	wire [31:0] LineShift;
-	assign INT_RAM_LINE_CS_N = ((RW_IN?!sampledTS123RamLine:LineShift[31]&TS_N)|!RAM_LINE_SELECTED);
+	assign INT_RAM_LINE_CS_N = ((sampledRW?!sampledTS123RamLine:(LineShift[31]&(prevTS_1_N|LineShift[6])))|!RAM_LINE_SELECTED);//((sampledRW_IN?!sampledTS123RamLine:(LineShift[31]&prevTS_1_N))|!RAM_LINE_SELECTED);
+	
 	ZenShiftRotate u_LineShift (
 	    .CLK400(HI_FREQ_TIMING_CLK),
 		.LOAD(sampledTS123RamLine),
@@ -167,7 +168,7 @@ module ZenMainLogic(
 	assign INT_ROM_WRITE_CS_N =!(sampledTS1Rom & ROM_SELECTED);
 	assign INT_ROM_CS_N = sampledRW?INT_ROM_READ_CS_N:INT_ROM_WRITE_CS_N;
 	
-	assign ROM_TA_N = !(sampledTS12Rom& ROM_SELECTED);
+	assign ROM_TA_N = prevTS_3_N|!ROM_SELECTED;
 	assign ROM_OE_N = sampledRW ? INT_ROM_READ_CS_N : 1'b1;
 	assign ROM_BUFFER_OE_N =!((sampledTS1Rom|romReadTap[0]|romReadTap[1]|romReadTap[2]|romReadTap[3]|romReadTap[4]|romReadTap[5])& ROM_SELECTED);
 	

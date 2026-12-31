@@ -2,49 +2,49 @@
 <BuildStatus>
     <Strategy name="Strategy1">
         <Milestone name="Export" build_result="0" build_time="0">
-            <Task name="IBIS" build_result="0" update_result="2" update_time="1798724020"/>
-            <Task name="TimingSimFileVlg" build_result="2" update_result="0" update_time="1798724023"/>
+            <Task name="IBIS" build_result="0" update_result="2" update_time="1798733407"/>
+            <Task name="TimingSimFileVlg" build_result="2" update_result="0" update_time="1798733411"/>
             <Task name="TimingSimFileVHD" build_result="0" update_result="3" update_time="0"/>
             <Task name="Bitgen" build_result="0" update_result="3" update_time="0"/>
             <Task name="Jedecgen" build_result="0" update_result="3" update_time="0"/>
         </Milestone>
-        <Milestone name="Map" build_result="2" build_time="1798724007">
-            <Task name="Map" build_result="2" update_result="0" update_time="1798724007"/>
-            <Task name="MapTrace" build_result="2" update_result="0" update_time="1798724007"/>
-            <Task name="MapVerilogSimFile" build_result="2" update_result="0" update_time="1798724008"/>
-            <Task name="MapVHDLSimFile" build_result="2" update_result="0" update_time="1798724009"/>
+        <Milestone name="Map" build_result="2" build_time="1798733395">
+            <Task name="Map" build_result="2" update_result="0" update_time="1798733395"/>
+            <Task name="MapTrace" build_result="2" update_result="0" update_time="1798733395"/>
+            <Task name="MapVerilogSimFile" build_result="2" update_result="0" update_time="1798733396"/>
+            <Task name="MapVHDLSimFile" build_result="2" update_result="0" update_time="1798733397"/>
         </Milestone>
-        <Milestone name="PAR" build_result="2" build_time="1798724018">
-            <Task name="PAR" build_result="2" update_result="0" update_time="1798724018"/>
-            <Task name="PARTrace" build_result="2" update_result="0" update_time="1798724019"/>
-            <Task name="IOTiming" build_result="2" update_result="0" update_time="1798724020"/>
+        <Milestone name="PAR" build_result="2" build_time="1798733405">
+            <Task name="PAR" build_result="2" update_result="0" update_time="1798733405"/>
+            <Task name="PARTrace" build_result="2" update_result="0" update_time="1798733406"/>
+            <Task name="IOTiming" build_result="2" update_result="0" update_time="1798733407"/>
         </Milestone>
-        <Milestone name="Synthesis" build_result="2" build_time="1798723970">
-            <Task name="Lattice_Synthesis" build_result="2" update_result="0" update_time="1798723970"/>
-            <Task name="LSE_Compile" build_result="2" update_result="0" update_time="1798723975"/>
+        <Milestone name="Synthesis" build_result="2" build_time="1798733346">
+            <Task name="Lattice_Synthesis" build_result="2" update_result="0" update_time="1798733346"/>
+            <Task name="LSE_Compile" build_result="2" update_result="0" update_time="1798733353"/>
         </Milestone>
         <Milestone name="TOOL_Report" build_result="0" build_time="0">
-            <Task name="HDLE" build_result="2" update_result="0" update_time="1798723967"/>
-            <Task name="BKM" build_result="0" update_result="2" update_time="1798723967"/>
+            <Task name="HDLE" build_result="2" update_result="0" update_time="1798733342"/>
+            <Task name="BKM" build_result="0" update_result="2" update_time="1798733342"/>
             <Task name="SSO" build_result="0" update_result="3" update_time="0"/>
             <Task name="PIODRC" build_result="0" update_result="3" update_time="0"/>
             <Task name="DEC" build_result="0" update_result="3" update_time="0"/>
         </Milestone>
-        <Report name=".vdbs/Zen68060Firmware_impl1_map.vdb" last_build_time="1798724007" last_build_size="47726"/>
+        <Report name=".vdbs/Zen68060Firmware_impl1_map.vdb" last_build_time="1798733395" last_build_size="49641"/>
         <Report name="IBIS/Zen68060Firmware_impl1.ibs" last_build_time="0" last_build_size="0"/>
-        <Report name="Zen68060Firmware_impl1.ior" last_build_time="1798724020" last_build_size="2335"/>
-        <Report name="Zen68060Firmware_impl1.lsedata" last_build_time="1798723970" last_build_size="72534"/>
-        <Report name="Zen68060Firmware_impl1.ncd" last_build_time="1798724018" last_build_size="83590"/>
-        <Report name="Zen68060Firmware_impl1.ngd" last_build_time="1798723970" last_build_size="70325"/>
-        <Report name="Zen68060Firmware_impl1.tw1" last_build_time="1798724007" last_build_size="35963"/>
-        <Report name="Zen68060Firmware_impl1.twr" last_build_time="1798724019" last_build_size="155445"/>
-        <Report name="Zen68060Firmware_impl1_map.ncd" last_build_time="1798724006" last_build_size="63257"/>
-        <Report name="Zen68060Firmware_impl1_mapvho.sdf" last_build_time="1798724009" last_build_size="46894"/>
-        <Report name="Zen68060Firmware_impl1_mapvho.vho" last_build_time="1798724009" last_build_size="420869"/>
-        <Report name="Zen68060Firmware_impl1_mapvo.sdf" last_build_time="1798724008" last_build_size="46729"/>
-        <Report name="Zen68060Firmware_impl1_mapvo.vo" last_build_time="1798724008" last_build_size="62645"/>
-        <Report name="Zen68060Firmware_impl1_vo.sdf" last_build_time="1798724023" last_build_size="55679"/>
-        <Report name="Zen68060Firmware_impl1_vo.vo" last_build_time="1798724023" last_build_size="63352"/>
+        <Report name="Zen68060Firmware_impl1.ior" last_build_time="1798733407" last_build_size="2335"/>
+        <Report name="Zen68060Firmware_impl1.lsedata" last_build_time="1798733346" last_build_size="80253"/>
+        <Report name="Zen68060Firmware_impl1.ncd" last_build_time="1798733405" last_build_size="88392"/>
+        <Report name="Zen68060Firmware_impl1.ngd" last_build_time="1798733346" last_build_size="73199"/>
+        <Report name="Zen68060Firmware_impl1.tw1" last_build_time="1798733395" last_build_size="35240"/>
+        <Report name="Zen68060Firmware_impl1.twr" last_build_time="1798733406" last_build_size="179793"/>
+        <Report name="Zen68060Firmware_impl1_map.ncd" last_build_time="1798733394" last_build_size="67086"/>
+        <Report name="Zen68060Firmware_impl1_mapvho.sdf" last_build_time="1798733397" last_build_size="50488"/>
+        <Report name="Zen68060Firmware_impl1_mapvho.vho" last_build_time="1798733397" last_build_size="451696"/>
+        <Report name="Zen68060Firmware_impl1_mapvo.sdf" last_build_time="1798733396" last_build_size="50288"/>
+        <Report name="Zen68060Firmware_impl1_mapvo.vo" last_build_time="1798733396" last_build_size="66426"/>
+        <Report name="Zen68060Firmware_impl1_vo.sdf" last_build_time="1798733411" last_build_size="60339"/>
+        <Report name="Zen68060Firmware_impl1_vo.vo" last_build_time="1798733411" last_build_size="66834"/>
     </Strategy>
 </BuildStatus>
-                                                                                  
+                            
