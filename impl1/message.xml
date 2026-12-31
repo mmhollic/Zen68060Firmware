@@ -30,22 +30,6 @@
             <Severity>Info</Severity>
         </Message>
         <Message>
-            <ID>35901875</ID>
-            <Severity>Warning</Severity>
-            <Dynamic>c:/lscc/diamond/3.14/bin/nt64/zen68060firmware/zen68060machmainlogic.v(159): </Dynamic>
-            <Dynamic>romTap</Dynamic>
-            <Navigation>c:/lscc/diamond/3.14/bin/nt64/zen68060firmware/zen68060machmainlogic.v</Navigation>
-            <Navigation>159</Navigation>
-        </Message>
-        <Message>
-            <ID>35901875</ID>
-            <Severity>Warning</Severity>
-            <Dynamic>c:/lscc/diamond/3.14/bin/nt64/zen68060firmware/zen68060machmainlogic.v(159): </Dynamic>
-            <Dynamic>romTap</Dynamic>
-            <Navigation>c:/lscc/diamond/3.14/bin/nt64/zen68060firmware/zen68060machmainlogic.v</Navigation>
-            <Navigation>159</Navigation>
-        </Message>
-        <Message>
             <ID>35901018</ID>
             <Severity>Info</Severity>
             <Dynamic>c:/lscc/diamond/3.14/bin/nt64/zen68060firmware/zen68060machmainlogic.v(1): </Dynamic>

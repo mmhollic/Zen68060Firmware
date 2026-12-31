@@ -21,6 +21,8 @@ module ZenMainLogic(
 	
 	wire INT_RAM_CS_N;
 	wire INT_ROM_CS_N;
+	wire INT_ROM_WRITE_CS_N;
+	wire INT_ROM_READ_CS_N;
 	wire INT_RAM_LINE_CS_N;
 	
 	
@@ -66,10 +68,11 @@ module ZenMainLogic(
 	/******************************** Generate RAM CS and RAM TA **********************************/
 	// Registers for transfer from EARLY_CLK domain to HIGH_SPEED_CLOCK domain
 	reg ramTrigger = 1'b0;
-	reg romTrigger = 1'b0;
+	reg romReadTrigger = 1'b0;
 	reg sampledRW = 1'b0;
 	reg sampledRAM_CS_ADDR = 1'b0;
 	reg sampledROM_CS_ADDR = 1'b0;
+	reg sampledTS1Rom = 1'b1;
 	reg sampledTS12Rom = 1'b1;
 	reg sampledTS123RamLine = 1'b1;
 	
@@ -84,7 +87,7 @@ module ZenMainLogic(
 
 	assign TA_N = RAM_LINE_TA_N&ROM_TA_N&RAM_TA_N;
 	assign RAM_CS_N = INT_RAM_LINE_CS_N&INT_RAM_CS_N;
-	assign ROM_CS_N = prevTS_1_N;//INT_ROM_CS_N;
+	assign ROM_CS_N = INT_ROM_CS_N;
 	assign CLA_N = !(INT_CLA&RAM_LINE_SELECTED);
 	
 	// EARLY_CLK domain - gets trigger for HIGH_SPEED_CLK driving the shift register, and RW
@@ -105,12 +108,13 @@ module ZenMainLogic(
 		prevTS_4_N <= prevTS_3_N;
 		
 		// romTrigger is active for two cycles, indicated by TS_N and previous TS_N
-		romTrigger <= !prevTS_2_N;
+		romReadTrigger <= !prevTS_1_N;
 		
 		// The last segment of TA for Line has to be shorter than the prevTS's
 		ramLineTrigger <= !prevTS_3_N;
 		
 		// This is active during the first three bytes of the LINE, then the tap takes over
+		sampledTS1Rom <= (!TS_N|!prevTS_1_N);
 		sampledTS12Rom <= (!TS_N|!prevTS_1_N|!prevTS_2_N);
 		sampledTS123RamLine <= (!TS_N|!prevTS_1_N|!prevTS_2_N|!prevTS_3_N);		
 	end
@@ -147,34 +151,24 @@ module ZenMainLogic(
 		.TAP(ramLineTapTA)
 	);
 	assign RAM_LINE_TA_N = !(((ramLineTapTA[0] & !ramLineTapTA[6])|sampledTS123RamLine) & RAM_LINE_SELECTED);
-	
-	
+
 	
 	// ****************** ROM CS and TA ********************//
 	// Preserve the rising edge of tap 15, but advance
 	// its falling edge by one 400 MHz clock period.
-	reg romEnd = 1'b0;
-	always @(posedge HI_FREQ_TIMING_CLK)
-	begin
-		romEnd <= romTap[5] & romTap[6];
-	end
-	
-	wire [7:0] romTap;
-	ZenDelayLineTA u_romdelay (
-		.CLK400(HI_FREQ_TIMING_CLK),
-		.IN(romTrigger & ROM_SELECTED),
-		.TAP(romTap)
-	);
-	assign INT_ROM_CS_N =!((romTap[0] & !romEnd) |	(sampledTS12Rom & ROM_SELECTED));
-	assign ROM_TA_N = !((romTap[0] & !romTap[6]) & ROM_SELECTED);
-	assign ROM_OE_N = sampledRW ? INT_ROM_CS_N : 1'b1;
-	assign ROM_BUFFER_OE_N = INT_ROM_CS_N;
-	
-	
-	
-	
-	
-	
 
+	wire [7:0] romReadTap;
+	ZenDelayLineTA u_romReaddelay (
+		.CLK400(HI_FREQ_TIMING_CLK),
+		.IN(romReadTrigger & ROM_SELECTED),
+		.TAP(romReadTap)
+	);
+	assign INT_ROM_READ_CS_N =!(sampledTS12Rom & ROM_SELECTED);
+	assign INT_ROM_WRITE_CS_N =!(sampledTS1Rom & ROM_SELECTED);
+	assign INT_ROM_CS_N = sampledRW?INT_ROM_READ_CS_N:INT_ROM_WRITE_CS_N;
+	
+	assign ROM_TA_N = !(sampledTS12Rom& ROM_SELECTED);
+	assign ROM_OE_N = sampledRW ? INT_ROM_READ_CS_N : 1'b1;
+	assign ROM_BUFFER_OE_N =!((sampledTS1Rom|romReadTap[0]|romReadTap[1]|romReadTap[2]|romReadTap[3]|romReadTap[4]|romReadTap[5])& ROM_SELECTED);
 	
 endmodule

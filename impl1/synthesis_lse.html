@@ -14,7 +14,7 @@ Copyright (c) 1995 AT&T Corp.   All rights reserved.
 Copyright (c) 1995-2001 Lucent Technologies Inc.  All rights reserved.
 Copyright (c) 2001 Agere Systems   All rights reserved.
 Copyright (c) 2002-2024 Lattice Semiconductor Corporation,  All rights reserved.
-Thu Dec 31 11:40:39 2026
+Thu Dec 31 13:32:50 2026
 
 
 Command Line:  synthesis -f Zen68060Firmware_impl1_lattice.synproj -gui -msgset C:/lscc/diamond/3.14/bin/nt64/Zen68060Firmware/promote.xml 
@@ -97,8 +97,6 @@ Analyzing Verilog file C:/lscc/diamond/3.14/ispfpga/userware/NT/SYNTHESIS_HEADER
 Compile design.
 Compile Design Begin
 Analyzing Verilog file c:/lscc/diamond/3.14/bin/nt64/zen68060firmware/zen68060machmainlogic.v. VERI-1482
-WARNING - synthesis: c:/lscc/diamond/3.14/bin/nt64/zen68060firmware/zen68060machmainlogic.v(159): identifier romTap is used before its declaration. VERI-1875
-WARNING - synthesis: c:/lscc/diamond/3.14/bin/nt64/zen68060firmware/zen68060machmainlogic.v(159): identifier romTap is used before its declaration. VERI-1875
 Analyzing Verilog file c:/lscc/diamond/3.14/bin/nt64/zen68060firmware/zenpll.v. VERI-1482
 Analyzing Verilog file c:/lscc/diamond/3.14/bin/nt64/zen68060firmware/zenaddressdecode.v. VERI-1482
 Analyzing Verilog file c:/lscc/diamond/3.14/bin/nt64/zen68060firmware/zenram_cs_ta.v. VERI-1482
@@ -143,16 +141,17 @@ All blocks are expanded and NGD expansion is successful.
 Writing NGD file Zen68060Firmware_impl1.ngd.
 
 ################### Begin Area Report (ZenMainLogic)######################
-Number of register bits => 64 of 7209 (0 % )
+Number of register bits => 63 of 7209 (0 % )
 EHXPLLJ => 1
-FD1S3AX => 27
+FD1S3AX => 25
 FD1S3AY => 4
 FD1S3IX => 22
-FD1S3JX => 11
+FD1S3JX => 12
 GSR => 1
 IB => 15
-LUT4 => 27
+LUT4 => 33
 OB => 9
+PFUMX => 1
 ################### End Area Report ##################
 
 ################### Begin BlackBox Report ######################
@@ -162,23 +161,23 @@ TSALL => 1
 ################### Begin Clock Report ######################
 Clock Nets
 Number of Clocks: 3
-  Net : u_ZenPLL/HI_FREQ_TIMING_CLK, loads : 55
-  Net : u_ZenPLL/EARLY_CLK, loads : 9
+  Net : u_ZenPLL/HI_FREQ_TIMING_CLK, loads : 53
+  Net : u_ZenPLL/EARLY_CLK, loads : 10
   Net : CLK_c, loads : 1
 Clock Enable Nets
 Number of Clock Enables: 0
 Top 0 highest fanout Clock Enables:
 Highest fanout non-clock nets
 Top 10 highest fanout non-clock nets:
-  Net : u_LineShift/sampledTS123RamLine_N_22, loads : 32
-  Net : A_c_28, loads : 5
-  Net : A_c_27, loads : 5
+  Net : u_LineShift/sampledTS123RamLine_N_26, loads : 32
+  Net : A_c_28, loads : 6
+  Net : A_c_27, loads : 6
   Net : TS_N_c, loads : 5
   Net : RW_OUT_c_c, loads : 5
-  Net : u_decode/n538, loads : 5
+  Net : u_decode/n438, loads : 5
+  Net : sampledTS12Rom, loads : 4
   Net : SIZ0_c, loads : 3
   Net : SIZ1_c, loads : 3
-  Net : ROM_CS_N_c, loads : 3
   Net : sampledTS123RamLine, loads : 3
 ################### End Clock Report ##################
 
@@ -192,7 +191,7 @@ create_clock -period 5.000000 -name     |             |             |
 clk1 [get_nets EARLY_CLK]               |  200.000 MHz|  380.952 MHz|     2  
                                         |             |             |
 create_clock -period 5.000000 -name     |             |             |
-clk0 [get_nets HI_FREQ_TIMING_CLK]      |  200.000 MHz|  415.628 MHz|     2  
+clk0 [get_nets HI_FREQ_TIMING_CLK]      |  200.000 MHz|  704.722 MHz|     1  
                                         |             |             |
 --------------------------------------------------------------------------------
 
@@ -200,10 +199,10 @@ clk0 [get_nets HI_FREQ_TIMING_CLK]      |  200.000 MHz|  415.628 MHz|     2
 All constraints were met.
 
 
-Peak Memory Usage: 61.551  MB
+Peak Memory Usage: 61.977  MB
 
 --------------------------------------------------------------
-Elapsed CPU time for LSE flow : 0.484  secs
+Elapsed CPU time for LSE flow : 0.547  secs
 --------------------------------------------------------------
 
 

@@ -4,7 +4,7 @@ Copyright (c) 1995 AT&T Corp.   All rights reserved.
 Copyright (c) 1995-2001 Lucent Technologies Inc.  All rights reserved.
 Copyright (c) 2001 Agere Systems   All rights reserved.
 Copyright (c) 2002-2024 Lattice Semiconductor Corporation,  All rights reserved.
-Thu Dec 31 11:41:35 2026
+Thu Dec 31 13:33:32 2026
 
 C:/lscc/diamond/3.14/ispfpga\bin\nt64\par -f Zen68060Firmware_impl1.p2t
 Zen68060Firmware_impl1_map.ncd Zen68060Firmware_impl1.dir
@@ -17,7 +17,7 @@ Preference file: Zen68060Firmware_impl1.prf.
 Level/       Number       Worst        Timing       Worst        Timing       Run          NCD
 Cost [ncd]   Unrouted     Slack        Score        Slack(hold)  Score(hold)  Time         Status
 ----------   --------     -----        ------       -----------  -----------  ----         ------
-5_1   *      0            -19.327      319550       -15.509      61244        06           Completed
+5_1   *      0            -19.111      358670       -15.809      77602        06           Completed
 
 * : Design saved.
 

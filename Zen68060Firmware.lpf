@@ -64,67 +64,75 @@ FREQUENCY PORT "CLK" 50.000000 MHz ;
 INPUT_SETUP PORT "TS_N" 7.000000 ns CLKPORT "CLK" ;
 CLOCK_TO_OUT PORT "ROM_CS_N" 6.000000 ns CLKPORT "CLK" ;
 UGROUP "CS" 
-	BLKNAME u_decode/romTrigger_I_0_2_lut_4_lut
-	BLKNAME u_decode/i6_4_lut
-	BLKNAME u_romdelay/delay_i1
-	BLKNAME u_romdelay/delay_i6
-	BLKNAME prevTS_2_N_I_0_1_lut
-	BLKNAME romTrigger_94
-	BLKNAME prevTS_3_N_92
-	BLKNAME i483_3_lut
+	BLKNAME u_romReaddelay/delay_i3
+	BLKNAME u_ramdelayTA/delay_i7
+	BLKNAME prevTS_1_N_I_0_1_lut
+	BLKNAME romReadTrigger_102
+	BLKNAME prevTS_3_N_100
+	BLKNAME i397_3_lut
 	BLKNAME LineShift_31__I_0_2_lut
-	BLKNAME sampledTS123RamLine_97
-	BLKNAME sampledTS12Rom_96
-	BLKNAME sampledRW_86
-	BLKNAME u_decode/i5_4_lut
-	BLKNAME i477_2_lut_3_lut_4_lut
-	BLKNAME u_romdelay/delay_i4
-	BLKNAME u_romdelay/delay_i5
-	BLKNAME i317_4_lut
-	BLKNAME INT_RAM_LINE_CS_N_I_7_4_lut
-	BLKNAME u_LineShift/delay_i16
-	BLKNAME u_LineShift/delay_i17
-	BLKNAME u_ramdelayTA/delay_i1
-	BLKNAME u_ramdelay/delay_i7
-	BLKNAME i480_2_lut
-	BLKNAME i487_4_lut
-	BLKNAME u_LineShift/delay_i18
-	BLKNAME u_LineShift/delay_i19
-	BLKNAME i1_2_lut_rep_9
-	BLKNAME u_decode/i2_2_lut_rep_5_4_lut
+	BLKNAME sampledTS123RamLine_106
+	BLKNAME sampledTS12Rom_105
+	BLKNAME sampledRW_94
+	BLKNAME i5_4_lut
+	BLKNAME i369_2_lut_rep_11
+	BLKNAME u_ramdelayTA/delay_i6
+	BLKNAME u_ramdelay/delay_i1
+	BLKNAME i198_4_lut
+	BLKNAME INT_RAM_LINE_CS_N_I_12_4_lut
 	BLKNAME u_LineShift/delay_i14
 	BLKNAME u_LineShift/delay_i15
-	BLKNAME INT_RAM_LINE_CS_N_I_0_2_lut
-	BLKNAME INT_RAM_CS_N_I_4_4_lut_4_lut
-	BLKNAME u_LineShift/delay_i12
-	BLKNAME u_LineShift/delay_i13
-	BLKNAME u_decode/i314_2_lut_rep_6_4_lut
-	BLKNAME i2_4_lut
-	BLKNAME u_LineShift/delay_i10
-	BLKNAME u_LineShift/delay_i11
-	BLKNAME u_decode/i2_3_lut_rep_7
-	BLKNAME i1_4_lut
+	BLKNAME u_ramdelayTA/delay_i1
+	BLKNAME u_ramdelay/delay_i7
+	BLKNAME i400_3_lut
+	BLKNAME u_decode/i2_3_lut_rep_8
+	BLKNAME u_LineShift/delay_i21
+	BLKNAME u_LineShift/delay_i22
+	BLKNAME i392_4_lut
+	BLKNAME i1_2_lut
+	BLKNAME u_LineShift/delay_i2
+	BLKNAME u_LineShift/delay_i20
+	BLKNAME i1_2_lut_rep_13
+	BLKNAME u_decode/i193_2_lut_rep_7_4_lut
+	BLKNAME u_LineShift/delay_i16
+	BLKNAME u_LineShift/delay_i17
+	BLKNAME u_decode/i1_2_lut_rep_6_4_lut
+	BLKNAME u_decode/i6_4_lut
 	BLKNAME u_LineShift/delay_i0
 	BLKNAME u_LineShift/delay_i1
+	BLKNAME u_decode/i3_2_lut
+	BLKNAME i394_4_lut
+	BLKNAME u_LineShift/delay_i10
+	BLKNAME u_LineShift/delay_i11
+	BLKNAME INT_RAM_CS_N_I_9_4_lut_4_lut
+	BLKNAME INT_RAM_LINE_CS_N_I_0_2_lut
+	BLKNAME u_LineShift/delay_i12
+	BLKNAME u_LineShift/delay_i13
+	BLKNAME u_decode/i1_2_lut_rep_10
+	BLKNAME i375_2_lut_3_lut_4_lut
+	BLKNAME sampledTS1Rom_104
+	BLKNAME i390_4_lut
+	BLKNAME i388_2_lut_3_lut_4_lut
+	BLKNAME u_LineShift/delay_i18
+	BLKNAME u_LineShift/delay_i19
 	BLKNAME prevTS_3_N_I_0_1_lut
-	BLKNAME ramLineTrigger_95
-	BLKNAME prevTS_1_N_90
+	BLKNAME ramLineTrigger_103
+	BLKNAME prevTS_1_N_98
 	BLKNAME ramTrigger_I_0_2_lut_3_lut_4_lut
-	BLKNAME u_decode/i2_3_lut_rep_8
+	BLKNAME u_decode/i2_3_lut_rep_9
 	BLKNAME u_ramdelay/delay_i0
 	BLKNAME u_ramdelay/delay_i5
-	BLKNAME TS_N_I_0_1_lut_rep_10
+	BLKNAME TS_N_I_0_1_lut_rep_12
 	BLKNAME ramTap_5__I_0_3_lut
-	BLKNAME ramTrigger_89
-	BLKNAME prevTS_2_N_91
-	BLKNAME romTap_5__I_0_2_lut
-	BLKNAME i322_4_lut
-	BLKNAME romEnd_98
-	BLKNAME u_ramdelay/delay_i1
-	BLKNAME u_LineShift/delay_i20
-	BLKNAME u_LineShift/delay_i2
-	BLKNAME u_LineShift/delay_i22
-	BLKNAME u_LineShift/delay_i21
+	BLKNAME ramTrigger_97
+	BLKNAME prevTS_2_N_99
+	BLKNAME u_decode/romReadTrigger_I_0_2_lut_4_lut
+	BLKNAME n510_bdd_4_lut_4_lut
+	BLKNAME u_romReaddelay/delay_i1
+	BLKNAME u_romReaddelay/delay_i2
+	BLKNAME i407
+	BLKNAME n443_bdd_2_lut
+	BLKNAME n443_bdd_3_lut
 	BLKNAME u_LineShift/delay_i24
 	BLKNAME u_LineShift/delay_i23
 	BLKNAME u_LineShift/delay_i26
@@ -145,13 +153,11 @@ UGROUP "CS"
 	BLKNAME u_ramdelay/delay_i2
 	BLKNAME u_ramdelay/delay_i6
 	BLKNAME u_ramdelay/delay_i4
-	BLKNAME u_ramdelayTA/delay_i7
-	BLKNAME u_ramdelayTA/delay_i6
 	BLKNAME u_ramdelayTA/delay_i3
 	BLKNAME u_ramdelayTA/delay_i2
 	BLKNAME u_ramdelayTA/delay_i5
 	BLKNAME u_ramdelayTA/delay_i4
-	BLKNAME u_romdelay/delay_i7
-	BLKNAME u_romdelay/delay_i3
-	BLKNAME u_romdelay/delay_i2;
+	BLKNAME u_romReaddelay/delay_i5
+	BLKNAME u_romReaddelay/delay_i4
+	BLKNAME u_romReaddelay/delay_i6;
 LOCATE UGROUP "CS" REGION "ROMCSTA" ;
