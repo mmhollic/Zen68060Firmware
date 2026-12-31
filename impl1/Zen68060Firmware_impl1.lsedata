@@ -2,8 +2,8 @@
 
 <clocks>
     <clockitem name = "CLK"  type = "port" />
-    <clockitem name = "EARLY_CLK"  type = "net" />
     <clockitem name = "HI_FREQ_TIMING_CLK"  type = "net" />
+    <clockitem name = "EARLY_CLK"  type = "net" />
     <clockitem name = "u_ZenPLL/CLKOP"  type = "net" />
 </clocks>
 
@@ -122,7 +122,7 @@
         </nets>
     </instance>
 
-    <instance  name = "SIZ0_I_0_105"  library = "work"  arch = ""  type = "comb">
+    <instance  name = "SIZ0_I_0_104"  library = "work"  arch = ""  type = "comb">
         <pins>
         <pitem  name = "a0"  direction = "in"  />
         <pitem  name = "a1"  direction = "in"  />
@@ -136,7 +136,7 @@
         </nets>
     </instance>
 
-    <instance  name = "RAM_LINE_SELECTED_I_0_102"  library = "work"  arch = ""  type = "comb">
+    <instance  name = "RAM_LINE_SELECTED_I_0_101"  library = "work"  arch = ""  type = "comb">
         <pins>
         <pitem  name = "a0"  direction = "in"  />
         <pitem  name = "a1"  direction = "in"  />
@@ -379,15 +379,15 @@
         </nets>
     </instance>
 
-    <instance  name = "TS_N_I_0"  library = "work"  arch = ""  type = "comb">
+    <instance  name = "u_decode/RAM_ADDR_I_0"  library = "work"  arch = ""  type = "comb">
         <pins>
-        <pitem  name = "i"  direction = "in"  />
         <pitem  name = "o"  direction = "out"  />
+        <pitem  name = "i"  direction = "in"  />
         </pins>
 
         <nets>
-        <nitem  name = "TS_N"  />
-        <nitem  name = "TS_N_N_27"  />
+        <nitem  name = "RAM_CS_ADDR"  />
+        <nitem  name = "u_decode/RAM_ADDR_N_53"  />
         </nets>
     </instance>
 
@@ -415,18 +415,6 @@
         </nets>
     </instance>
 
-    <instance  name = "u_decode/RAM_ADDR_I_0"  library = "work"  arch = ""  type = "comb">
-        <pins>
-        <pitem  name = "o"  direction = "out"  />
-        <pitem  name = "i"  direction = "in"  />
-        </pins>
-
-        <nets>
-        <nitem  name = "RAM_CS_ADDR"  />
-        <nitem  name = "u_decode/RAM_ADDR_N_53"  />
-        </nets>
-    </instance>
-
     <instance  name = "u_decode/RAM_ADDR_I_16"  library = "work"  arch = ""  type = "comb">
         <pins>
         <pitem  name = "a1"  direction = "in"  />
@@ -441,7 +429,19 @@
         </nets>
     </instance>
 
-    <instance  name = "sampledTS123RamLine_I_9"  library = "work"  arch = ""  type = "comb">
+    <instance  name = "ROM_CS_N_I_0"  library = "work"  arch = ""  type = "comb">
+        <pins>
+        <pitem  name = "i"  direction = "in"  />
+        <pitem  name = "o"  direction = "out"  />
+        </pins>
+
+        <nets>
+        <nitem  name = "ROM_CS_N"  />
+        <nitem  name = "ROM_CS_N_N_27"  />
+        </nets>
+    </instance>
+
+    <instance  name = "TS_N_N_18_I_0"  library = "work"  arch = ""  type = "comb">
         <pins>
         <pitem  name = "a0"  direction = "in"  />
         <pitem  name = "a1"  direction = "in"  />
@@ -449,8 +449,8 @@
         </pins>
 
         <nets>
-        <nitem  name = "TS_N_N_27"  />
-        <nitem  name = "prevTS_1_N_N_18"  />
+        <nitem  name = "TS_N_N_18"  />
+        <nitem  name = "ROM_CS_N_N_27"  />
         <nitem  name = "sampledTS123RamLine_N_25"  />
         </nets>
     </instance>
@@ -469,7 +469,7 @@
         </nets>
     </instance>
 
-    <instance  name = "sampledTS123RamLine_I_8"  library = "work"  arch = ""  type = "comb">
+    <instance  name = "sampledTS123RamLine_I_9"  library = "work"  arch = ""  type = "comb">
         <pins>
         <pitem  name = "a0"  direction = "in"  />
         <pitem  name = "a1"  direction = "in"  />
@@ -565,7 +565,7 @@
         </nets>
     </instance>
 
-    <instance  name = "sampledTS123RamLine_I_0_101"  library = "work"  arch = ""  type = "comb">
+    <instance  name = "sampledTS123RamLine_I_0_100"  library = "work"  arch = ""  type = "comb">
         <pins>
         <pitem  name = "a0"  direction = "in"  />
         <pitem  name = "a1"  direction = "in"  />
@@ -632,7 +632,7 @@
         </pins>
 
         <nets>
-        <nitem  name = "TS_N_N_27"  />
+        <nitem  name = "TS_N_N_18"  />
         <nitem  name = "EARLY_CLK"  />
         <nitem  name = "gnd"  />
         <nitem  name = "ramTrigger"  />
@@ -652,7 +652,7 @@
         <nitem  name = "TS_N"  />
         <nitem  name = "EARLY_CLK"  />
         <nitem  name = "gnd"  />
-        <nitem  name = "prevTS_1_N"  />
+        <nitem  name = "ROM_CS_N"  />
         </nets>
     </instance>
 
@@ -666,7 +666,7 @@
         </pins>
 
         <nets>
-        <nitem  name = "prevTS_1_N"  />
+        <nitem  name = "ROM_CS_N"  />
         <nitem  name = "EARLY_CLK"  />
         <nitem  name = "gnd"  />
         <nitem  name = "prevTS_2_N"  />
@@ -814,12 +814,12 @@
         <nets>
         <nitem  name = "ramTap[5]"  />
         <nitem  name = "ramTap[6]"  />
-        <nitem  name = "sampledRW"  />
+        <nitem  name = "RW_OUT"  />
         <nitem  name = "INT_RAM_CS_N_N_16"  />
         </nets>
     </instance>
 
-    <instance  name = "INT_RAM_CS_N_I_5"  library = "work"  arch = ""  type = "comb">
+    <instance  name = "INT_RAM_CS_N_I_6"  library = "work"  arch = ""  type = "comb">
         <pins>
         <pitem  name = "i"  direction = "in"  />
         <pitem  name = "o"  direction = "out"  />
@@ -831,7 +831,7 @@
         </nets>
     </instance>
 
-    <instance  name = "ramTap_0__I_0_103"  library = "work"  arch = ""  type = "comb">
+    <instance  name = "ramTap_0__I_0_102"  library = "work"  arch = ""  type = "comb">
         <pins>
         <pitem  name = "a0"  direction = "in"  />
         <pitem  name = "a1"  direction = "in"  />
@@ -845,19 +845,19 @@
         </nets>
     </instance>
 
-    <instance  name = "prevTS_1_N_I_0"  library = "work"  arch = ""  type = "comb">
+    <instance  name = "TS_N_I_0"  library = "work"  arch = ""  type = "comb">
         <pins>
         <pitem  name = "i"  direction = "in"  />
         <pitem  name = "o"  direction = "out"  />
         </pins>
 
         <nets>
-        <nitem  name = "prevTS_1_N"  />
-        <nitem  name = "prevTS_1_N_N_18"  />
+        <nitem  name = "TS_N"  />
+        <nitem  name = "TS_N_N_18"  />
         </nets>
     </instance>
 
-    <instance  name = "INT_RAM_CS_N_I_4"  library = "work"  arch = ""  type = "comb">
+    <instance  name = "INT_RAM_CS_N_I_5"  library = "work"  arch = ""  type = "comb">
         <pins>
         <pitem  name = "a0"  direction = "in"  />
         <pitem  name = "a1"  direction = "in"  />
@@ -866,12 +866,12 @@
 
         <nets>
         <nitem  name = "INT_RAM_CS_N_N_14"  />
-        <nitem  name = "prevTS_1_N_N_18"  />
+        <nitem  name = "TS_N_N_18"  />
         <nitem  name = "INT_RAM_CS_N_N_13"  />
         </nets>
     </instance>
 
-    <instance  name = "INT_RAM_CS_N_I_3"  library = "work"  arch = ""  type = "comb">
+    <instance  name = "INT_RAM_CS_N_I_4"  library = "work"  arch = ""  type = "comb">
         <pins>
         <pitem  name = "a0"  direction = "in"  />
         <pitem  name = "a1"  direction = "in"  />
@@ -885,7 +885,7 @@
         </nets>
     </instance>
 
-    <instance  name = "INT_RAM_CS_N_I_2"  library = "work"  arch = ""  type = "comb">
+    <instance  name = "INT_RAM_CS_N_I_3"  library = "work"  arch = ""  type = "comb">
         <pins>
         <pitem  name = "i"  direction = "in"  />
         <pitem  name = "o"  direction = "out"  />
@@ -976,7 +976,7 @@
         <nets>
         <nitem  name = "pwr"  />
         <nitem  name = "RAM_OE_N_N_5"  />
-        <nitem  name = "sampledRW"  />
+        <nitem  name = "RW_OUT"  />
         <nitem  name = "RAM_OE_N"  />
         </nets>
     </instance>
@@ -993,7 +993,7 @@
         </nets>
     </instance>
 
-    <instance  name = "LineShift_37__I_0"  library = "work"  arch = ""  type = "comb">
+    <instance  name = "LineShift_31__I_0"  library = "work"  arch = ""  type = "comb">
         <pins>
         <pitem  name = "a0"  direction = "in"  />
         <pitem  name = "a1"  direction = "in"  />
@@ -1001,13 +1001,13 @@
         </pins>
 
         <nets>
-        <nitem  name = "LineShift[37]"  />
-        <nitem  name = "prevTS_1_N"  />
+        <nitem  name = "LineShift[31]"  />
+        <nitem  name = "TS_N"  />
         <nitem  name = "INT_RAM_LINE_CS_N_N_20"  />
         </nets>
     </instance>
 
-    <instance  name = "INT_RAM_LINE_CS_N_I_7"  library = "work"  arch = ""  type = "comb">
+    <instance  name = "INT_RAM_LINE_CS_N_I_8"  library = "work"  arch = ""  type = "comb">
         <pins>
         <pitem  name = "a0"  direction = "in"  />
         <pitem  name = "a1"  direction = "in"  />
@@ -1018,7 +1018,7 @@
         <nets>
         <nitem  name = "INT_RAM_LINE_CS_N_N_20"  />
         <nitem  name = "sampledTS123RamLine_N_22"  />
-        <nitem  name = "sampledRW"  />
+        <nitem  name = "RW_OUT"  />
         <nitem  name = "INT_RAM_LINE_CS_N_N_19"  />
         </nets>
     </instance>
@@ -1035,7 +1035,7 @@
         </nets>
     </instance>
 
-    <instance  name = "INT_RAM_LINE_CS_N_I_6"  library = "work"  arch = ""  type = "comb">
+    <instance  name = "INT_RAM_LINE_CS_N_I_7"  library = "work"  arch = ""  type = "comb">
         <pins>
         <pitem  name = "a0"  direction = "in"  />
         <pitem  name = "a1"  direction = "in"  />
@@ -1137,7 +1137,7 @@
 
         <nets>
         <nitem  name = "sampledTS123RamLine"  />
-        <nitem  name = "u_LineShift/LOAD_N_106"  />
+        <nitem  name = "u_LineShift/LOAD_N_100"  />
         </nets>
     </instance>
 
@@ -1167,7 +1167,7 @@
         </nets>
     </instance>
 
-    <instance  name = "romTap_0__I_0_104"  library = "work"  arch = ""  type = "comb">
+    <instance  name = "romTap_0__I_0_103"  library = "work"  arch = ""  type = "comb">
         <pins>
         <pitem  name = "a0"  direction = "in"  />
         <pitem  name = "a1"  direction = "in"  />
@@ -1177,7 +1177,7 @@
         <nets>
         <nitem  name = "romTap[0]"  />
         <nitem  name = "romEnd_N_9"  />
-        <nitem  name = "ROM_CS_N_N_7"  />
+        <nitem  name = "ROM_BUFFER_OE_N_N_7"  />
         </nets>
     </instance>
 
@@ -1191,11 +1191,11 @@
         <nets>
         <nitem  name = "sampledTS12Rom"  />
         <nitem  name = "ROM_CS_ADDR"  />
-        <nitem  name = "ROM_CS_N_N_11"  />
+        <nitem  name = "ROM_BUFFER_OE_N_N_11"  />
         </nets>
     </instance>
 
-    <instance  name = "ROM_CS_N_I_1"  library = "work"  arch = ""  type = "comb">
+    <instance  name = "ROM_BUFFER_OE_N_I_2"  library = "work"  arch = ""  type = "comb">
         <pins>
         <pitem  name = "a0"  direction = "in"  />
         <pitem  name = "a1"  direction = "in"  />
@@ -1203,21 +1203,21 @@
         </pins>
 
         <nets>
-        <nitem  name = "ROM_CS_N_N_7"  />
-        <nitem  name = "ROM_CS_N_N_11"  />
-        <nitem  name = "ROM_CS_N_N_6"  />
+        <nitem  name = "ROM_BUFFER_OE_N_N_7"  />
+        <nitem  name = "ROM_BUFFER_OE_N_N_11"  />
+        <nitem  name = "ROM_BUFFER_OE_N_N_6"  />
         </nets>
     </instance>
 
-    <instance  name = "ROM_CS_N_I_0_100"  library = "work"  arch = ""  type = "comb">
+    <instance  name = "ROM_BUFFER_OE_N_I_1"  library = "work"  arch = ""  type = "comb">
         <pins>
         <pitem  name = "i"  direction = "in"  />
         <pitem  name = "o"  direction = "out"  />
         </pins>
 
         <nets>
-        <nitem  name = "ROM_CS_N_N_6"  />
-        <nitem  name = "ROM_CS_N"  />
+        <nitem  name = "ROM_BUFFER_OE_N_N_6"  />
+        <nitem  name = "ROM_BUFFER_OE_N"  />
         </nets>
     </instance>
 
@@ -1273,7 +1273,7 @@
         </nets>
     </instance>
 
-    <instance  name = "ROM_CS_N_I_0"  library = "work"  arch = ""  type = "comb">
+    <instance  name = "ROM_BUFFER_OE_N_I_0"  library = "work"  arch = ""  type = "comb">
         <pins>
         <pitem  name = "a0"  direction = "in"  />
         <pitem  name = "a1"  direction = "in"  />
@@ -1283,7 +1283,7 @@
 
         <nets>
         <nitem  name = "pwr"  />
-        <nitem  name = "ROM_CS_N"  />
+        <nitem  name = "ROM_BUFFER_OE_N"  />
         <nitem  name = "sampledRW"  />
         <nitem  name = "ROM_OE_N"  />
         </nets>
@@ -1299,53 +1299,41 @@
         </nets>
     </instance>
 
-    <instance  name = "u_LineShift/TAP_36__I_0"  library = "work"  arch = ""  type = "comb">
+    <instance  name = "u_LineShift/TAP_30__I_0"  library = "work"  arch = ""  type = "comb">
         <pins>
-        <pitem  name = "d1[36]"  direction = "in"  />
-        <pitem  name = "d1[35]"  direction = "in"  />
-        <pitem  name = "d1[34]"  direction = "in"  />
-        <pitem  name = "d1[33]"  direction = "in"  />
         <pitem  name = "d1[30]"  direction = "in"  />
         <pitem  name = "d1[29]"  direction = "in"  />
         <pitem  name = "d1[28]"  direction = "in"  />
         <pitem  name = "d1[27]"  direction = "in"  />
-        <pitem  name = "d1[26]"  direction = "in"  />
-        <pitem  name = "d1[25]"  direction = "in"  />
+        <pitem  name = "d1[24]"  direction = "in"  />
+        <pitem  name = "d1[23]"  direction = "in"  />
         <pitem  name = "d1[22]"  direction = "in"  />
         <pitem  name = "d1[21]"  direction = "in"  />
         <pitem  name = "d1[20]"  direction = "in"  />
         <pitem  name = "d1[19]"  direction = "in"  />
-        <pitem  name = "d1[18]"  direction = "in"  />
-        <pitem  name = "d1[17]"  direction = "in"  />
+        <pitem  name = "d1[16]"  direction = "in"  />
+        <pitem  name = "d1[15]"  direction = "in"  />
         <pitem  name = "d1[14]"  direction = "in"  />
         <pitem  name = "d1[13]"  direction = "in"  />
         <pitem  name = "d1[12]"  direction = "in"  />
         <pitem  name = "d1[11]"  direction = "in"  />
-        <pitem  name = "d1[10]"  direction = "in"  />
-        <pitem  name = "d1[9]"  direction = "in"  />
-        <pitem  name = "d1[37]"  direction = "in"  />
-        <pitem  name = "d1[32]"  direction = "in"  />
-        <pitem  name = "d1[31]"  direction = "in"  />
-        <pitem  name = "d1[24]"  direction = "in"  />
-        <pitem  name = "d1[23]"  direction = "in"  />
-        <pitem  name = "d1[16]"  direction = "in"  />
-        <pitem  name = "d1[15]"  direction = "in"  />
         <pitem  name = "d1[8]"  direction = "in"  />
         <pitem  name = "d1[7]"  direction = "in"  />
         <pitem  name = "d1[6]"  direction = "in"  />
         <pitem  name = "d1[5]"  direction = "in"  />
         <pitem  name = "d1[4]"  direction = "in"  />
         <pitem  name = "d1[3]"  direction = "in"  />
+        <pitem  name = "d1[31]"  direction = "in"  />
+        <pitem  name = "d1[26]"  direction = "in"  />
+        <pitem  name = "d1[25]"  direction = "in"  />
+        <pitem  name = "d1[18]"  direction = "in"  />
+        <pitem  name = "d1[17]"  direction = "in"  />
+        <pitem  name = "d1[10]"  direction = "in"  />
+        <pitem  name = "d1[9]"  direction = "in"  />
         <pitem  name = "d1[2]"  direction = "in"  />
         <pitem  name = "d1[1]"  direction = "in"  />
         <pitem  name = "d1[0]"  direction = "in"  />
         <pitem  name = "d0[0]"  direction = "in"  />
-        <pitem  name = "d0[37]"  direction = "in"  />
-        <pitem  name = "d0[36]"  direction = "in"  />
-        <pitem  name = "d0[35]"  direction = "in"  />
-        <pitem  name = "d0[34]"  direction = "in"  />
-        <pitem  name = "d0[33]"  direction = "in"  />
-        <pitem  name = "d0[32]"  direction = "in"  />
         <pitem  name = "d0[31]"  direction = "in"  />
         <pitem  name = "d0[30]"  direction = "in"  />
         <pitem  name = "d0[29]"  direction = "in"  />
@@ -1378,12 +1366,6 @@
         <pitem  name = "d0[2]"  direction = "in"  />
         <pitem  name = "d0[1]"  direction = "in"  />
         <pitem  name = "cond"  direction = "in"  />
-        <pitem  name = "o[37]"  direction = "out"  />
-        <pitem  name = "o[36]"  direction = "out"  />
-        <pitem  name = "o[35]"  direction = "out"  />
-        <pitem  name = "o[34]"  direction = "out"  />
-        <pitem  name = "o[33]"  direction = "out"  />
-        <pitem  name = "o[32]"  direction = "out"  />
         <pitem  name = "o[31]"  direction = "out"  />
         <pitem  name = "o[30]"  direction = "out"  />
         <pitem  name = "o[29]"  direction = "out"  />
@@ -1421,13 +1403,7 @@
         <nets>
         <nitem  name = "u_LineShift/gnd"  />
         <nitem  name = "u_LineShift/pwr"  />
-        <nitem  name = "LineShift[37]"  />
-        <nitem  name = "u_LineShift/TAP[36]"  />
-        <nitem  name = "u_LineShift/TAP[35]"  />
-        <nitem  name = "u_LineShift/TAP[34]"  />
-        <nitem  name = "u_LineShift/TAP[33]"  />
-        <nitem  name = "u_LineShift/TAP[32]"  />
-        <nitem  name = "u_LineShift/TAP[31]"  />
+        <nitem  name = "LineShift[31]"  />
         <nitem  name = "u_LineShift/TAP[30]"  />
         <nitem  name = "u_LineShift/TAP[29]"  />
         <nitem  name = "u_LineShift/TAP[28]"  />
@@ -1459,56 +1435,44 @@
         <nitem  name = "u_LineShift/TAP[2]"  />
         <nitem  name = "u_LineShift/TAP[1]"  />
         <nitem  name = "u_LineShift/TAP[0]"  />
-        <nitem  name = "u_LineShift/LOAD_N_106"  />
-        <nitem  name = "u_LineShift/TAP_37__N_67[37]"  />
-        <nitem  name = "u_LineShift/TAP_37__N_67[36]"  />
-        <nitem  name = "u_LineShift/TAP_37__N_67[35]"  />
-        <nitem  name = "u_LineShift/TAP_37__N_67[34]"  />
-        <nitem  name = "u_LineShift/TAP_37__N_67[33]"  />
-        <nitem  name = "u_LineShift/TAP_37__N_67[32]"  />
-        <nitem  name = "u_LineShift/TAP_37__N_67[31]"  />
-        <nitem  name = "u_LineShift/TAP_37__N_67[30]"  />
-        <nitem  name = "u_LineShift/TAP_37__N_67[29]"  />
-        <nitem  name = "u_LineShift/TAP_37__N_67[28]"  />
-        <nitem  name = "u_LineShift/TAP_37__N_67[27]"  />
-        <nitem  name = "u_LineShift/TAP_37__N_67[26]"  />
-        <nitem  name = "u_LineShift/TAP_37__N_67[25]"  />
-        <nitem  name = "u_LineShift/TAP_37__N_67[24]"  />
-        <nitem  name = "u_LineShift/TAP_37__N_67[23]"  />
-        <nitem  name = "u_LineShift/TAP_37__N_67[22]"  />
-        <nitem  name = "u_LineShift/TAP_37__N_67[21]"  />
-        <nitem  name = "u_LineShift/TAP_37__N_67[20]"  />
-        <nitem  name = "u_LineShift/TAP_37__N_67[19]"  />
-        <nitem  name = "u_LineShift/TAP_37__N_67[18]"  />
-        <nitem  name = "u_LineShift/TAP_37__N_67[17]"  />
-        <nitem  name = "u_LineShift/TAP_37__N_67[16]"  />
-        <nitem  name = "u_LineShift/TAP_37__N_67[15]"  />
-        <nitem  name = "u_LineShift/TAP_37__N_67[14]"  />
-        <nitem  name = "u_LineShift/TAP_37__N_67[13]"  />
-        <nitem  name = "u_LineShift/TAP_37__N_67[12]"  />
-        <nitem  name = "u_LineShift/TAP_37__N_67[11]"  />
-        <nitem  name = "u_LineShift/TAP_37__N_67[10]"  />
-        <nitem  name = "u_LineShift/TAP_37__N_67[9]"  />
-        <nitem  name = "u_LineShift/TAP_37__N_67[8]"  />
-        <nitem  name = "u_LineShift/TAP_37__N_67[7]"  />
-        <nitem  name = "u_LineShift/TAP_37__N_67[6]"  />
-        <nitem  name = "u_LineShift/TAP_37__N_67[5]"  />
-        <nitem  name = "u_LineShift/TAP_37__N_67[4]"  />
-        <nitem  name = "u_LineShift/TAP_37__N_67[3]"  />
-        <nitem  name = "u_LineShift/TAP_37__N_67[2]"  />
-        <nitem  name = "u_LineShift/TAP_37__N_67[1]"  />
-        <nitem  name = "u_LineShift/TAP_37__N_67[0]"  />
+        <nitem  name = "u_LineShift/LOAD_N_100"  />
+        <nitem  name = "u_LineShift/TAP_31__N_67[31]"  />
+        <nitem  name = "u_LineShift/TAP_31__N_67[30]"  />
+        <nitem  name = "u_LineShift/TAP_31__N_67[29]"  />
+        <nitem  name = "u_LineShift/TAP_31__N_67[28]"  />
+        <nitem  name = "u_LineShift/TAP_31__N_67[27]"  />
+        <nitem  name = "u_LineShift/TAP_31__N_67[26]"  />
+        <nitem  name = "u_LineShift/TAP_31__N_67[25]"  />
+        <nitem  name = "u_LineShift/TAP_31__N_67[24]"  />
+        <nitem  name = "u_LineShift/TAP_31__N_67[23]"  />
+        <nitem  name = "u_LineShift/TAP_31__N_67[22]"  />
+        <nitem  name = "u_LineShift/TAP_31__N_67[21]"  />
+        <nitem  name = "u_LineShift/TAP_31__N_67[20]"  />
+        <nitem  name = "u_LineShift/TAP_31__N_67[19]"  />
+        <nitem  name = "u_LineShift/TAP_31__N_67[18]"  />
+        <nitem  name = "u_LineShift/TAP_31__N_67[17]"  />
+        <nitem  name = "u_LineShift/TAP_31__N_67[16]"  />
+        <nitem  name = "u_LineShift/TAP_31__N_67[15]"  />
+        <nitem  name = "u_LineShift/TAP_31__N_67[14]"  />
+        <nitem  name = "u_LineShift/TAP_31__N_67[13]"  />
+        <nitem  name = "u_LineShift/TAP_31__N_67[12]"  />
+        <nitem  name = "u_LineShift/TAP_31__N_67[11]"  />
+        <nitem  name = "u_LineShift/TAP_31__N_67[10]"  />
+        <nitem  name = "u_LineShift/TAP_31__N_67[9]"  />
+        <nitem  name = "u_LineShift/TAP_31__N_67[8]"  />
+        <nitem  name = "u_LineShift/TAP_31__N_67[7]"  />
+        <nitem  name = "u_LineShift/TAP_31__N_67[6]"  />
+        <nitem  name = "u_LineShift/TAP_31__N_67[5]"  />
+        <nitem  name = "u_LineShift/TAP_31__N_67[4]"  />
+        <nitem  name = "u_LineShift/TAP_31__N_67[3]"  />
+        <nitem  name = "u_LineShift/TAP_31__N_67[2]"  />
+        <nitem  name = "u_LineShift/TAP_31__N_67[1]"  />
+        <nitem  name = "u_LineShift/TAP_31__N_67[0]"  />
         </nets>
     </instance>
 
     <instance  name = "u_LineShift/delay"  library = "work"  arch = ""  type = "reg">
         <pins>
-        <pitem  name = "set[37]"  direction = "in"  />
-        <pitem  name = "set[36]"  direction = "in"  />
-        <pitem  name = "set[35]"  direction = "in"  />
-        <pitem  name = "set[34]"  direction = "in"  />
-        <pitem  name = "set[33]"  direction = "in"  />
-        <pitem  name = "set[32]"  direction = "in"  />
         <pitem  name = "set[31]"  direction = "in"  />
         <pitem  name = "set[30]"  direction = "in"  />
         <pitem  name = "set[29]"  direction = "in"  />
@@ -1541,12 +1505,6 @@
         <pitem  name = "set[2]"  direction = "in"  />
         <pitem  name = "set[1]"  direction = "in"  />
         <pitem  name = "set[0]"  direction = "in"  />
-        <pitem  name = "reset[37]"  direction = "in"  />
-        <pitem  name = "reset[36]"  direction = "in"  />
-        <pitem  name = "reset[35]"  direction = "in"  />
-        <pitem  name = "reset[34]"  direction = "in"  />
-        <pitem  name = "reset[33]"  direction = "in"  />
-        <pitem  name = "reset[32]"  direction = "in"  />
         <pitem  name = "reset[31]"  direction = "in"  />
         <pitem  name = "reset[30]"  direction = "in"  />
         <pitem  name = "reset[29]"  direction = "in"  />
@@ -1580,12 +1538,6 @@
         <pitem  name = "reset[1]"  direction = "in"  />
         <pitem  name = "reset[0]"  direction = "in"  />
         <pitem  name = "clock"  direction = "in"  />
-        <pitem  name = "q[37]"  direction = "out"  />
-        <pitem  name = "q[36]"  direction = "out"  />
-        <pitem  name = "q[35]"  direction = "out"  />
-        <pitem  name = "q[34]"  direction = "out"  />
-        <pitem  name = "q[33]"  direction = "out"  />
-        <pitem  name = "q[32]"  direction = "out"  />
         <pitem  name = "q[31]"  direction = "out"  />
         <pitem  name = "q[30]"  direction = "out"  />
         <pitem  name = "q[29]"  direction = "out"  />
@@ -1618,12 +1570,6 @@
         <pitem  name = "q[2]"  direction = "out"  />
         <pitem  name = "q[1]"  direction = "out"  />
         <pitem  name = "q[0]"  direction = "out"  />
-        <pitem  name = "d[37]"  direction = "in"  />
-        <pitem  name = "d[36]"  direction = "in"  />
-        <pitem  name = "d[35]"  direction = "in"  />
-        <pitem  name = "d[34]"  direction = "in"  />
-        <pitem  name = "d[33]"  direction = "in"  />
-        <pitem  name = "d[32]"  direction = "in"  />
         <pitem  name = "d[31]"  direction = "in"  />
         <pitem  name = "d[30]"  direction = "in"  />
         <pitem  name = "d[29]"  direction = "in"  />
@@ -1661,13 +1607,7 @@
         <nets>
         <nitem  name = "u_LineShift/gnd"  />
         <nitem  name = "HI_FREQ_TIMING_CLK"  />
-        <nitem  name = "LineShift[37]"  />
-        <nitem  name = "u_LineShift/TAP[36]"  />
-        <nitem  name = "u_LineShift/TAP[35]"  />
-        <nitem  name = "u_LineShift/TAP[34]"  />
-        <nitem  name = "u_LineShift/TAP[33]"  />
-        <nitem  name = "u_LineShift/TAP[32]"  />
-        <nitem  name = "u_LineShift/TAP[31]"  />
+        <nitem  name = "LineShift[31]"  />
         <nitem  name = "u_LineShift/TAP[30]"  />
         <nitem  name = "u_LineShift/TAP[29]"  />
         <nitem  name = "u_LineShift/TAP[28]"  />
@@ -1699,44 +1639,38 @@
         <nitem  name = "u_LineShift/TAP[2]"  />
         <nitem  name = "u_LineShift/TAP[1]"  />
         <nitem  name = "u_LineShift/TAP[0]"  />
-        <nitem  name = "u_LineShift/TAP_37__N_67[37]"  />
-        <nitem  name = "u_LineShift/TAP_37__N_67[36]"  />
-        <nitem  name = "u_LineShift/TAP_37__N_67[35]"  />
-        <nitem  name = "u_LineShift/TAP_37__N_67[34]"  />
-        <nitem  name = "u_LineShift/TAP_37__N_67[33]"  />
-        <nitem  name = "u_LineShift/TAP_37__N_67[32]"  />
-        <nitem  name = "u_LineShift/TAP_37__N_67[31]"  />
-        <nitem  name = "u_LineShift/TAP_37__N_67[30]"  />
-        <nitem  name = "u_LineShift/TAP_37__N_67[29]"  />
-        <nitem  name = "u_LineShift/TAP_37__N_67[28]"  />
-        <nitem  name = "u_LineShift/TAP_37__N_67[27]"  />
-        <nitem  name = "u_LineShift/TAP_37__N_67[26]"  />
-        <nitem  name = "u_LineShift/TAP_37__N_67[25]"  />
-        <nitem  name = "u_LineShift/TAP_37__N_67[24]"  />
-        <nitem  name = "u_LineShift/TAP_37__N_67[23]"  />
-        <nitem  name = "u_LineShift/TAP_37__N_67[22]"  />
-        <nitem  name = "u_LineShift/TAP_37__N_67[21]"  />
-        <nitem  name = "u_LineShift/TAP_37__N_67[20]"  />
-        <nitem  name = "u_LineShift/TAP_37__N_67[19]"  />
-        <nitem  name = "u_LineShift/TAP_37__N_67[18]"  />
-        <nitem  name = "u_LineShift/TAP_37__N_67[17]"  />
-        <nitem  name = "u_LineShift/TAP_37__N_67[16]"  />
-        <nitem  name = "u_LineShift/TAP_37__N_67[15]"  />
-        <nitem  name = "u_LineShift/TAP_37__N_67[14]"  />
-        <nitem  name = "u_LineShift/TAP_37__N_67[13]"  />
-        <nitem  name = "u_LineShift/TAP_37__N_67[12]"  />
-        <nitem  name = "u_LineShift/TAP_37__N_67[11]"  />
-        <nitem  name = "u_LineShift/TAP_37__N_67[10]"  />
-        <nitem  name = "u_LineShift/TAP_37__N_67[9]"  />
-        <nitem  name = "u_LineShift/TAP_37__N_67[8]"  />
-        <nitem  name = "u_LineShift/TAP_37__N_67[7]"  />
-        <nitem  name = "u_LineShift/TAP_37__N_67[6]"  />
-        <nitem  name = "u_LineShift/TAP_37__N_67[5]"  />
-        <nitem  name = "u_LineShift/TAP_37__N_67[4]"  />
-        <nitem  name = "u_LineShift/TAP_37__N_67[3]"  />
-        <nitem  name = "u_LineShift/TAP_37__N_67[2]"  />
-        <nitem  name = "u_LineShift/TAP_37__N_67[1]"  />
-        <nitem  name = "u_LineShift/TAP_37__N_67[0]"  />
+        <nitem  name = "u_LineShift/TAP_31__N_67[31]"  />
+        <nitem  name = "u_LineShift/TAP_31__N_67[30]"  />
+        <nitem  name = "u_LineShift/TAP_31__N_67[29]"  />
+        <nitem  name = "u_LineShift/TAP_31__N_67[28]"  />
+        <nitem  name = "u_LineShift/TAP_31__N_67[27]"  />
+        <nitem  name = "u_LineShift/TAP_31__N_67[26]"  />
+        <nitem  name = "u_LineShift/TAP_31__N_67[25]"  />
+        <nitem  name = "u_LineShift/TAP_31__N_67[24]"  />
+        <nitem  name = "u_LineShift/TAP_31__N_67[23]"  />
+        <nitem  name = "u_LineShift/TAP_31__N_67[22]"  />
+        <nitem  name = "u_LineShift/TAP_31__N_67[21]"  />
+        <nitem  name = "u_LineShift/TAP_31__N_67[20]"  />
+        <nitem  name = "u_LineShift/TAP_31__N_67[19]"  />
+        <nitem  name = "u_LineShift/TAP_31__N_67[18]"  />
+        <nitem  name = "u_LineShift/TAP_31__N_67[17]"  />
+        <nitem  name = "u_LineShift/TAP_31__N_67[16]"  />
+        <nitem  name = "u_LineShift/TAP_31__N_67[15]"  />
+        <nitem  name = "u_LineShift/TAP_31__N_67[14]"  />
+        <nitem  name = "u_LineShift/TAP_31__N_67[13]"  />
+        <nitem  name = "u_LineShift/TAP_31__N_67[12]"  />
+        <nitem  name = "u_LineShift/TAP_31__N_67[11]"  />
+        <nitem  name = "u_LineShift/TAP_31__N_67[10]"  />
+        <nitem  name = "u_LineShift/TAP_31__N_67[9]"  />
+        <nitem  name = "u_LineShift/TAP_31__N_67[8]"  />
+        <nitem  name = "u_LineShift/TAP_31__N_67[7]"  />
+        <nitem  name = "u_LineShift/TAP_31__N_67[6]"  />
+        <nitem  name = "u_LineShift/TAP_31__N_67[5]"  />
+        <nitem  name = "u_LineShift/TAP_31__N_67[4]"  />
+        <nitem  name = "u_LineShift/TAP_31__N_67[3]"  />
+        <nitem  name = "u_LineShift/TAP_31__N_67[2]"  />
+        <nitem  name = "u_LineShift/TAP_31__N_67[1]"  />
+        <nitem  name = "u_LineShift/TAP_31__N_67[0]"  />
         </nets>
     </instance>
 

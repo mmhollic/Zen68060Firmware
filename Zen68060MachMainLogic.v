@@ -84,7 +84,7 @@ module ZenMainLogic(
 
 	assign TA_N = RAM_LINE_TA_N&ROM_TA_N&RAM_TA_N;
 	assign RAM_CS_N = INT_RAM_LINE_CS_N&INT_RAM_CS_N;
-	assign ROM_CS_N = INT_ROM_CS_N;
+	assign ROM_CS_N = prevTS_1_N;//INT_ROM_CS_N;
 	assign CLA_N = !(INT_CLA&RAM_LINE_SELECTED);
 	
 	// EARLY_CLK domain - gets trigger for HIGH_SPEED_CLK driving the shift register, and RW
@@ -124,16 +124,16 @@ module ZenMainLogic(
 		.IN(ramTrigger&RAM_SELECTED),
 		.TAP(ramTap)
 	);
-	assign INT_RAM_CS_N = !(((ramTap[0] & !(sampledRW ? ramTap[6] : ramTap[5]))|!TS_N)&RAM_SELECTED);
+	assign INT_RAM_CS_N = !(((ramTap[0] & !(RW_IN ? ramTap[6] : ramTap[5]))|!TS_N)&RAM_SELECTED);
 	assign RAM_TA_N = !((ramTap[0] & !ramTap[7]) & RAM_SELECTED);
-	assign RAM_OE_N = sampledRW ? (RAM_LINE_SELECTED? INT_RAM_LINE_CS_N:INT_RAM_CS_N) : 1'b1;
+	assign RAM_OE_N = RW_IN ? (RAM_LINE_SELECTED? INT_RAM_LINE_CS_N:INT_RAM_CS_N) : 1'b1;
 	
 	
 	
 	// ****************** RAM LINE CS and TA ********************//
 	// Line CS generator
-	wire [37:0] LineShift;
-	assign INT_RAM_LINE_CS_N = ((sampledRW?!sampledTS123RamLine:LineShift[37]&TS_N)|!RAM_LINE_SELECTED);
+	wire [31:0] LineShift;
+	assign INT_RAM_LINE_CS_N = ((RW_IN?!sampledTS123RamLine:LineShift[31]&TS_N)|!RAM_LINE_SELECTED);
 	ZenShiftRotate u_LineShift (
 	    .CLK400(HI_FREQ_TIMING_CLK),
 		.LOAD(sampledTS123RamLine),
